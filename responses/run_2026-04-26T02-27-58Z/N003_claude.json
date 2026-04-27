@@ -1,0 +1,13 @@
+{
+  "model": "claude",
+  "web_search_policy": "not enabled by this pipeline",
+  "started_at": "2026-04-26T02:29:39.874892+00:00",
+  "finished_at": "2026-04-26T02:29:58.360893+00:00",
+  "duration_s": 18.49,
+  "ok": true,
+  "error": null,
+  "response": "Cohesin generates chromatin loops through **loop extrusion**: the ring-shaped complex binds DNA and actively reels it through, progressively enlarging a loop until it's stopped or released.\n\n**Mechanism:**\n1. **Loading** \u2014 Cohesin (SMC1, SMC3, RAD21/SCC1, plus STAG1/2) is loaded onto chromatin by NIPBL\u2013MAU2. NIPBL is also the key activator of cohesin's ATPase.\n2. **Extrusion** \u2014 Powered by ATP hydrolysis in the SMC ATPase heads, cohesin reels DNA through its ring. Cryo-EM and single-molecule work suggest a \"DNA-segment-capture\" or hinge-driven cycle: the hinge bends down to grab a new DNA segment and feeds it into the lumen with each ATP cycle. Extrusion is largely *one-sided* in vitro for cohesin (vs. two-sided for condensin), at rates of ~0.5\u20132 kb/s.\n3. **Stalling at boundaries** \u2014 Extrusion halts when cohesin encounters **CTCF** bound in the convergent orientation. CTCF's N-terminus engages the STAG\u2013RAD21 interface, blocking release by WAPL and anchoring the loop base. This produces the convergent CTCF anchors seen in Hi-C TADs and corner peaks.\n4. **Release** \u2014 WAPL opens the SMC3\u2013RAD21 interface to unload cohesin; ESCO1/2 acetylation of SMC3 antagonizes WAPL during S-phase to stabilize sister-chromatid cohesion.\n\n**Key evidence:** in vitro single-molecule imaging (Davidson et al. 2019; Kim et al. 2019) directly visualized human cohesin extruding DNA loops in an ATP- and NIPBL-dependent manner; WAPL depletion in cells produces \"vermicelli\" chromosomes and enlarged loops; CTCF degradation collapses TAD boundaries while preserving loops.\n\nThe result is dynamic, transient loops (~10\u201320 min lifetimes) that organize TADs, bring enhancers near promoters, and are erased/reformed each cell cycle.",
+  "question_id": "N003",
+  "run_id": "2026-04-26T02-27-58Z",
+  "entry_path": "./responses/run_2026-04-26T02-27-58Z/N003_claude.json"
+}

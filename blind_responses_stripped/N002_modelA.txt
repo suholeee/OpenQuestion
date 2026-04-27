@@ -1,0 +1,12 @@
+Chromatin packing controls how accessible DNA is to the transcription machinery.
+
+- Loosely packed chromatin, often called `euchromatin`, is more open, so transcription factors and RNA polymerase can reach genes more easily. Those genes are more likely to be expressed.
+- Tightly packed chromatin, often called `heterochromatin`, is less accessible, so genes in those regions are usually repressed or expressed at lower levels.
+
+This packing is regulated by things like:
+
+- `Histone modifications` such as acetylation, which usually opens chromatin and promotes expression
+- `DNA methylation`, which often contributes to compaction and silencing
+- `Chromatin remodeling complexes`, which reposition or remove nucleosomes to expose or hide DNA
+
+So the core idea is: open chromatin tends to support gene expression, and condensed chromatin tends to inhibit it.

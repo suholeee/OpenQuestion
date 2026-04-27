@@ -1,0 +1,9 @@
+Chromatin mobility decreases during differentiation primarily because the chromatin becomes more compacted and constrained. A few overlapping mechanisms drive this:
+
+- **Increased heterochromatin**: Differentiated cells accumulate more H3K9me3/H3K27me3-marked heterochromatin, which is densely packed and physically less mobile than the open euchromatin that dominates pluripotent cells.
+- **Stronger lamina tethering**: More chromatin gets anchored to the nuclear lamina via lamin A/C and LADs (lamina-associated domains). Stem cells express little lamin A/C, so their chromatin is freer to diffuse.
+- **HP1 and condensin-driven crosslinking**: Heterochromatin protein 1 oligomerizes and bridges nucleosomes, effectively raising the local viscosity and creating phase-separated condensates that restrict motion.
+- **Loss of pluripotency-factor "hyperdynamics"**: In ES cells, architectural proteins like HP1, histone H1, and many TFs bind chromatin transiently ("hyperdynamic" binding shown by Meshorer et al.). On differentiation, residence times lengthen and binding stabilizes.
+- **Cohesin/CTCF loop stabilization**: TAD and loop structures become more fixed, reducing the conformational fluctuations measured in live-cell tracking.
+
+Net effect: a stem cell nucleus behaves like a loose, fluid polymer, while a differentiated nucleus behaves like a stiffer, cross-linked gel — so single-locus tracking and Hi-C dynamics both show reduced mean-squared displacement.

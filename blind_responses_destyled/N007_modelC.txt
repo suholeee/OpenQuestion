@@ -1,0 +1,7 @@
+Cohesin-mediated loop extrusion is primarily restricted by the following mechanisms:
+
+CTCF (The Primary Boundary): In vertebrates, the CCCTC-binding factor (CTCF) protein acts as a directional "roadblock." Cohesin is stalled when it approaches a DNA-bound CTCF molecule from its N-terminal side. This is why loops typically form between convergent CTCF sites (motifs pointing toward each other). Wapl (The Release Factor): Cohesin does not remain on DNA indefinitely. The protein Wapl actively promotes the dissociation of the cohesin complex from the DNA fiber. By limiting the "residence time" of cohesin, Wapl ensures loops only reach a certain average size before the complex falls off. Physical Roadblocks: The DNA track is crowded with other molecular machinery that can physically impede extrusion, including:
+
+RNA Polymerase: Active transcription complexes can act as barriers, especially during head-on collisions. MCM Complexes: Replicative helicases loaded during G1 phase have been shown to act as random physical barriers.
+
+Cohesin-Cohesin Collisions: When two cohesin complexes extruding in opposite directions meet, they can stall each other, defining loop boundaries based on the density of cohesin on the chromatin. ATP Regulation: Loop extrusion is an active process powered by cohesin’s ATPase activity. If the complex runs out of ATP or its ATPase cycle is inhibited (e.g., by the binding of PDS5 replacing the NIPBL activator), the extrusion process stops.

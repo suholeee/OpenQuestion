@@ -1,0 +1,9 @@
+Chromatin packing controls gene expression primarily by regulating physical access of transcription machinery to DNA:
+
+Euchromatin (loosely packed): DNA is accessible to RNA polymerase and transcription factors, so genes here are generally active or available for transcription. Heterochromatin (densely packed): DNA is wound tightly around histones and compacted, blocking access — genes here are typically silenced.
+
+Key mechanisms that shift packing:
+
+Histone modifications — Acetylation (e.g., H3K27ac) neutralizes histone charge, loosening DNA-histone contacts and opening chromatin. Methylation can either activate (H3K4me3) or repress (H3K9me3, H3K27me3) depending on the residue. DNA methylation — Methyl groups added to CpG sites (especially in promoters) recruit repressive complexes and promote compact, silenced chromatin. ATP-dependent remodelers (SWI/SNF, ISWI, etc.) — slide or eject nucleosomes to expose or hide regulatory elements like promoters and enhancers. Higher-order structure — Topologically associating domains (TADs) and chromatin loops bring distant enhancers into contact with promoters; disrupting these loops can switch genes on or off. Nuclear positioning — Genes near the nuclear periphery (lamina-associated domains) tend to be repressed; relocation to the interior often correlates with activation.
+
+So packing isn't just structural — it's a dynamic regulatory layer that integrates developmental, environmental, and epigenetic signals to determine which genes are expressed in a given cell.

@@ -1,0 +1,15 @@
+Mostly, but not completely.
+
+TAD boundaries are often relatively stable across related cell types and conditions, especially the stronger boundaries associated with CTCF/cohesin and housekeeping regions. But they are not universally fixed.
+
+What changes:
+- Boundary strength can increase or weaken between cell states.
+- Some boundaries shift, appear, or disappear during differentiation, activation, disease, or major chromatin remodeling.
+- Fine-scale sub-TADs and loops are usually more dynamic than large TADs.
+
+A good summary is:
+- Large-scale TAD architecture is fairly conserved.
+- Boundary insulation is state-dependent.
+- Regulatory rewiring often happens within TADs, but some cell-state transitions do alter boundaries too.
+
+So if your question is “are TAD boundaries invariant?” the answer is no. If it is “are they more stable than many other chromatin features?” the answer is yes.

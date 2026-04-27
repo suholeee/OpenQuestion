@@ -1,0 +1,7 @@
+During mitosis, TADs are largely lost or greatly weakened.
+
+Chromatin gets highly condensed, and the interphase 3D organization, including most TAD boundaries and many enhancer-promoter contacts, is disrupted. After mitosis, as cells re-enter G1, TADs are re-established.
+
+In short:
+
+Interphase: TADs are prominent. Mitosis: TAD structure mostly disappears. Post-mitosis/G1: TADs reform.

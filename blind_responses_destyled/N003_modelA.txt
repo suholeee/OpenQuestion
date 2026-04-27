@@ -1,0 +1,11 @@
+Cohesin is thought to make chromatin loops by loop extrusion.
+
+Basic idea:
+
+Cohesin loads onto DNA as a ring-shaped protein complex. It then reels in DNA from both sides, enlarging a loop. This continues until cohesin is stopped by boundary elements, especially CTCF bound in a convergent orientation. The result is a stabilized chromatin loop that can bring enhancers and promoters closer together.
+
+Key points:
+
+ATP binding and hydrolysis drive cohesin’s loading and movement/extrusion behavior. CTCF often acts like a directional barrier, defining where loops stop. WAPL promotes cohesin release, limiting loop lifetime. NIPBL helps load/activate cohesin for extrusion.
+
+So the current model is: cohesin does not just passively hold pre-formed loops; it actively extrudes loops until blocked, organizing the genome into loops and domains.

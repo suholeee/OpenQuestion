@@ -1,0 +1,20 @@
+Chromatin usually moves less in differentiated cells because the nucleus becomes more structurally constrained and the genome becomes more fixed in its regulatory state.
+
+Main reasons:
+
+- Differentiated cells have more compact, stable chromatin.
+  More DNA is locked into heterochromatin, which is physically less mobile.
+
+- They have fewer large-scale changes in gene program.
+  Stem cells keep chromatin more open and dynamic so they can activate many lineage options. That flexibility comes with more motion.
+
+- Nuclear tethering is stronger.
+  In differentiated cells, chromatin is more often anchored to the nuclear lamina, nucleolus, and other scaffold-like structures, limiting movement.
+
+- Nuclear mechanics change.
+  Differentiated cells often have stiffer nuclei, partly from lamins and chromatin compaction, which reduces internal genome fluctuations.
+
+- ATP-dependent remodeling is different.
+  Stem cells tend to have higher chromatin remodeling activity supporting transcriptional plasticity, which can increase chromatin mobility.
+
+So the short version is: stem cells keep chromatin open, plastic, and weakly constrained; differentiated cells lock genome organization down for stable identity, and that reduced flexibility lowers chromatin motion.

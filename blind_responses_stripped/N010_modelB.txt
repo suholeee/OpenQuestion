@@ -1,0 +1,8 @@
+Chromosomes behave as **soft, viscoelastic gels** — closer to a liquid-like polymer melt than a rigid solid, but with elastic structure. The picture from recent biophysics:
+
+- **Interphase chromatin** (most of the cell cycle): behaves like a crowded, entangled polymer solution. Micro-rheology experiments (tracking fluorescent loci or injected probes) show subdiffusive motion consistent with a viscoelastic medium — fluid on long timescales, elastic on short ones. Effective viscosity is ~10²–10³× water.
+- **Liquid-liquid phase separation** plays a major role: heterochromatin (HP1α condensates) and nucleoli form via demixing, giving distinct "droplet" subcompartments inside the nucleus. So the nucleus is more like an emulsion of differently-tuned fluids than a single phase.
+- **Mitotic chromosomes** (condensed, during division) are stiffer — Marko and others have measured them with micropipettes and found they behave like a cross-linked gel with a Young's modulus of ~1 kPa. Stretchable and elastic, not rigid; condensin acts as the cross-linker.
+- **Not a solid glass**: loci diffuse, loops form and dissolve on second-to-minute timescales (loop extrusion by cohesin/condensin), and TADs are statistical rather than fixed structures.
+
+So: **liquid-like at the polymer level, with phase-separated liquid sub-compartments, and gel-like elasticity from cross-links** (condensin in mitosis, cohesin + nuclear lamina in interphase). The old textbook image of discrete solid "X-shapes" floating in the nucleus is wrong outside of mitosis.

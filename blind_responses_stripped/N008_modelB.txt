@@ -1,0 +1,17 @@
+TAD (Topologically Associating Domain) boundaries are **largely stable across cell states**, but with important nuances:
+
+**What's stable:**
+- The majority of TAD boundaries (~70–80%) are conserved across cell types, tissues, and even between species (human/mouse).
+- Boundary positions are anchored by CTCF + cohesin binding sites, which tend to be invariant.
+- Stable across differentiation, cell cycle (re-established after mitosis), and many perturbations.
+
+**What changes:**
+- **Sub-TAD structure / intra-TAD contacts** are much more dynamic — loops and contact frequencies within TADs shift with cell state.
+- **A/B compartments** (a coarser level than TADs) reorganize substantially during differentiation.
+- A minority of boundaries (~10–20%) are cell-type-specific, often at developmentally regulated loci.
+- Boundary "strength" (insulation score) varies even when position is conserved.
+- Disease states, senescence, and major reprogramming (e.g., zygotic genome activation, X-inactivation) can remodel boundaries.
+
+**Caveat:** "stability" depends on resolution. Bulk Hi-C averages over populations and overstates stability; single-cell Hi-C shows TADs are probabilistic — individual cells have highly variable domain structures, and the "TAD" is an emergent average.
+
+So: boundary **positions** are mostly stable; **usage and strength** are not.

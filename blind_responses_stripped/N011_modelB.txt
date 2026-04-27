@@ -1,0 +1,22 @@
+Enhancers regulate transcription of distant promoters through several mechanisms:
+
+**1. DNA looping (the dominant model)**
+The intervening DNA loops out so the enhancer comes into physical contact with the promoter. Architectural proteins stabilize these loops:
+- **Cohesin** rings hold the loop closed
+- **CTCF** binds insulator sites and anchors loop boundaries
+- **Mediator** complex bridges enhancer-bound transcription factors with RNA Pol II at the promoter
+- **YY1** can dimerize across enhancer-promoter pairs
+
+**2. Topologically associating domains (TADs)**
+Loops form within TADs — megabase-scale chromatin neighborhoods bounded by CTCF/cohesin. Enhancers and promoters in the same TAD interact frequently; those in different TADs rarely do. Disrupting TAD boundaries can cause an enhancer to "hijack" a promoter outside its normal target set (a mechanism behind some developmental disorders and cancers).
+
+**3. Phase-separated condensates**
+At super-enhancers, high local concentrations of transcription factors, coactivators (e.g., BRD4, MED1), and Pol II form liquid-like condensates via intrinsically disordered regions. These droplets concentrate the transcriptional machinery near target promoters without requiring stable point-to-point contact.
+
+**4. Tracking / RNA Pol II scanning** (less favored)
+An older model in which Pol II or factors load at the enhancer and translocate along DNA to the promoter. Largely supplanted by looping evidence, though enhancer RNAs (eRNAs) transcribed bidirectionally from active enhancers do contribute — they help recruit cofactors, stabilize Mediator/cohesin contacts, and may release paused Pol II at the promoter.
+
+**5. Specificity determinants**
+Which promoter an enhancer "talks to" depends on: 3D proximity within the TAD, matching core-promoter elements (e.g., certain enhancers prefer TATA vs. DPE promoters), shared transcription-factor binding compatibility, and chromatin state (H3K27ac marks active enhancers; H3K4me1 marks them generally).
+
+The current consensus: looping within TADs brings enhancers and promoters into proximity, and condensate formation concentrates the machinery needed to activate transcription once they meet.

@@ -1,0 +1,7 @@
+Inside the nucleus, chromosomes are neither simple solids nor free liquids. They behave more like a dynamic soft polymer gel.
+
+In practice:
+
+Liquid-like: chromatin components can move, rearrange, and locally mix; many associated proteins bind and unbind rapidly. Solid-like: whole chromosomes keep territorial organization, resist complete mixing, and maintain structural memory over time.
+
+So the best short answer is: chromosomes are viscoelastic and mostly solid-like at large scales, but liquid-like in some local, short-timescale behaviors.

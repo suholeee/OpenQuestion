@@ -1,0 +1,18 @@
+TAD (Topologically Associating Domain) boundaries exhibit a mix of high stability and significant cell-type specificity. While they were once thought to be almost entirely invariant, recent research (synthesizing data across 30+ cell types) has clarified the balance:
+
+### 1. Constitutive vs. Variable Boundaries
+*   **Core Stability:** The majority of TAD boundaries are **constitutive**, meaning they remain stable across nearly all cell types and states. These "stable" boundaries act as a conserved scaffold for the 3D genome.
+*   **Cell-Type Specificity:** Approximately **30% of boundaries** are unique to specific tissues or cell states. These dynamic boundaries often regulate genes involved in specialized cellular functions and are sensitive to differentiation or environmental changes.
+
+### 2. Characteristics of Stable Boundaries
+Boundaries that persist across cell states typically share several features:
+*   **CTCF and Cohesin:** They are heavily enriched for the architectural protein **CTCF** and the **cohesin complex**, which drive loop extrusion.
+*   **Housekeeping Genes:** They are frequently located near genes that are expressed at constant levels across all tissues.
+*   **Evolutionary Conservation:** These regions show high sequence conservation across species, suggesting their disruption is often deleterious.
+
+### 3. Functional Impact of Stability
+*   **Insulation:** Stable boundaries prevent enhancers in one domain from cross-activating promoters in an adjacent domain.
+*   **Disease Association:** Genetic variants in stable boundaries are significantly enriched for **complex-trait heritability** (e.g., metabolic or immunological traits).
+*   **Boundary Disruption:** Loss of stability—through mutation or during oncogenic transformation—leads to "enhancer hijacking," a major driver in certain cancers and developmental disorders.
+
+In summary, while the primary "grid" of TADs is largely stable to maintain essential genomic architecture, the subset of variable boundaries allows for the flexible regulation required for cell-state-specific gene expression.

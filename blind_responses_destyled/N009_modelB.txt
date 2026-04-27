@@ -1,0 +1,19 @@
+Topologically associating domains (TADs) undergo dramatic reorganization during mitosis:
+
+Loss of interphase structure
+
+TADs and A/B compartments largely disappear during mitosis (Naumova et al., 2013, Science). Hi-C maps of mitotic chromosomes show a smooth, locus-independent decay of contact frequency with genomic distance — no TAD boundaries, no compartment checkerboard pattern.
+
+What replaces them
+
+Chromosomes adopt a linearly compressed, helically arranged loop array organized by condensin I and II. Loops are ~80 kb early in mitosis and grow to ~400 kb by metaphase, nested within a helical scaffold (Gibcus et al., 2018, Science). This produces the classic cylindrical mitotic chromosome — uniform across the genome, regardless of underlying sequence.
+
+Mechanistic basis
+
+Cohesin (which extrudes interphase TAD loops with CTCF boundaries) is largely removed from chromosome arms in prophase via the prophase pathway (WAPL/Plk1) and from centromeres at anaphase by separase. Condensins take over, performing loop extrusion without sequence-specific anchors, which erases the CTCF-defined TAD boundaries. Transcription is globally shut down, and most TFs/architectural proteins dissociate from chromatin.
+
+Recovery
+
+TADs and compartments are re-established in early G1 as cohesin reloads and CTCF rebinds (Abramo et al., 2019; Zhang et al., 2019, Nature). Compartments reform faster than TADs; full interphase architecture takes several hours.
+
+So the short answer: TADs are erased in mitosis and replaced by a generic, condensin-driven loop array, then rebuilt in G1.

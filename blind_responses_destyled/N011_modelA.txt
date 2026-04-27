@@ -1,0 +1,9 @@
+Enhancers usually communicate with target promoters by DNA looping.
+
+Proteins bind the enhancer and promoter, then help bring those distant DNA regions into physical contact. This lets enhancer-bound transcription factors influence the transcription machinery at the promoter, often through complexes like Mediator and other cofactors.
+
+A few key points:
+
+Enhancers can act far away from the promoter in linear DNA. The contact is helped by chromatin architecture proteins and the 3D folding of the genome. The result is usually increased or more tightly controlled gene transcription.
+
+So the short answer is: through 3D chromatin looping and protein-mediated interactions with the promoter.

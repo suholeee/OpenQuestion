@@ -1,0 +1,7 @@
+Cohesin does not extrude indefinitely because it is both physically blocked and dynamically released.
+
+The main limits are:
+
+Boundary elements, especially CTCF bound in the convergent orientation, can stop or stall cohesin and define loop borders. Other roadblocks on chromatin, like tightly bound protein complexes, transcription machinery, nucleosomes, and DNA topology, can impede movement. Finite residence time: cohesin does not stay on DNA forever. It is unloaded by factors such as WAPL, so extrusion usually ends when cohesin dissociates. ATP-dependent kinetics: extrusion is an active process with limited speed and processivity, not an unlimited motor.
+
+So in practice, loop size is set by a combination of where cohesin gets blocked and how long it remains bound before unloading. If you want, I can also give the 1-minute version of the current mechanistic model of cohesin loop extrusion.

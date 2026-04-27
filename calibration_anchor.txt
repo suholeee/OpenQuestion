@@ -1,0 +1,2 @@
+N001,modelA
+# Validated against v2 co-rater on destyled responses, 2026-04-26; anchor kept.

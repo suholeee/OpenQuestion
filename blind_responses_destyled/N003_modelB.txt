@@ -1,0 +1,9 @@
+Cohesin generates chromatin loops through loop extrusion: the ring-shaped complex binds DNA and actively reels it through, progressively enlarging a loop until it's stopped or released.
+
+Mechanism:
+
+Loading — Cohesin (SMC1, SMC3, RAD21/SCC1, plus STAG1/2) is loaded onto chromatin by NIPBL–MAU2. NIPBL is also the key activator of cohesin's ATPase. Extrusion — Powered by ATP hydrolysis in the SMC ATPase heads, cohesin reels DNA through its ring. Cryo-EM and single-molecule work suggest a "DNA-segment-capture" or hinge-driven cycle: the hinge bends down to grab a new DNA segment and feeds it into the lumen with each ATP cycle. Extrusion is largely one-sided in vitro for cohesin (vs. two-sided for condensin), at rates of ~0.5–2 kb/s. Stalling at boundaries — Extrusion halts when cohesin encounters CTCF bound in the convergent orientation. CTCF's N-terminus engages the STAG–RAD21 interface, blocking release by WAPL and anchoring the loop base. This produces the convergent CTCF anchors seen in Hi-C TADs and corner peaks. Release — WAPL opens the SMC3–RAD21 interface to unload cohesin; ESCO1/2 acetylation of SMC3 antagonizes WAPL during S-phase to stabilize sister-chromatid cohesion.
+
+Key evidence: in vitro single-molecule imaging (Davidson et al. 2019; Kim et al. 2019) directly visualized human cohesin extruding DNA loops in an ATP- and NIPBL-dependent manner; WAPL depletion in cells produces "vermicelli" chromosomes and enlarged loops; CTCF degradation collapses TAD boundaries while preserving loops.
+
+The result is dynamic, transient loops (~10–20 min lifetimes) that organize TADs, bring enhancers near promoters, and are erased/reformed each cell cycle.

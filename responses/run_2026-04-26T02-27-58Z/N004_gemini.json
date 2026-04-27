@@ -1,0 +1,13 @@
+{
+  "model": "gemini",
+  "web_search_policy": "not enabled by this pipeline",
+  "started_at": "2026-04-26T02:30:46.960721+00:00",
+  "finished_at": "2026-04-26T02:31:10.440986+00:00",
+  "duration_s": 23.48,
+  "ok": true,
+  "error": null,
+  "response": "I will search for information regarding the visibility of Topologically Associating Domains (TADs) in microscopy.\nYes, **Topologically Associating Domains (TADs)** are visible in microscopy, though they require specialized techniques to resolve their structure.\n\nWhile TADs were originally discovered using sequencing-based methods like **Hi-C**, advanced imaging has confirmed that they are physical, three-dimensional structures within the cell nucleus.\n\n### How they are visualized\nBecause TADs are typically 100\u2013300 nm in physical size\u2014often below the diffraction limit of standard light microscopy\u2014scientists use the following methods to see them:\n\n*   **Super-Resolution Microscopy:** Techniques such as **STORM**, **SIM**, or **STED** provide the nanometer-scale resolution necessary to resolve the internal folding of chromatin.\n*   **Oligopaint FISH:** Researchers use thousands of short, fluorescent DNA probes to \"paint\" specific genomic regions. By labeling adjacent TADs with different colors, microscopy can reveal the physical boundaries between them.\n*   **Electron Microscopy (EM):** In some specialized setups, EM can be used to observe the dense packaging of chromatin fibers that constitute a domain.\n\n### What they look like\nUnder a super-resolution microscope, a TAD appears as a **compact, globular cluster** of DNA. Imaging has revealed that:\n1.  **Physical Reality:** The \"triangles\" seen on Hi-C heatmaps correspond to real, globular bundles of chromatin in the nucleus.\n2.  **Spatial Segregation:** Sequences within the same TAD intermingle frequently, while sequences in neighboring TADs are physically separated.\n3.  **Single-Cell Variability:** While TAD boundaries are stable in population-level sequencing (Hi-C), microscopy shows they are dynamic and can vary significantly from one individual cell to another.",
+  "question_id": "N004",
+  "run_id": "2026-04-26T02-27-58Z",
+  "entry_path": "./responses/run_2026-04-26T02-27-58Z/N004_gemini.json"
+}

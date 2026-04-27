@@ -1,0 +1,9 @@
+I will search for information on the fate of TADs during mitosis to provide a detailed explanation.
+
+During mitosis, Topologically Associating Domains (TADs) are largely disassembled and lost.
+
+As the cell transitions from interphase to mitosis, the genome undergoes a massive structural reorganization to facilitate chromosome condensation and segregation. The key events regarding TADs include:
+
+Disruption of Boundaries: The cohesin complex, which is responsible for maintaining the loops and boundaries that define TADs, is largely removed from the chromosome arms during prophase. Consequently, the distinct TAD structures observed in interphase disappear. Loss of Compartmentalization: In addition to TADs, the higher-order A/B compartments (which separate active and inactive chromatin) are also erased, leading to a loss of the typical interphase 3D genome architecture. Replacement by Mitotic Loops: While TADs vanish, they are replaced by a new organization. The condensin complex organizes the chromatin into a series of nested, stochastically positioned loops around a central axis, creating the highly compact "bottlebrush" structure characteristic of metaphase chromosomes. Re-emergence in G1: Immediately following mitosis, as the cell enters the G1 phase, TADs begin to reform. This re-establishment is rapid and appears to occur in a "bottom-up" fashion, where smaller loops form first and eventually coalesce into the full TAD structures seen in interphase.
+
+In essence, mitosis acts as a "reset" for the 3D genome architecture, clearing interphase structures to allow for physical transport of DNA before rebuilding them in the daughter cells.

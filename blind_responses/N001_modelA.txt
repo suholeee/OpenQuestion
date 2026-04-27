@@ -1,0 +1,21 @@
+Chromatin compaction sets how tightly DNA is packed, and that directly changes how chromatin moves, bends, and interacts.
+
+Less compact chromatin:
+- is more flexible and accessible
+- explores nuclear space more freely
+- shows faster local motion
+- more easily binds transcription factors, remodelers, and repair proteins
+
+More compact chromatin:
+- is stiffer and more constrained
+- has reduced diffusion and smaller-scale movement
+- forms more stable contacts within itself or with nuclear structures
+- is generally less accessible for transcription, replication, and repair
+
+Mechanistically, compaction changes dynamics by altering:
+- physical properties: polymer flexibility, volume, and entanglement
+- molecular crowding: dense packing limits motion
+- interaction frequency: compact regions make more internal contacts
+- protein binding: histones, linker histones, and condensate-forming factors can lock regions into slower states
+
+So the core idea is: chromatin compaction controls chromatin dynamics by tuning the balance between mobility and constraint. Open chromatin is typically more dynamic and reactive; compact chromatin is typically slower, more restricted, and more structurally stable.

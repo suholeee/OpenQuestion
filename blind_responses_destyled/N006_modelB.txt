@@ -1,0 +1,13 @@
+When transcription is blocked, chromatin structure shifts in several measurable ways:
+
+Local effects at affected genes:
+
+Loss of "open" marks: Active histone modifications (H3K4me3 at promoters, H3K36me3 in gene bodies, H3K27ac at enhancers) decay over time as the writers (e.g., SET1/COMPASS, SETD2) are recruited co-transcriptionally. Nucleosome refilling: RNA Pol II elongation normally evicts/displaces nucleosomes. Without it, gene bodies become more densely and regularly nucleosome-occupied, and the +1 nucleosome shifts back over the TSS. Repressive marks accumulate: H3K27me3 (PRC2) and H3K9me2/3 can spread into formerly active regions, and DNA methylation can creep into unmethylated CpG islands over longer timescales. Histone variant turnover stops: H3.3 and H2A.Z deposition is largely transcription-coupled, so their enrichment at active genes decays.
+
+Larger-scale effects:
+
+Compartment/TAD changes: Acute Pol II inhibition (e.g., triptolide, DRB, α-amanitin in Hi-C experiments) leaves TADs and CTCF/cohesin loops largely intact but weakens fine-scale A-compartment interactions and stripe-like contacts emanating from active promoters. Nuclear bodies dissolve: Nucleoli fragment when Pol I is inhibited; nuclear speckles and Cajal bodies reorganize without ongoing Pol II activity. Transcriptional condensates at super-enhancers disperse. R-loops and supercoiling redistribute: Negative supercoiling behind elongating polymerases is lost, which feeds back on chromatin accessibility at regulatory elements.
+
+Timescale matters: Minutes-to-hours of inhibition mostly affect histone marks and condensates; sustained blockage leads to heterochromatin spreading and stable silencing.
+
+The classic experimental tools for probing this are triptolide (blocks initiation), DRB/flavopiridol (blocks pause release), and α-amanitin (degrades Pol II) — each gives a slightly different snapshot depending on which step is inhibited.

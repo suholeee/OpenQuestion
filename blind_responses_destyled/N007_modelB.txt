@@ -1,0 +1,13 @@
+Cohesin's loop extrusion is limited by several mechanisms:
+
+CTCF boundary elements — CTCF proteins bound to DNA in a specific orientation act as roadblocks. Convergent CTCF sites (pointing toward each other) stall cohesin and define the borders of topologically associating domains (TADs).
+
+WAPL-mediated release — The cohesin unloader WAPL actively opens the cohesin ring, releasing it from DNA. This sets the residence time on chromatin (minutes), capping how long any single extrusion event can run.
+
+ATP/processivity limits — Extrusion requires ATP hydrolysis by the SMC ATPase heads, and the motor has finite processivity before it stalls or dissociates.
+
+Collisions — Encounters with other cohesin complexes, condensin, RNA polymerase, or replication machinery can stall or evict the complex.
+
+Cell-cycle regulation — In S/G2, sororin antagonizes WAPL on cohesive cohesin, but the extruding pool is still turned over; in mitosis, cohesin is largely removed from chromosome arms by the prophase pathway (WAPL + phosphorylation).
+
+The dominant boundary-defining mechanism in interphase mammalian cells is the CTCF + WAPL combination: WAPL sets the timer, CTCF sets the stopping points.

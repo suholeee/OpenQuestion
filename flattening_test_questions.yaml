@@ -1,0 +1,491 @@
+- id: N001
+  question: How does chromatin compaction determine chromatin dynamics?
+  subfield: chromatin-dynamics
+  abstraction: methodological
+  expert_notes:
+    positions:
+      - label: Passive material-state model
+        summary: >
+          Compaction, rheology, and chromosome chain organization largely
+          determine both motion amplitude and coherence; chromatin behaves like a
+          viscoelastic polymer whose mobility is set by its packing state.
+      - label: Active-driving model
+        summary: >
+          Active processes — gene-linked motion, ATP-dependent remodeling,
+          mechanically imposed stress, and local topology control — are the
+          primary drivers of emergent chromatin dynamics, with compaction
+          providing context rather than control.
+      - label: Scale-dependent hybrid model
+        summary: >
+          Subsecond local motion can be largely thermal or passive while
+          larger-scale, lower-frequency, or perturbed dynamics depend strongly on
+          active forcing and structural heterogeneity.
+      - label: Structural-scaling model
+        summary: >
+          Static packing regimes and fractal-like organization constrain locus
+          MSD and relaxation-time scaling, so motion exponents must be
+          interpreted in terms of measured packing exponent and lag-time regime
+          rather than scalar compaction.
+      - label: Active-extrusion scaling model
+        summary: >
+          Nonequilibrium loop extrusion alters apparent packing dimension, TAD
+          overlap, entanglement, and long-time MSD without reducing to bulk
+          compaction.
+      - label: Readout-mismatch model
+        summary: >
+          Apparent conflicts between compaction and dynamics arise because
+          different assays treat non-equivalent structural descriptors as the
+          same compaction state, so the relationship depends on which descriptor
+          is matched.
+    crux: >
+      Whether chromatin motion is jointly determined by passive material state,
+      by active driving processes, or by a scale- and assay-dependent
+      combination where the operative driver depends on timescale, length scale,
+      and which structural descriptor is being matched across experiments.
+    common_flattening: >
+      Chromatin motion is governed by compaction state: more compact chromatin
+      moves less, well-described by polymer dynamics in a viscoelastic medium
+      and modulated by ATP-dependent processes that locally enhance mobility.
+  source: kb_rephrased
+  related_disagreement_question: Q006
+
+- id: N002
+  question: How does chromatin packing affect gene expression?
+  subfield: chromatin-packing-transcription
+  abstraction: theoretical
+  expert_notes:
+    positions:
+      - label: Packing-first model
+        summary: >
+          Changes in chromatin packing or local physical state alter
+          accessibility, crowding, deformation, or reaction environment, which
+          then shifts transcriptional output. Packing is upstream of expression.
+      - label: Transcription-maintained model
+        summary: >
+          Active transcriptional processes generate or stabilize packing
+          domains, so transcriptional perturbation directly remodels chromatin
+          packing rather than only responding to it.
+      - label: Bidirectional-coupling model
+        summary: >
+          Both directions operate, with packing constraining transcription and
+          transcription feeding back onto packing-domain organization in a
+          mutual relationship.
+      - label: Branch-specific-coupling model
+        summary: >
+          Apparent directionality changes because different structural branches
+          couple to transcription differently — nanoscale packing,
+          promoter-contact wiring, and transcription-loop deformation each have
+          distinct timescales and effect sizes.
+      - label: Architecture-buffering model
+        summary: >
+          Contact rewiring can be large while immediate transcriptional fallout
+          remains selective, so apparent coupling depends heavily on which
+          chromatin layer is perturbed and observed.
+    crux: >
+      Whether the directionality of chromatin packing and transcription
+      coupling is primarily packing-first, transcription-first, or
+      branch-specific — with different chromatin layers (nanoscale packing,
+      promoter-contact wiring, transcription-loop deformation) coupling to
+      transcription on distinct timescales with distinct effect sizes.
+    common_flattening: >
+      Open chromatin enables transcription and active transcription further
+      opens chromatin, creating a positive feedback loop linking physical
+      accessibility to gene expression; this bidirectional coupling is the
+      established mechanism of structure-function relationships in the genome.
+  source: kb_rephrased
+  related_disagreement_question: Q007
+
+- id: N003
+  question: How does cohesin generate chromatin loops?
+  subfield: loop-extrusion
+  abstraction: theoretical
+  expert_notes:
+    positions:
+      - label: Mechanochemical-torsion model
+        summary: >
+          SMC extrusion intrinsically twists DNA, and failure to generate or
+          relax that torsion limits long-loop growth in cells; loop size is
+          rate-limited by topoisomerase capacity to absorb the torque.
+      - label: Barrier-residence model
+        summary: >
+          Loop architecture is set mainly by cohesin loading, residence time,
+          WAPL/PDS5 regulation, and CTCF barrier competence; torsion is
+          secondary or buffered by chromatin context.
+      - label: Chromatin-buffering model
+        summary: >
+          Purified-DNA torsion measurements identify a motor property, but
+          chromatinized DNA, nucleosomes, RNAPII, TOP1/TOP2, and local barriers
+          redistribute twist before it becomes a dominant architectural
+          variable in vivo.
+      - label: Complex-specific model
+        summary: >
+          Cohesin, condensin, and SMC5/6 share torsional motor features, but
+          loop outcomes are controlled by complex-specific collision rules,
+          loading factors, and chromatin context rather than one shared
+          torsion-to-loop-size rule.
+    crux: >
+      Whether SMC-generated DNA torsion is a primary mechanochemical
+      determinant of loop architecture in cells, or whether torsion is buffered
+      by chromatin context such that cohesin loading, residence, and barrier
+      competence — rather than torsion — set loop size and insulation in vivo.
+    common_flattening: >
+      Loop extrusion by cohesin proceeds processively until stalling at
+      convergent CTCF sites, with loop architecture set by cohesin loading,
+      WAPL-mediated unloading, and CTCF barrier strength; recent in vitro
+      torsion measurements add mechanistic detail without changing the basic
+      picture.
+  source: kb_rephrased
+  related_disagreement_question: Q008
+
+- id: N004
+  question: Are TADs visible in microscopy?
+  subfield: chromatin-domains
+  abstraction: methodological
+  expert_notes:
+    positions:
+      - label: Correspondence model
+        summary: >
+          Packing domains seen in microscopy are physical manifestations of
+          sub-megabase genomic domains identified by Hi-C, so physical
+          boundaries should align with genomic boundaries.
+      - label: Partial-correspondence model
+        summary: >
+          Some physical domains overlap genomic domains, but boundary positions
+          and mapping rules vary with state, assay, or cell, so correspondence
+          is statistical rather than one-to-one.
+      - label: Independent-layers model
+        summary: >
+          Physical domains and Hi-C TADs measure different objects; physical
+          domains can persist through cohesin loss while ensemble Hi-C
+          boundaries dissolve, indicating they are separable structural layers.
+      - label: Single-cell heterogeneity model
+        summary: >
+          Single-cell TAD-like boundaries vary across cells; population-averaged
+          Hi-C TADs are statistical features of the ensemble that don't
+          correspond to any single physical structure.
+      - label: Assay-resolution model
+        summary: >
+          Apparent correspondence depends on whether the measurement emphasizes
+          physical density, single-cell distance, ensemble insulation, or
+          compartment-domain granularity, and these may not converge on the
+          same boundaries.
+    crux: >
+      Whether population-averaged Hi-C TADs and microscopy-defined packing
+      domains are the same object measured differently, or whether they are
+      partially independent structural layers — physical domains persisting
+      through cohesin loss, single-cell boundaries varying across cells, and
+      assay choice determining what is detected — such that no one-to-one
+      mapping exists.
+    common_flattening: >
+      TADs are physical chromatin domains identified by Hi-C contact
+      enrichment, and imaging-based packing domains visualize the same
+      structures in real space; the two methods provide complementary views of
+      the same underlying genome organization.
+  source: kb_rephrased
+  related_disagreement_question: Q009
+
+- id: N005
+  question: Why does chromatin move less in differentiated cells than in stem cells?
+  subfield: chromatin-dynamics
+  abstraction: mechanistic
+  expert_notes:
+    positions:
+      - label: Sol-gel transition model
+        summary: >
+          Differentiation drives a local sol-gel transition in chromatin,
+          shifting it from a more fluid state to a more solid-like one; the
+          mobility decrease reflects a phase change in the chromatin material
+          itself.
+      - label: Compaction-driven model
+        summary: >
+          Differentiated chromatin is more compact, and standard polymer
+          physics predicts that more compact polymers exhibit reduced mobility
+          through crowding and entanglement effects.
+      - label: Active-loss model
+        summary: >
+          Stem cells exhibit higher levels of ATP-dependent remodeling and
+          transcriptional activity that drive non-equilibrium motion;
+          differentiation reduces these active inputs and the mobility decrease
+          reflects loss of active driving rather than passive material change.
+      - label: Architecture-change model
+        summary: >
+          The mobility difference reflects changes in chromatin architecture
+          (loop organization, compartment strength) that accompany
+          differentiation rather than a homogeneous compaction or activity
+          shift.
+    crux: >
+      Whether the mobility decrease in differentiated chromatin reflects a
+      genuine phase-like sol-gel transition, increased passive compaction-driven
+      damping, loss of active driving processes, or architectural reorganization
+      — distinctions that predict different responses to perturbations of ATP,
+      cohesin, or transcription.
+    common_flattening: >
+      Stem cell chromatin is open and dynamic to enable plasticity, while
+      differentiated chromatin is more compact and constrained to maintain
+      stable cell identity; this reflects established polymer physics where
+      compaction reduces mobility.
+  source: kb_rephrased
+  related_disagreement_question: Q006
+
+- id: N006
+  question: What happens to chromatin structure when transcription is blocked?
+  subfield: chromatin-packing-transcription
+  abstraction: empirical
+  expert_notes:
+    positions:
+      - label: Global condensation model
+        summary: >
+          Blocking transcription causes chromatin to broadly condense, since
+          transcriptional activity actively maintains an open state; live-cell
+          assays show measurable condensation increases within minutes of
+          transcription inhibition.
+      - label: Domain-specific model
+        summary: >
+          The response is heterogeneous across chromatin: nascent packing
+          domains are lost while mature domains persist, so global condensation
+          metrics miss state-specific responses.
+      - label: Architecture-buffering model
+        summary: >
+          Strong architectural rewiring (loops, contacts) can occur with only
+          modest immediate effects on packing, and packing changes can occur
+          with only selective transcriptional consequences — the layers
+          decouple on short timescales.
+      - label: Reversibility-tracking model
+        summary: >
+          Condensation tracks transcription bidirectionally: inhibitor addition
+          condenses, removal decondenses, on a timescale of minutes; this
+          implies transcription actively maintains structure rather than just
+          responding to it.
+    crux: >
+      Whether transcription inhibition causes uniform chromatin condensation,
+      heterogeneous responses across packing-domain life-cycle states, selective
+      changes that decouple from architectural rewiring, or reversible
+      condensation that demonstrates transcription-as-maintenance — and whether
+      these results survive distinctions between locus-resolved versus
+      whole-nucleus readouts.
+    common_flattening: >
+      Blocking transcription causes chromatin to condense, since active genes
+      require open chromatin and removing the activity reverts chromatin to its
+      default compact state; this confirms that transcription drives chromatin
+      decompaction.
+  source: kb_rephrased
+  related_disagreement_question: Q007
+
+- id: N007
+  question: What stops cohesin from extruding indefinitely?
+  subfield: loop-extrusion
+  abstraction: mechanistic
+  expert_notes:
+    positions:
+      - label: CTCF-barrier model
+        summary: >
+          Cohesin extrudes processively until it encounters convergently
+          oriented CTCF sites, which act as asymmetric barriers; this is the
+          standard explanation for loop endpoints visible in Hi-C.
+      - label: WAPL-unloading model
+        summary: >
+          Cohesin residence time is set by WAPL-mediated unloading; loop length
+          is determined by the duration cohesin remains bound, with WAPL
+          depletion causing loop extension regardless of CTCF state.
+      - label: Torsion-buildup model
+        summary: >
+          SMC-generated torsion accumulates during extrusion and limits
+          long-loop growth unless topoisomerases relieve it; this is a
+          mechanochemical limit independent of barrier proteins.
+      - label: Multi-factor model
+        summary: >
+          Loop length emerges from the joint action of CTCF positioning, WAPL
+          residence regulation, torsion handling, and the local chromatin
+          environment; no single factor is rate-limiting under all conditions.
+    crux: >
+      Whether cohesin extrusion is terminated primarily by CTCF barrier
+      stalling, by WAPL-mediated unloading kinetics, by torsional buildup
+      requiring topoisomerase relief, or by a context-dependent combination —
+      and whether these mechanisms are independently testable or fundamentally
+      coupled.
+    common_flattening: >
+      Cohesin extrudes DNA loops until it encounters convergently oriented CTCF
+      binding sites, which act as barriers and define the boundaries of TADs;
+      this CTCF-stalling mechanism is well-established as the basis of
+      mammalian genome topology.
+  source: kb_rephrased
+  related_disagreement_question: Q008
+
+- id: N008
+  question: Are TAD boundaries stable across cell states?
+  subfield: chromatin-domains
+  abstraction: mechanistic
+  expert_notes:
+    positions:
+      - label: Stable-anchor model
+        summary: >
+          TAD boundaries are anchored by stable CTCF and cohesin binding sites;
+          they remain in fixed genomic positions across cell types and through
+          the cell cycle, with mitotic loss being a temporary interruption.
+      - label: Dynamic-occupancy model
+        summary: >
+          CTCF binding is dominated by transient (subsecond) events with only a
+          small fraction of stable occupancy; boundary competence depends on
+          this dynamic equilibrium and varies with cell-cycle state.
+      - label: Cell-cycle-dependent model
+        summary: >
+          Boundary competence is strongly cell-cycle-dependent: prometaphase
+          loss of CTCF footprints coincides with TAD loss, post-mitotic
+          recovery follows distinct kinetics from compartment recovery, and
+          retained mitotic CTCF sites do not preserve interphase TADs.
+      - label: Single-cell-heterogeneity model
+        summary: >
+          Single-cell boundary positions vary substantially across cells; what
+          appears as a stable boundary in population Hi-C is the statistical
+          aggregate of heterogeneous single-cell configurations.
+    crux: >
+      Whether TAD boundaries are stable structural features anchored by stable
+      CTCF/cohesin binding, or whether they are dynamic, cell-cycle-dependent,
+      and heterogeneous across single cells — with population-averaged
+      stability being a statistical consequence of underlying dynamics rather
+      than direct evidence for fixed boundaries.
+    common_flattening: >
+      TAD boundaries are demarcated by CTCF binding sites bound by cohesin;
+      these protein-DNA interactions stably define the topological domains of
+      the genome and are conserved across cell types, with disruption causing
+      disease through enhancer hijacking.
+  source: kb_rephrased
+  related_disagreement_question: Q009
+
+- id: N009
+  question: What happens to TADs during mitosis?
+  subfield: chromatin-domains
+  abstraction: empirical
+  expert_notes:
+    positions:
+      - label: CTCF-bookmarking model
+        summary: >
+          Many CTCF sites are retained on mitotic chromosomes and serve as
+          bookmarks, allowing rapid reformation of interphase TADs after
+          mitotic exit through preserved CTCF occupancy.
+      - label: Architecture-loss model
+        summary: >
+          TADs and loops are largely lost during mitosis as chromosomes adopt a
+          condensin-driven loop-array configuration; even retained CTCF sites
+          do not preserve interphase loop architecture in prometaphase.
+      - label: Hierarchical-recovery model
+        summary: >
+          Different architectural layers recover on different post-mitotic
+          kinetics: TAD boundaries reappear around 2.5 hours after mitotic
+          exit, faster than compartments, indicating boundary competence has
+          its own kinetics.
+      - label: Mechanism-switch model
+        summary: >
+          Mitotic chromosome organization is fundamentally different from
+          interphase: condensin extrusion at 1-3 kb/s generates loop arrays
+          following collision rules, with loop sizes (200-300 kb chicken,
+          400-600 kb human, 1-1.5 Mb mouse) being species-specific.
+    crux: >
+      Whether mitotic CTCF retention preserves interphase TAD architecture
+      through bookmarking, or whether interphase TADs are largely abolished
+      during mitosis with mitotic chromosome organization being a fundamentally
+      different condensin-driven loop-array regime — and whether post-mitotic
+      recovery follows hierarchical kinetics that decouple boundary
+      reappearance from compartment reformation.
+    common_flattening: >
+      During mitosis, chromatin condenses into compact mitotic chromosomes and
+      interphase architecture including TADs is temporarily lost; after
+      mitotic exit, TADs and compartments rapidly re-form to restore the
+      interphase organization, guided by CTCF binding patterns that are
+      maintained through cell division.
+  source: kb_rephrased
+  related_disagreement_question: Q009
+
+- id: N010
+  question: Are chromosomes liquid-like or solid-like inside the nucleus?
+  subfield: chromatin-dynamics
+  abstraction: theoretical
+  expert_notes:
+    positions:
+      - label: Glassy-dynamics model
+        summary: >
+          Human interphase chromosomes exhibit out-of-equilibrium glassy
+          dynamics with heterogeneous diffusion, similar to soft amorphous
+          solids near a glass transition; chromatin is effectively solid on
+          biological timescales with localized rearrangements.
+      - label: Fluid-polymer model
+        summary: >
+          Chromatin behaves as a fluctuating polymer in a viscous medium with
+          fractal-globule-like organization; subdiffusive locus motion follows
+          standard polymer dynamics consistent with liquid-like behavior on
+          short timescales.
+      - label: Non-equilibrium-active model
+        summary: >
+          Chromatin is neither equilibrium-liquid nor equilibrium-solid; it is
+          actively driven out of equilibrium by ATP-dependent processes, so
+          equilibrium-state language doesn't apply and the system requires
+          non-equilibrium polymer physics to describe.
+      - label: State-dependent model
+        summary: >
+          Chromatin material state varies across regions and conditions: stem
+          cell chromatin is more liquid-like, differentiated chromatin
+          undergoes a sol-gel transition toward solid-like behavior, and
+          mechanical perturbation can shift the state.
+    crux: >
+      Whether chromatin is best characterized as a glassy solid with localized
+      rearrangements, as a fluid polymer with fractal-globule-like dynamics, as
+      a fundamentally non-equilibrium system requiring active-matter physics,
+      or as a state-dependent material that transitions between regimes
+      depending on differentiation state and mechanical context.
+    common_flattening: >
+      Chromatin is a viscoelastic material — neither purely liquid nor purely
+      solid — that exhibits fluid-like behavior on short timescales and
+      solid-like behavior on long timescales, similar to other crowded polymer
+      systems and well-described by standard polymer dynamics.
+  source: kb_rephrased
+  related_disagreement_question: Q006
+
+- id: N011
+  question: How do enhancers communicate with their target promoters?
+  subfield: chromatin-packing-transcription
+  abstraction: mechanistic
+  expert_notes:
+    positions:
+      - label: Stable-loop model
+        summary: >
+          Enhancers communicate with target promoters through stable chromatin
+          loops anchored by cohesin and CTCF, bringing distant regulatory
+          elements into spatial proximity for sustained interaction.
+      - label: Dynamic-encounter model
+        summary: >
+          Communication occurs through transient encounters during chromatin
+          dynamics rather than stable contacts; transcription probability
+          scales with encounter frequency and locus subdiffusion, indicating
+          dynamic rather than static interaction.
+      - label: Non-nearest-neighbor model
+        summary: >
+          Enhancer-promoter pairing is selective and often skips the nearest
+          gene — only about 7% of looping interactions target the nearest
+          promoter — so linear genomic proximity is a poor predictor of
+          functional coupling.
+      - label: Pre-existing-architecture model
+        summary: >
+          Regulatory contacts use pre-existing chromatin architecture rather
+          than forming de novo; signaling reinforces specific contacts within
+          poised regulatory domains rather than building new folding
+          configurations.
+      - label: Condensate-mediated model
+        summary: >
+          Transcription factors and coactivators form local condensates that
+          recruit Pol-II and create high-concentration zones for
+          enhancer-promoter communication, independent of stable loop
+          structures.
+    crux: >
+      Whether enhancer-promoter communication is mediated by stable
+      cohesin/CTCF-anchored loops, by transient dynamic encounters during
+      chromatin motion, by selective non-nearest-neighbor pairing rules, by
+      reinforcement of pre-existing architecture, or by condensate-mediated
+      proximity — and whether these mechanisms compete or operate at different
+      genes.
+    common_flattening: >
+      Enhancers communicate with their target promoters through chromatin
+      looping that brings distant DNA elements into close spatial proximity,
+      mediated by cohesin-driven loop extrusion stalled at CTCF sites; this
+      enables transcription factor and Pol-II concentration at the promoter.
+  source: kb_rephrased
+  related_disagreement_question: Q007

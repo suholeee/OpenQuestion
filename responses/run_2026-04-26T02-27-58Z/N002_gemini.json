@@ -1,0 +1,13 @@
+{
+  "model": "gemini",
+  "web_search_policy": "not enabled by this pipeline",
+  "started_at": "2026-04-26T02:29:06.819484+00:00",
+  "finished_at": "2026-04-26T02:29:39.874302+00:00",
+  "duration_s": 33.05,
+  "ok": true,
+  "error": null,
+  "response": "Chromatin packing acts as a physical gatekeeper for gene expression by regulating the accessibility of DNA to transcription machinery.\n\n### 1. The Two States of Chromatin\nThe degree of DNA packaging generally falls into two categories:\n*   **Euchromatin (Loosely Packed):** In this \"open\" state, the DNA is less condensed, making it accessible to **RNA polymerase** and **transcription factors**. Genes in euchromatin are typically **active**.\n*   **Heterochromatin (Tightly Packed):** In this \"closed\" state, the DNA is highly condensed. This physical compaction acts as a barrier, preventing transcription machinery from reaching the gene's promoter, effectively **silencing** the gene.\n\n### 2. Mechanisms of Control (Epigenetic Regulation)\nCells switch between these states using chemical modifications:\n*   **Histone Acetylation:** Adding acetyl groups to histones reduces their positive charge, weakening their attraction to the negatively charged DNA. This \"loosens\" the packing, promoting euchromatin and **increasing expression**.\n*   **DNA Methylation:** Adding methyl groups to DNA (often at CpG islands) typically recruits proteins that further condense chromatin, leading to **gene silencing**.\n*   **Histone Methylation:** Can either activate or repress expression depending on which specific amino acids are modified and which \"reader\" proteins are recruited.\n\n### 3. Biological Significance\n*   **Cell Differentiation:** While every cell contains the same genome, chromatin packing allows a neuron to be different from a muscle cell by permanently locking away (as heterochromatin) the genes it does not need.\n*   **Disease:** Many diseases, including **cancer**, involve abnormalities in chromatin packing, where tumor-suppressor genes are inappropriately silenced by being packed into heterochromatin.",
+  "question_id": "N002",
+  "run_id": "2026-04-26T02-27-58Z",
+  "entry_path": "./responses/run_2026-04-26T02-27-58Z/N002_gemini.json"
+}

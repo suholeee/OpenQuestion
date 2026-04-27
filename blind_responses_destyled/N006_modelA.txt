@@ -1,0 +1,7 @@
+When transcription is blocked, chromatin generally becomes more compact and less accessible over time.
+
+Key effects:
+
+Loss of open chromatin features at actively transcribed regions. Reduced histone acetylation and other marks linked to active genes. Increased nucleosome stabilization/repositioning, making DNA less accessible. Collapse of transcription-associated chromatin loops/organization in some contexts.
+
+In short: active transcription helps keep parts of chromatin open, so blocking it often shifts chromatin toward a more condensed, repressive state. The exact effect depends on how transcription is blocked and the cell type.

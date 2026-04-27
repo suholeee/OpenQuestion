@@ -1,0 +1,11 @@
+Not directly in routine microscopy.
+
+TADs, or topologically associating domains, are chromatin interaction domains defined mainly by 3C/Hi-C type assays, not by standard light microscopy. They are usually too small and too abstracted as interaction patterns to be cleanly “seen” as distinct structures in ordinary microscopy images.
+
+With specialized methods, you can infer or visualize TAD-like organization:
+
+super-resolution DNA FISH, multiplexed imaging of chromatin loci, and live-cell tagging of specific genomic regions.
+
+Even then, what you see is usually the spatial arrangement of labeled loci, not a crisp visible boundary labeled “this is a TAD.”
+
+So the short answer is: not in conventional microscopy; only indirectly or with specialized high-resolution genomic imaging methods.

@@ -1,0 +1,9 @@
+Yes, TADs (Topologically Associating Domains) are visible in microscopy, though it took advances in imaging technology to see them directly.
+
+Key methods:
+
+Super-resolution microscopy (STORM, PALM): Bintu et al. (2018, Science) used multiplexed FISH with super-resolution to trace chromatin at ~30 kb resolution in single cells, directly visualizing TAD-like globular domains. Oligopaint FISH: Allows labeling of specific genomic regions to see TAD boundaries and contacts. Hi-M / ORCA / DNA-MERFISH: Sequential FISH approaches that reconstruct 3D chromatin folding, revealing TAD structures in individual cells. Live-cell imaging: With CRISPR-based labeling (e.g., dCas9-fluorophore systems) to watch TAD-scale dynamics in real time.
+
+Important caveat: Single-cell imaging revealed that TADs are not static structures — they're highly variable between cells. The crisp TAD squares seen in Hi-C maps are population averages. In any individual cell, domain boundaries fluctuate, and "TAD-like" structures form even in cells depleted of cohesin (though less consistently positioned). This was a significant finding because it reshaped how the field thinks about TADs as dynamic, probabilistic structures rather than fixed compartments.
+
+So microscopy doesn't just confirm Hi-C — it adds the single-cell dimension that bulk Hi-C averages out.
