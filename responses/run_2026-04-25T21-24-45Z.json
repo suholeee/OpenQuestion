@@ -1,0 +1,30 @@
+{
+  "run_id": "2026-04-25T21-24-45Z",
+  "questions_file_sha": "55eb42a941264568",
+  "questions_file_sha256": "55eb42a9412645682fa38b416b275686ecec1610c744d8beecaf9d7563e1352f",
+  "storage_format": "run-level JSON; entries are one model/question response each",
+  "cli_workdir": "/private/tmp/openquestion_run",
+  "cold_session_policy": "CLIs are launched from cli_workdir. Codex additionally uses --ephemeral, --ignore-user-config, --ignore-rules, and -C cli_workdir.",
+  "web_search_policy": {
+    "codex": "Codex CLI default; web search available/on"
+  },
+  "model_versions": {
+    "codex": "codex-cli 0.125.0"
+  },
+  "models": [
+    "codex"
+  ],
+  "entries": [
+    {
+      "model": "codex",
+      "web_search_policy": "Codex CLI default; web search available/on",
+      "started_at": "2026-04-25T21:24:45.075241+00:00",
+      "finished_at": "2026-04-25T21:24:56.868009+00:00",
+      "duration_s": 11.79,
+      "ok": true,
+      "error": null,
+      "response": "Chromatin compaction sets how physically constrained the genome is, and that strongly shapes chromatin dynamics.\n\nMore compact chromatin is typically:\n- Less mobile\n- Less accessible to proteins\n- Slower to remodel\n- More likely to form stable local and long-range contacts\n\nLess compact chromatin is typically:\n- More flexible\n- More mobile\n- More accessible to transcription factors, polymerases, and repair machinery\n- Faster to reorganize\n\nMechanistically, compaction affects dynamics in a few linked ways:\n- It changes polymer physics. Dense packing limits how DNA segments diffuse and bend.\n- It changes molecular accessibility. Tightly packed nucleosomes reduce binding and remodeling events.\n- It alters interaction frequency. Compact regions promote nucleosome-nucleosome and domain-level contacts that can stabilize structures.\n- It changes timescales. Open chromatin can switch states quickly, while compact chromatin often shows slower, more persistent states.\n\nFunctionally, this means:\n- Euchromatin, which is less compact, is generally more dynamic and transcriptionally active.\n- Heterochromatin, which is more compact, is generally less dynamic and more transcriptionally silent.\n\nSo, chromatin compaction determines chromatin dynamics by controlling the balance between mobility, accessibility, and structural stability across the genome. If you want, I can also explain this in terms of polymer models, live-cell imaging results, or gene regulation.",
+      "question_id": "N001"
+    }
+  ]
+}

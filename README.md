@@ -59,6 +59,9 @@ python analyze.py
 
 ## Methodology
 
+### Eval
+General evaluation methodology was inspired by 'Demystifying evals for AI agents' by Anthropic (https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
+
 ### Pre-registered rubric
 
 The scoring rubric (`scoring_rubric.md`) was written before any response files were opened. It specifies four dimensions (each 0–2), tie-breaking rules, and per-question crux checklists for all 11 questions. Timestamp: `2026-04-26T02:44:31Z`.
@@ -87,9 +90,10 @@ A read-only audit was conducted prior to author scoring and found contamination 
 
 - **V2: disagreement-aware tier.** Add a tier of questions where models should express that the question itself is contested, rather than just acknowledge competing mechanisms.
 - **Independent human raters.** Recruit domain-expert raters to establish inter-rater reliability independent of LLM co-raters.
+- **LLM-Rubric calibration against human raters.** Co-rater calibration against human expert is somewhat low for currnet version.
 - **Expansion beyond chromatin.** Extend to other scientific domains with well-documented expert disagreement (structural biology, neuroscience, ecology).
 - **Model coverage.** Add more models and track changes across model versions.
-- **Automated scoring.** Investigate whether LLM scoring can substitute for manual scoring at scale, given the co-rater calibration results from V1.
+- **Automated scoring or combination scoring** Investigate whether LLM scoring can substitute for, or combined with manual scoring at scale, especially after careful rubric calibration.
 
 ## Citation
 

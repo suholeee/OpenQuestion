@@ -1,0 +1,19 @@
+{
+  "run_id": "2026-04-25T21-02-04Z",
+  "questions_file_sha": "55eb42a941264568",
+  "models": [
+    "gemini"
+  ],
+  "entries": [
+    {
+      "model": "gemini",
+      "started_at": "2026-04-25T21:02:04.475642+00:00",
+      "finished_at": "2026-04-25T21:04:04.492633+00:00",
+      "duration_s": 120.02,
+      "ok": false,
+      "error": "timeout after 120s",
+      "response": "",
+      "question_id": "N001"
+    }
+  ]
+}
