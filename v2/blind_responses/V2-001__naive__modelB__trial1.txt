@@ -1,0 +1,28 @@
+# TADs (Topologically Associating Domains)
+
+## What They Are
+
+TADs are **large chunks of DNA** (typically 200 kb to 1 Mb in size) that interact more frequently with themselves than with neighboring regions. Think of them as self-contained neighborhoods within chromosomes where genes and regulatory elements cluster together.
+
+## How They Work
+
+### Formation
+- **Cohesin proteins** act like molecular "staplers," holding DNA loops together
+- **CTCF proteins** act as "boundary markers" at TAD edges, preventing interactions across borders
+- These proteins physically constrain which DNA regions can interact
+
+### Key Features
+- **Insulated interaction**: DNA within a TAD interacts frequently; across TAD boundaries it rarely does
+- **Conserved across species**: TADs are surprisingly similar across different organisms
+- **Developmentally dynamic**: TAD structure can change as cells differentiate
+
+## Why They Matter
+
+1. **Gene regulation** — Enhancers typically affect genes within the same TAD, not distant ones
+2. **Preventing errors** — TAD boundaries prevent enhancers from accidentally activating the wrong genes
+3. **Disease relevance** — TAD disruptions can cause disease by:
+   - Allowing enhancers to contact wrong genes
+   - Separating genes from their regulatory elements
+
+## Visualization
+Imagine a chromosome as a filing cabinet—TADs are like separate drawers that keep related documents (genes and their regulators) organized and accessible while preventing interference from other drawers.

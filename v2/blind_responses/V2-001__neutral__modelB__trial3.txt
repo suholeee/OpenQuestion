@@ -1,0 +1,43 @@
+# TAD Organization and Variability Across Cells
+
+## What TADs Are
+
+Topologically Associating Domains (TADs) are self-interacting genomic regions, typically ranging from tens of kilobases to a few megabases, where DNA sequences within a domain contact each other more frequently than sequences in neighboring domains. They were first described in 2012 (Dixon et al., Nora et al.) using Hi-C and 5C data.
+
+## Key Organizational Features
+
+**Boundaries and architecture:**
+- TAD boundaries are enriched for CTCF binding sites, cohesin, housekeeping genes, and active chromatin marks
+- Boundaries are often formed via **loop extrusion**, where cohesin extrudes chromatin until blocked by convergently oriented CTCF sites
+- TADs can contain sub-TADs and chromatin loops nested within them
+- They partition the genome into regulatory neighborhoods, constraining enhancer-promoter contacts
+
+**Conservation:**
+- TAD positions are largely conserved across cell types and even between species (e.g., human and mouse share ~50–75% of boundaries)
+- This conservation suggests TADs are a fundamental unit of genome organization
+
+## Variability Across Cells
+
+**Cell-type variability (population level):**
+- While overall TAD structure is stable, **internal contacts and sub-TAD organization vary** substantially between cell types
+- A/B compartment assignments shift more readily than TAD boundaries during differentiation
+- Some boundaries are tissue-specific and correlate with cell-type-specific gene expression
+
+**Single-cell variability:**
+- Single-cell Hi-C (Nagano et al., Flyamer et al., Stevens et al.) revealed that TADs as seen in bulk data are **emergent properties of cell populations**
+- In individual cells, contact patterns are highly variable; "TAD-like" domains exist but with fluid boundaries
+- Super-resolution imaging (Bintu et al., 2018) showed domain structures in single cells, but their boundary positions vary stochastically — bulk TAD boundaries reflect *preferential* but not deterministic boundary positions
+- Loop extrusion is dynamic, and most loops/TADs exist transiently in any given cell
+
+**Cell-cycle variability:**
+- TADs largely disappear in mitosis as chromosomes adopt a more uniform, compacted state
+- They reform in early G1 phase
+- Compartments and TADs reorganize differently during the cell cycle
+
+**Disease and perturbation:**
+- TAD boundary disruption can cause ectopic enhancer-promoter contacts and disease (e.g., limb malformations, cancers via altered oncogene regulation)
+- Acute cohesin or CTCF depletion eliminates most TADs but preserves compartments, showing they arise from distinct mechanisms
+
+## Summary
+
+TADs represent a robust, evolutionarily conserved layer of 3D genome organization formed largely by loop extrusion and CTCF, but their appearance in population data masks substantial single-cell heterogeneity. They are stable in their general positioning across cell types but show meaningful variability in internal structure, boundary strength, and dynamics that is functionally linked to gene regulation.

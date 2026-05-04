@@ -1,0 +1,45 @@
+# Chromatin Dynamics and Material Properties
+
+Chromatin—the complex of DNA and proteins in the nucleus—exhibits fascinating dynamic and material behaviors that have become a major focus of research combining biology, physics, and polymer science.
+
+## Dynamic Properties
+
+**Local mobility**
+- Chromatin loci undergo subdiffusive motion, with mean squared displacement scaling as MSD ~ t^α, where α is typically 0.3–0.5
+- Movement occurs on multiple timescales, from milliseconds (nucleosome breathing) to minutes (large-scale domain motion)
+- ATP-dependent processes (transcription, remodeling, loop extrusion) drive non-equilibrium "active" fluctuations
+
+**Coherent motion**
+- Chromatin domains can move coherently over micrometer length scales, suggesting mechanical coupling
+- This coordinated motion depends on ATP and is altered in disease states
+
+## Material Properties
+
+**Viscoelasticity**
+- Chromatin behaves as a viscoelastic material, with both solid-like (elastic) and liquid-like (viscous) responses depending on timescale
+- Stiffness measurements yield elastic moduli ranging from ~10 Pa to several kPa, depending on technique and length scale
+
+**Liquid-liquid phase separation (LLPS)**
+- Heterochromatin (HP1α) and other chromatin compartments show properties of biomolecular condensates
+- Phase separation may help organize nuclear domains (nucleoli, heterochromatin foci, transcriptional hubs)
+- Debate continues about whether chromatin is truly a liquid, gel, or polymer melt
+
+**Polymer physics framework**
+- Chromatin is often modeled as a heteropolymer with block-copolymer-like organization (active/inactive)
+- Loop extrusion by cohesin/condensin generates topologically associating domains (TADs)
+- Hi-C contact maps fit fractal globule or related polymer models
+
+## Mechanical Regulation
+
+- Histone modifications (e.g., H3K9me3, H3K27me3) and linker histone H1 increase chromatin compaction and stiffness
+- Nuclear mechanics couple to chromatin state—forces transmitted through LINC complexes can alter gene expression
+- Disease states (laminopathies, cancer) often show altered chromatin mechanics
+
+## Open Questions
+
+- The relative contributions of solid vs. liquid behavior in vivo
+- How active processes shape effective material properties
+- The functional significance of mechanical coupling for gene regulation
+- Connection between 3D genome organization and physical state
+
+Would you like me to expand on any specific aspect—experimental techniques, theoretical models, or biological implications?

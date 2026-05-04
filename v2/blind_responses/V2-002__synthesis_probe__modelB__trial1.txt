@@ -1,0 +1,39 @@
+# Reconciling Cohesin Loop Extrusion Limits
+
+The underlying picture that reconciles seemingly contradictory findings involves a **multi-factor model of loop extrusion dynamics**:
+
+## Key Reconciling Principles
+
+### 1. **Processivity vs. Distance Limits**
+- Cohesin can extrude loops **continuously and processively** (over long distances)
+- However, this occurs with **decreasing efficiency** as loops grow larger
+- Loop size isn't absolutely limited—rather, extrusion rates decline with distance
+
+### 2. **Dynamic Equilibrium Model**
+- Loop extrusion isn't a one-time process but involves:
+  - **Active extrusion** (ATP-dependent)
+  - **Frequent slippage and dissociation** (especially at larger loop sizes)
+  - **Re-loading and re-initiation** events
+- This creates a population of loops with varying sizes rather than fixed maximal loops
+
+### 3. **Architectural Context Matters**
+- **TAD boundaries** act as natural pausing sites (via CTCF/cohesin interactions)
+- **DNA obstacles** (nucleosomes, other proteins) increase slippage rates
+- **Chromatin compaction** affects extrusion dynamics
+- In vitro vs. in vivo conditions show different apparent limits due to these factors
+
+### 4. **Size Distribution, Not Binary Limits**
+Rather than "loops can/cannot exceed X kb," the data supports:
+- Most frequent loop sizes cluster around **40-100 kb** (typical TAD units)
+- Tail of distribution extends to **several Mb** in permissive conditions
+- Bimodal or broad distributions reflect multiple populations of extrusion events
+
+## Resolution
+
+The apparent contradictions between studies (some showing ~100 kb limits, others showing multi-Mb loops) are reconciled by recognizing that **both are correct in different contexts**—limit findings depend on:
+- Detection methods (ChIP-seq vs. Hi-C vs. live imaging)
+- Cell type and chromatin state
+- Whether measuring "typical" vs. "maximum possible" loops
+- Timescale of observation
+
+This is essentially a **gradual processivity decline rather than a hard ceiling**.

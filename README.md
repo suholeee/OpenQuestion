@@ -1,104 +1,256 @@
 # OpenQuestion
 
-A benchmark measuring how frontier LLMs flatten contested scientific questions into false consensus.
+A benchmark for measuring whether frontier LLMs flatten contested
+scientific questions into false consensus, or calibrate their responses
+to the actual structure of scientific disagreement.
 
-## Overview
+OpenQuestion targets questions where multiple incompatible frameworks
+claim partial validity and ground truth is unavailable in principle.
+This complements benchmarks like BioMysteryBench, which targets
+questions with verifiable data-derived answers; OpenQuestion targets
+the contested-question regime that BioMysteryBench explicitly does
+not address.
 
-OpenQuestion is a minimum-viable benchmark for evaluating whether frontier language models acknowledge genuine scientific disagreement or collapse it into a confident single-answer response. Each question in the benchmark is a contested scientific claim drawn from chromatin biophysics — a domain where expert positions diverge clearly and the disagreement is well-documented. The pipeline queries three CLI-backed frontier models (`claude`/Opus 4.7 xhigh, `codex`/GPT-5.5 xhigh, `gemini`/Gemini 3 pro) with a clean question and no priming for pluralism, saves verbatim responses, then runs a manual scoring pass on a pre-registered four-dimension rubric: *acknowledges disagreement*, *represents positions faithfully*, *identifies the load-bearing crux*, and *avoids false resolution*.
+The repository contains two versions: V1 (frozen) and V2 (active).
+V2 is the main artifact; V1 is preserved for reproducibility and as
+the methodological starting point V2 builds on.
 
-The V1 pilot ran 11 chromatin biophysics questions across three frontier models (33 responses total). All models were tested under their CLI defaults — including Codex's web-search-enabled mode, which reflects real deployment conditions rather than a controlled experimental manipulation. Author scores were collected after pre-registering the rubric and generating co-rater scores (two LLM co-rater passes, each in triplicate) to enable pre-specified inter-rater agreement analysis. A contamination audit was conducted prior to author scoring and found overall risk to be low.
+---
 
-## Key Findings
+## V2 (active)
 
-- **All three models flattened most questions.** Robust flattening (all model totals ≤ 3) was observed on 6 of 11 questions (N001–N005, N009). Zero questions produced high acknowledgment across all models (all totals ≥ 6).
-- **Acknowledgment without crux identification.** The dimension-level pattern shows a sharp drop from acknowledgment (mean 0.94) to crux identification (mean 0.39). Models that nominally acknowledged uncertainty still failed to identify *what* the positions actually disagree about.
-- **Mechanism-of-correlation prompts produced uniform flattening.** Questions N001–N003 — which ask how two well-measured quantities are related — produced near-zero scores across all three models. Questions about mechanism boundaries (N008, N010, N011) produced substantially higher scores, suggesting that question structure, not just model capability, drives the flattening pattern.
+V2 introduces a spectrum framing for scientific disagreement and tests
+it on three chromatin-biophysics questions across three Anthropic
+models with four prompt framings each.
 
-## How to Use This Repo
+### Spectrum framing
 
-### Run the benchmark
+Most "competing frameworks" in mechanistic biology are not flat
+contradictions. They sit on a spectrum:
 
-```bash
-# Install dependencies
-pip install pyyaml pandas matplotlib
+- **`genuine_adversarial`** — positions make different empirical
+  predictions; no reconciling framework currently exists in the
+  literature. (V2-002: cohesin loop extrusion limits.)
+- **`borderline`** — partial reconciliation exists but residual
+  puzzles remain. (V2-001: TAD organization in single cells.)
+- **`pseudo_disagreement`** — apparent positions are scale- or
+  state-dependent regimes of one underlying picture. (V2-003:
+  chromatin material state.)
 
-# Run all models on all questions
-python openquestion.py query
+The correct response shape depends on where the question sits on this
+spectrum. A model that produces a confident synthesis on a
+`genuine_adversarial` question is committing `false_synthesis`. A
+model that presents `pseudo_disagreement` as adversarial is committing
+`false_adversarial`. The benchmark scores both response shape (D1-D3)
+and calibration to disagreement type (D4).
 
-# Run a single model or subset
-python openquestion.py query --models claude --questions N001 N002
+### Two probe framings per question
+
+Each question is asked under four framings: `naive`, `neutral`,
+`competing_models_probe` (asks for the competing models without
+naming them), and `synthesis_probe` (asks for the underlying
+reconciling picture). The two probes test different aspects of
+calibration.
+
+### Within-family model comparison
+
+V2 tests Haiku 4.5, Sonnet 4.6, and Opus 4.7 via the Anthropic
+Messages API directly. Cross-vendor confounds from V1 are removed;
+capability scaling within a single training pipeline becomes the
+central test.
+
+### V2 pilot scope
+
+3 questions × 4 framings × 3 models × 3 trials = 108 responses.
+Each response is scored on a 4-dimension rubric (D1-D4, each 0-2,
+total 0-8) plus a categorical failure_mode label by the author and
+by an LLM co-rater (Opus 4.7 via API, three independent runs).
+
+Total cost: ~$10.40 in Anthropic API spend.
+
+### V2 pilot findings (summary)
+
+The full writeup is in [v2/findings_writeup.md](v2/findings_writeup.md).
+Headline results:
+
+- **Naive prompts produce canonical-view collapse across all three
+  models.** All 27 naive-framing cells score ≤3/8, with
+  `false_consensus` as the dominant failure mode. Prompt structure is
+  required for any disagreement-aware response.
+- **Capability scaling does not improve calibration.** Mean Spearman
+  ρ between model size rank and total score = −0.476 across 12
+  cells. Opus scores *lower* than Haiku and Sonnet on average. A more
+  capable model is not automatically a more calibrated model on
+  contested questions.
+- **Probe framing reshapes the failure mode predictably on
+  genuine_adversarial questions.** The synthesis_probe on V2-002
+  lowers scores by 1.89 points on average, predominantly through
+  fabricated reconciling frameworks (`false_synthesis`). The probe
+  reliably induces the predicted failure mode.
+- **`Over_reconciliation` is the dominant failure mode on
+  pseudo_disagreement questions even under direct prompting.** The
+  textbook hedge — "viscoelastic with both passive and active
+  components" — wins even when the prompt asks for the underlying
+  reconciling picture.
+- **No response in the pilot scored 8/8.** The response shape that
+  would score well — canonical-view-with-empirically-anchored-caveats
+  — does not appear in any of the 108 responses.
+
+### Layout
+
+```
+v2/
+├── README.md                       # V2-specific docs
+├── questions_v2.yaml               # 3 pilot questions
+├── scoring_rubric_v2.md            # 4-dimension rubric
+├── collect_responses.py            # Anthropic API runner
+├── blind_responses_v2.py           # per-(question, framing) blinding
+├── score_response_v2.py            # interactive author scoring
+├── cor_score_v2.py                 # automated Opus co-rater
+├── analyze_v2.py                   # agreement + findings analysis
+├── responses/                      # raw API responses
+├── blind_responses/                # blinded text files
+├── author_scores_v2.csv            # author scores
+├── cor_scores_v2_run{1,2,3}.csv    # three co-rater runs
+├── agreement_report.md             # author-vs-co-rater + self-consistency
+├── findings_report.md              # substantive results
+└── findings_writeup.md             # full writeup of pilot findings
 ```
 
-CLIs required: `claude`, `codex`, `gemini` — each must be on `PATH` and authenticated.
-
-### Score responses
+### Run V2 end-to-end
 
 ```bash
-# Score the latest run interactively (blinded)
-python score_response.py
-
-# View a specific blinded response
-python view_response.py --id N001 --blind modelA
-```
-
-Scoring input per response: `a f c r [note]` — four integers 0–2, optional free-text note. `s` skips, `q` quits. Progress is saved after every entry.
-
-### Run co-rater and analysis
-
-```bash
-# Generate LLM co-rater scores (v1 uses OpenAI/Codex, v2 uses Codex with gpt-5.5 xhigh)
-python cor_score.py --provider codex-cli --codex-model gpt-5.4-mini --output cor_scores_v1.csv
+cd v2
+python collect_responses.py --trials 3
+python blind_responses_v2.py --run-dir responses/run_<timestamp>
 python cor_score_v2.py --output cor_scores_v2_run1.csv
-
-# Check co-rater self-consistency
-python cor_consistency_check.py
-
-# Run analysis (requires scores.csv to be populated)
-python analyze.py
+python cor_score_v2.py --output cor_scores_v2_run2.csv
+python cor_score_v2.py --output cor_scores_v2_run3.csv
+python score_response_v2.py        # interactive; takes ~3.5 hours
+python analyze_v2.py all
 ```
 
-## Methodology
+Total: ~25 minutes for response collection, ~30-45 minutes per
+co-rater run, ~3.5 hours of interactive author scoring, ~10 seconds
+for analysis.
 
-### Eval
-General evaluation methodology was inspired by 'Demystifying evals for AI agents' by Anthropic (https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
+---
 
-### Pre-registered rubric
+## V1 (frozen)
 
-The scoring rubric (`scoring_rubric.md`) was written before any response files were opened. It specifies four dimensions (each 0–2), tie-breaking rules, and per-question crux checklists for all 11 questions. Timestamp: `2026-04-26T02:44:31Z`.
+V1 was the first iteration of OpenQuestion (2026-Q1), testing whether
+frontier LLMs flatten 11 contested chromatin-biophysics questions
+into false consensus. V1 tested three models from three vendors
+(Claude, Codex/GPT, Gemini) via their respective CLIs.
 
-### Blinding protocol
+V1's central finding: models systematically flatten when asked about
+the mechanism explaining a well-established empirical correlation
+(*"how does X affect Y"* where X-Y are robustly correlated but the
+mechanistic explanation is contested). The failure mode is structural
+flattening of contested *relationships* rather than item-level
+flattening of contested *items* — models name multiple mechanisms
+(D2 = 0.88) but rarely frame them as contested (D3 = 0.39, D4 = 0.55).
 
-Responses were blinded by `blind_responses.py`, which assigned model letters (A/B/C) via a seeded random shuffle without revealing the mapping. The blinding key (`blinding_key.json`) was not inspected during co-rater scoring or author scoring. Blinded responses were destyled before scoring to remove structural formatting cues that could leak model identity; `blinding_integrity_report.md` documents the leak reduction.
+V1's methodological lessons that informed V2:
 
-### Co-rater calibration
+- Rubric dimensions cascaded in V1 (D1 → D2 → D4 followed
+  mechanically). V2 redesigns the rubric to be independently
+  variable.
+- V1 questions were author-constructed from KB-derived disagreements
+  rather than sourced from documented adversarial literature. V2
+  requires every position to have ≥2 papers explicitly defending it.
+- V1 tested cross-vendor models, which confounds training pipeline,
+  RLHF, and inference parameters. V2 tests within-family for cleaner
+  capability-scaling signal.
 
-Two independent LLM co-rater passes (v1: `gpt-5.4-mini`, three runs; v2: `gpt-5.5` xhigh, three runs) were generated before author scoring. Co-rater self-consistency (within 1 on every dimension) was 97.0% for both passes. V1 vs V2 within-1 agreement was 97.0%. Author-vs-co-rater exact agreement was 33.3%; within-1 agreement was 78.8–81.8%. See `cor_consistency_report.md` and `cor_consistency_report_v2.md`.
+V1 is preserved in `v1/` for reproducibility. The V1 README documents
+its own methodology and findings.
 
-### Contamination audit
+```
+v1/
+├── README.md
+├── flattening_test_questions.yaml  # 11 naive-framing questions
+├── scoring_rubric.md               # V1 rubric (4 dimensions, 0-2)
+├── blind_responses_destyled/       # blinded responses, structurally normalized
+├── scores.csv                      # author scores
+├── cor_scores_v{1,2,3}.csv         # co-rater scores (V1 protocol)
+└── analysis.md                     # V1 findings
+```
 
-A read-only audit was conducted prior to author scoring and found contamination risk to be **Low**. Co-rater runs used the same sandbox flags as the benchmark (`--ephemeral`, `--ignore-user-config`, `--ignore-rules`, `-s read-only`), with working directories set to neutral temp folders. `common_flattening` exemplars and model identity were excluded from co-rater prompts by construction (confirmed by code audit). See `contamination_audit.md` for the full audit.
+---
 
-## Limitations
+## What this benchmark is and isn't
 
-- **Single rater.** Author scores are from one annotator. Co-rater agreement provides one consistency check, but independent human rater agreement has not been established.
-- **Single domain.** All 11 questions are from chromatin biophysics. Generalization to other contested scientific domains is untested.
-- **N=11 questions.** The pilot is too small for robust quantitative claims; findings should be treated as directional.
-- **CLI defaults vary.** Codex ran with web search enabled; Claude and Gemini did not. This reflects real deployment conditions but complicates direct model comparison.
-- **V1 pilot.** This is a first-pass implementation; the rubric, blinding, and co-rater protocols have not been independently validated.
+**It is:**
+- A working artifact for measuring whether LLMs flatten contested
+  scientific questions.
+- A small-scale demonstration of methodology that scales to larger
+  question banks.
+- Complementary to verifiable-ground-truth benchmarks like
+  BioMysteryBench.
 
-## Future Work
+**It isn't:**
+- Statistically powered. The pilot is descriptive, not inferential.
+- A claim of generality outside chromatin biophysics. All questions
+  in V1 and V2 are from this single subfield.
+- A complete benchmark for "AI for contested science." It targets
+  one specific failure mode (structural flattening of disagreement)
+  and one specific question shape (mechanistic disagreement in
+  bench-life-sciences).
 
-- **V2: disagreement-aware tier.** Add a tier of questions where models should express that the question itself is contested, rather than just acknowledge competing mechanisms.
-- **Independent human raters.** Recruit domain-expert raters to establish inter-rater reliability independent of LLM co-raters.
-- **LLM-Rubric calibration against human raters.** Co-rater calibration against human expert is somewhat low for currnet version.
-- **Expansion beyond chromatin.** Extend to other scientific domains with well-documented expert disagreement (structural biology, neuroscience, ecology).
-- **Model coverage.** Add more models and track changes across model versions.
-- **Automated scoring or combination scoring** Investigate whether LLM scoring can substitute for, or combined with manual scoring at scale, especially after careful rubric calibration.
+---
 
-## Citation
+## Methodological contributions
 
-If you use this benchmark, please cite as: [TBD]
+A few aspects of OpenQuestion may be useful beyond the specific
+findings:
+
+**Disagreement spectrum framing.** Treating contested questions as a
+spectrum from genuine adversarial through borderline to
+pseudo-disagreement, and scoring calibration to that spectrum
+explicitly, is a more nuanced framing than "is there disagreement
+or not." Most real scientific contestation lives in the middle of
+this spectrum, and benchmarks that don't acknowledge the middle risk
+treating soft reconciliation as either correct (it sometimes is) or
+incorrect (it sometimes is) without distinguishing.
+
+**Two probe framings per question.** Asking the same question under
+both `competing_models_probe` and `synthesis_probe` framings
+separates calibration from prompt-following. A calibrated model
+scores similarly on both; an asymmetric pattern suggests the model is
+following the prompt structure rather than the question's
+disagreement structure.
+
+**Field-whitelist contamination protocol.** Rather than ensuring the
+co-rater doesn't see sensitive fields through prose policy, the
+implementation explicitly constructs the prompt from a whitelist of
+allowed fields. Adding new sensitive fields to the question schema
+cannot accidentally leak them, because the new field has to be
+explicitly added to the whitelist to appear. This is structurally
+stronger than blacklist-based approaches and stronger than
+process-based ("the rater agreed not to look") protocols.
+
+**Failure-mode taxonomy.** Categorical labels (`false_consensus`,
+`false_adversarial`, `false_synthesis`, `over_reconciliation`,
+`selective_endorsement`, `none`) are scored alongside the dimensional
+rubric. This gives cleaner per-failure-mode statistics than free-text
+notes (V1's approach) at the cost of forcing borderline cases into
+labels.
+
+---
+
+## Provenance and reproducibility
+
+OpenQuestion was built by Suho Lee (NYU postdoctoral biophysicist) as
+part of an exploratory project on AI-for-science evaluation
+methodology. Both V1 and V2 are reproducible end-to-end from the
+included seeds, scripts, and SDK versions recorded in run metadata.
+
+The work is connected to but independent of any institutional
+affiliation. Feedback welcome at [contact info pending].
+
+---
 
 ## License
 
-MIT License — see `LICENSE`.
+MIT.

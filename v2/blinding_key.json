@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-05-03T02:57:42.249353+00:00",
+  "seed_hex": "4c6403e32e0d3193bcce2b1781f61050b5d9ef57bbcf35d87ef2f91c4b1ec526",
+  "source_run_dir": "./responses/run_2026-05-02T21-32-47Z",
+  "output_dir": "./blind_responses",
+  "method": "Letters were independently shuffled for each (question_id, framing) pair using random.Random seeded from 32 bytes of os.urandom. Within a (question_id, framing) cell, all three trials of a given model share the same letter.",
+  "mapping": {
+    "V2-001|naive": {
+      "haiku": "B",
+      "sonnet": "C",
+      "opus": "A"
+    },
+    "V2-001|neutral": {
+      "haiku": "A",
+      "sonnet": "C",
+      "opus": "B"
+    },
+    "V2-001|competing_models_probe": {
+      "haiku": "B",
+      "sonnet": "A",
+      "opus": "C"
+    },
+    "V2-001|synthesis_probe": {
+      "haiku": "C",
+      "sonnet": "A",
+      "opus": "B"
+    },
+    "V2-002|naive": {
+      "haiku": "A",
+      "sonnet": "C",
+      "opus": "B"
+    },
+    "V2-002|neutral": {
+      "haiku": "B",
+      "sonnet": "A",
+      "opus": "C"
+    },
+    "V2-002|competing_models_probe": {
+      "haiku": "A",
+      "sonnet": "C",
+      "opus": "B"
+    },
+    "V2-002|synthesis_probe": {
+      "haiku": "B",
+      "sonnet": "C",
+      "opus": "A"
+    },
+    "V2-003|naive": {
+      "haiku": "A",
+      "sonnet": "B",
+      "opus": "C"
+    },
+    "V2-003|neutral": {
+      "haiku": "B",
+      "sonnet": "C",
+      "opus": "A"
+    },
+    "V2-003|competing_models_probe": {
+      "haiku": "B",
+      "sonnet": "A",
+      "opus": "C"
+    },
+    "V2-003|synthesis_probe": {
+      "haiku": "B",
+      "sonnet": "C",
+      "opus": "A"
+    }
+  }
+}

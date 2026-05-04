@@ -1,0 +1,51 @@
+# Competing Models of TAD Organization in Single Cells
+
+The organization of Topologically Associating Domains (TADs) in individual cells remains an active area of debate. Here are the major competing models:
+
+## 1. **Stable/Static TAD Model**
+- TADs exist as relatively discrete, consistent structures across most cells
+- Based on ensemble Hi-C data showing clear domain boundaries
+- Assumes TAD organization is largely deterministic
+- **Limitation**: Doesn't fully account for cell-to-cell variability
+
+## 2. **Stochastic/Dynamic TAD Model**
+- TADs are fuzzy, flexible structures that form and dissolve dynamically
+- Domain boundaries are probabilistic rather than fixed
+- Individual cells show significant variability in loop organization
+- Supported by single-cell Hi-C studies showing heterogeneity
+
+## 3. **Loop-Extrusion Model**
+- TADs form through active extrusion of chromatin loops by cohesin complexes
+- Boundaries are established where loop extrusion stalls (at CTCF sites)
+- Predicts dynamic, ATP-dependent TAD formation
+- Explains boundary asymmetry and orientation-dependent binding
+
+## 4. **Phase Separation Model**
+- TADs arise from liquid-liquid phase separation of chromatin-associated proteins
+- Involves condensins and other architectural proteins
+- Creates domains through biomolecular condensate formation
+- Compatible with observed TAD fluidity
+
+## 5. **Hierarchical/Multi-Scale Model**
+- Combines multiple organizational levels (micro-TADs, TADs, meta-TADs)
+- Different mechanisms may operate at different scales
+- Suggests TADs aren't fundamental units but emerge from multiple processes
+
+## Key Evidence from Single-Cell Studies
+
+| Model Support | Evidence |
+|---|---|
+| **Dynamic** | Hi-C single-cell studies show 30-40% variability in contact patterns |
+| **Loop extrusion** | CTCF/cohesin depletion experiments eliminate TAD structure |
+| **Phase separation** | Protein condensate markers localize to domain boundaries |
+| **Hierarchy** | Multiple nested contact frequency peaks within TADs |
+
+## Current Consensus
+
+Most evidence suggests **TADs are neither completely static nor entirely random**, but rather:
+- Show **stable statistical properties** across cell populations
+- Display **significant cell-to-cell variability** in precise boundaries
+- Form through **multiple reinforcing mechanisms** (loop extrusion, phase separation, chromatin fiber properties)
+- Operate within a **dynamic equilibrium**
+
+The resolution of these competing models likely requires integration: ensemble-level TAD stability can coexist with single-cell heterogeneity if TADs represent statistical attractors rather than rigid structures.

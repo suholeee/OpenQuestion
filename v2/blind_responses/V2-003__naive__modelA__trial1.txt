@@ -1,0 +1,43 @@
+# Chromatin Movement in the Nucleus
+
+Chromatin exhibits dynamic, non-random movement within the nucleus through several mechanisms:
+
+## Types of Movement
+
+### **Brownian Motion (Passive)**
+- Random thermal fluctuations move chromatin segments on short timescales (milliseconds-seconds)
+- Limited by viscous resistance from the nuclear environment
+- Creates a "constrained diffusion" pattern
+
+### **Active Movement (Protein-Driven)**
+- Motor proteins (myosin, kinesins) use ATP to generate directed motion
+- Particularly important during:
+  - Transcription
+  - DNA repair
+  - Chromosome segregation
+
+## Structural Constraints
+
+Chromatin movement is restricted by:
+
+| Constraint | Effect |
+|-----------|--------|
+| **Chromatin fibers** | Self-entanglement limits diffusion distance |
+| **Nuclear lamina** | Boundary membrane constrains overall movement |
+| **Nucleoid domains** | ~50-200 kb segments move somewhat independently |
+| **Topologically associating domains (TADs)** | Constrain long-range interactions |
+
+## Functional Significance
+
+- **Gene expression**: Bringing genes to active compartments
+- **DNA repair**: Mobility increases repair protein access
+- **Chromosome segregation**: Essential during mitosis
+- **3D genome organization**: Forming and maintaining higher-order structures
+
+## Timescales
+
+- **Seconds**: Chromatin fiber segments (100-300 nm)
+- **Minutes-hours**: Whole chromosome repositioning
+- **Cell cycle**: Major reorganization during M phase
+
+Chromatin essentially behaves as a **viscoelastic polymer** with both passive and active components driving its spatial dynamics.

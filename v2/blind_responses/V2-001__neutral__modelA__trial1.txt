@@ -1,0 +1,55 @@
+# TAD Organization and Variability Across Cells
+
+## Core TAD Architecture
+
+### Basic Structure
+- **Topologically Associating Domains** are ~1 Mb regions of relatively frequent chromatin contacts
+- Separated by boundary regions (~10-15 kb) enriched in CTCF and cohesin
+- Generally conserved across cell types and species (suggesting functional importance)
+- Account for much of 3D genome organization
+
+## Cell-to-Cell Variability
+
+### Significant Heterogeneity Exists
+The field has moved away from viewing TADs as fixed, static structures:
+
+**At single-cell level:**
+- Individual cells show substantial variation in contact patterns
+- TAD boundaries are not sharply defined in any single cell
+- Contact frequencies within TADs vary considerably between cells
+- Some cells may lack contacts that appear strong in population averages
+
+**Evidence from:**
+- Hi-C, Micro-C studies (population averaging)
+- Single-cell Hi-C and imaging studies
+- Live-cell imaging of chromatin dynamics
+
+## Sources of Variability
+
+| Source | Effect |
+|--------|--------|
+| **Transient dynamics** | Chromatin constantly refolding; contacts are probabilistic |
+| **Cell cycle phase** | G1 vs. S phase show different contact patterns |
+| **Cell type** | Different TAD boundaries in different cell types (~20% reorganization) |
+| **Epigenetic state** | Changes with differentiation or environmental signals |
+| **Gene activity** | Active genes show more variable local topology |
+
+## Important Nuances
+
+### TADs Aren't Rigid Boxes
+- Rather statistical descriptions of contact enrichment
+- Population-level construct that masks single-cell complexity
+- Better described as "contact domains" than fixed compartments
+
+### Functional Implications
+- **Constraint but not determinism**: Boundaries restrict some interactions but many cross-boundary contacts occur
+- **Flexibility**: TAD boundaries can shift during differentiation or stress responses
+- **Robustness**: Core domain organization is maintained despite variability
+
+## Key Outstanding Questions
+
+1. How much single-cell variability is biologically important vs. noise?
+2. What's the relationship between TAD structure and gene regulation in individual cells?
+3. How do transient vs. stable contacts differ functionally?
+
+This remains an active area of research as single-cell and real-time imaging methods improve.

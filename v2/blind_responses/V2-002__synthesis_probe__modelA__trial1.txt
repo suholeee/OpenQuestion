@@ -1,0 +1,47 @@
+# Reconciling Cohesin Loop Extrusion Limits
+
+The apparent contradictions in cohesin loop extrusion findings can be reconciled through a **dynamic, multi-scale picture** with several key components:
+
+## The Core Picture
+
+**Cohesin extrudes loops processively but transiently**, with the *steady-state* loop size determined by a balance between:
+- Extrusion rate (~0.5–2 kb/s in vitro)
+- Residence time on chromatin (minutes, set by WAPL-mediated release)
+- Barriers (CTCF, transcription, other cohesins, nucleosomes)
+
+This gives an **average loop size of ~100–200 kb**, even though individual cohesins *could* in principle extrude further.
+
+## Reconciling Specific Discrepancies
+
+**1. In vitro vs. in vivo "limits"**
+- *In vitro* (naked DNA): cohesin extrudes hundreds of kb without intrinsic stalling
+- *In vivo*: loops appear capped at ~200 kb on average
+- **Resolution**: The cell imposes the limit through WAPL turnover and roadblocks, not through cohesin's intrinsic processivity
+
+**2. WAPL depletion experiments**
+- Removing WAPL → "vermicelli" chromosomes with much longer loops (Mb-scale)
+- This shows the limit is **kinetic, not mechanical** — longer residence time yields larger loops
+
+**3. CTCF and "TAD" boundaries**
+- CTCF doesn't set the maximum loop size; it sets *preferred stopping points*
+- Loops without CTCF still form but lack defined boundaries
+- TADs are time-averaged contact enrichments from many transient extrusion events
+
+**4. One-sided vs. two-sided extrusion debate**
+- Single-molecule data initially suggested asymmetric extrusion
+- Newer data and "effectively two-sided" models (multiple cohesins, switching) reproduce population Hi-C
+- The *ensemble* behavior matters more than individual molecule symmetry
+
+**5. Transcription as a barrier**
+- Active genes "push" cohesin, biasing loop position and effectively shortening loops in gene-dense regions
+- Explains tissue-specific variation in loop architecture
+
+## The Unifying Framework
+
+Loops are best viewed as a **stochastic, dynamic steady state**:
+
+$$\langle L \rangle \sim v \cdot \tau_{\text{res}}$$
+
+where loop size emerges from velocity × residence time, modulated by collisions. Hi-C maps show *probabilities* of contacts averaged over cells and time — not static structures. Most genomic loci spend most of their time *not* in any specific loop, but the population-level pattern is robust.
+
+This framework reconciles single-molecule biophysics, polymer simulations, Hi-C/Micro-C data, and live-cell imaging showing transient (~10–30 min) loop lifetimes.

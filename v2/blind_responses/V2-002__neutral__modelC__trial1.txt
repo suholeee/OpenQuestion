@@ -1,0 +1,43 @@
+# What Controls Cohesin Loop Extrusion in Cells
+
+Cohesin-mediated loop extrusion is regulated by multiple layers of control. Here's what's currently understood:
+
+## Core Machinery and Activators
+
+- **NIPBL-MAU2** is the essential loop extrusion activator, stimulating cohesin's ATPase activity. Without NIPBL, cohesin can topologically entrap DNA but cannot extrude loops processively.
+- **PDS5A/B** proteins compete with NIPBL for binding to cohesin, switching it between extruding and non-extruding states.
+- **STAG1 vs STAG2** subunits give rise to functionally distinct cohesin complexes with different residence times and roles (STAG1 supports longer/architectural loops; STAG2 turns over faster).
+
+## Barriers and Boundaries
+
+- **CTCF** is the major barrier protein. It blocks cohesin in an orientation-dependent manner via an N-terminal motif (YDF) that interacts with STAG-RAD21. This explains the convergent CTCF rule for TAD boundaries.
+- **Other barriers** include actively transcribing RNA Pol II, replication forks, R-loops, and possibly nucleosomes at high density. Genes can act as "moving barriers" that push or block cohesin.
+
+## Negative Regulators (Loop Disassembly)
+
+- **WAPL** unloads cohesin from DNA, limiting loop length. WAPL depletion causes "vermicelli" chromosomes with dramatically extended loops.
+- **PDS5** proteins cooperate with WAPL for release.
+- **Sororin** antagonizes WAPL on cohesive cohesin during S/G2, stabilizing it on chromatin (less relevant to extrusion per se).
+
+## Loading and Positioning
+
+- Cohesin is loaded broadly but accumulates at active promoters and CTCF sites. Loading is enriched at NIPBL-bound sites, often near transcription start sites.
+- **Acetylation of SMC3** (by ESCO1/2) marks cohesive cohesin and prevents WAPL release; HDAC8 reverses it.
+
+## Cell-Cycle and Post-Translational Control
+
+- During mitosis, **condensin** takes over and cohesin is removed from chromosome arms (prophase pathway via WAPL) and centromeres (by separase at anaphase).
+- Phosphorylation of cohesin subunits modulates loading, release, and barrier interactions.
+
+## Transcription and Chromatin Context
+
+- Active transcription pushes cohesin, repositioning loops in gene-dense regions ("cohesin traffic").
+- Loop extrusion itself influences transcription, V(D)J recombination, DNA repair (especially homologous recombination), and X-inactivation escape.
+
+## Open Questions
+
+- How exactly NIPBL converts ATPase cycles into directional DNA translocation (one-sided vs. two-sided extrusion debate—recent evidence favors symmetric extrusion by cohesin dimers or asymmetric by single complexes).
+- Whether cohesin extrudes through nucleosomes or pushes them aside in vivo.
+- The full set of physiological barriers beyond CTCF.
+
+Want me to go deeper on any of these — say, the NIPBL/PDS5 switch, the CTCF-STAG interaction, or the in vitro single-molecule evidence?

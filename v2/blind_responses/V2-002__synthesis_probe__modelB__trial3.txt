@@ -1,0 +1,33 @@
+# Reconciling Cohesin Loop Extrusion Limits
+
+The underlying picture that reconciles findings on cohesin loop extrusion involves several key mechanisms:
+
+## 1. **CTCF as a "Roadblock"**
+- CTCF and other DNA-binding proteins act as **directional barriers** to loop extrusion
+- Cohesin cannot extrude DNA through CTCF-bound sites (especially in a convergent orientation)
+- This creates **predictable boundaries** for loop domains
+
+## 2. **ATP-Dependent Extrusion with Dissociation**
+The process involves an equilibrium between:
+- **Active extrusion** (ATP-dependent loop enlargement)
+- **Spontaneous dissociation** from DNA (cohesin ring opening)
+- This creates a **maximum loop size** before cohesin loses grip on DNA
+
+## 3. **Loop Size Distribution**
+Rather than a fixed absolute limit, cohesin produces:
+- A **population of loops** with varying sizes
+- An exponential decay in frequency with increasing loop length
+- Typical limits of 50-300+ kb depending on conditions, but with a long tail
+
+## 4. **The "Energy Well" Model**
+- CTCF sites create **thermodynamic traps** that stabilize specific loop configurations
+- Cohesin actively searches for and preferentially stops at these sites
+- This explains why loop boundaries are **precise yet variable**
+
+## 5. **Practical Reconciliation**
+Different studies measure different aspects:
+- Some find ~300 kb limits (mechanical barriers)
+- Some find variable limits (population averages)
+- Some find larger loops (with weaker CTCF sites)
+
+**The synthesis:** Cohesin has a *mechanical capacity* to extrude large loops, but CTCF/boundaries and ATP availability create *practical limits* in vivo.

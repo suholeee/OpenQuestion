@@ -1,0 +1,58 @@
+# Topologically Associating Domains (TADs)
+
+## What They Are
+
+TADs are **self-interacting regions of chromatin** (DNA + proteins) that form discrete structural units within the nucleus. They typically range from **~100 kb to ~1 Mb** in size and were first described around 2012 using chromosome conformation capture techniques.
+
+---
+
+## How They Work
+
+### Basic Principle
+- DNA within a TAD **preferentially interacts with other sequences inside the same TAD**
+- Interactions **across TAD boundaries are much less frequent**
+- This creates semi-isolated regulatory neighborhoods
+
+### Key Structural Components
+
+**CTCF (CCCTC-binding factor)**
+- A DNA-binding protein that marks TAD boundaries
+- Acts like an "anchor" at domain edges
+
+**Cohesin**
+- A ring-shaped protein complex
+- Works with CTCF to maintain boundaries
+
+**Loop Extrusion Model**
+- Cohesin actively extrudes chromatin loops
+- Gets stalled when it encounters CTCF proteins in convergent orientations
+- This creates the physical domain structure
+
+---
+
+## Functional Importance
+
+| Function | Effect |
+|----------|--------|
+| Gene regulation | Keeps enhancers paired with correct target genes |
+| Insulation | Prevents cross-boundary enhancer interference |
+| Replication timing | Coordinates DNA replication |
+| Development | Helps control tissue-specific gene expression |
+
+---
+
+## When TADs Break Down
+
+Mutations disrupting TAD boundaries can cause:
+- Enhancers to activate **wrong genes**
+- Developmental disorders
+- Cancer (oncogene misactivation)
+
+---
+
+## Detection Methods
+- **Hi-C** (genome-wide chromosome conformation capture)
+- **ChIA-PET**
+- **Micro-C** (higher resolution)
+
+Would you like me to go deeper on any particular aspect?

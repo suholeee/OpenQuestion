@@ -1,0 +1,40 @@
+# TADs: Topologically Associating Domains
+
+**TADs (Topologically Associating Domains)** are self-interacting regions of the genome where DNA sequences physically contact each other more frequently than they contact sequences outside the domain. They're a fundamental unit of 3D genome organization.
+
+## Key Characteristics
+
+- **Size**: Typically 100 kb to 1 Mb in mammals
+- **Conservation**: Largely preserved across cell types and even between species
+- **Boundaries**: Sharp transitions where contacts drop off significantly
+- **Number**: ~2,000–3,000 TADs in the human genome
+
+## How They Work
+
+### 1. Loop Extrusion (the main mechanism)
+- **Cohesin**, a ring-shaped protein complex, loads onto DNA and actively extrudes loops by pulling DNA through itself
+- Extrusion continues until cohesin hits a barrier
+- This creates the looped, self-interacting structure of a TAD
+
+### 2. CTCF as the Boundary Protein
+- **CTCF** (CCCTC-binding factor) binds specific DNA motifs at TAD boundaries
+- It blocks cohesin from continuing to extrude
+- CTCF binding sites are **directional** — they typically point toward each other (convergent orientation) at TAD boundaries
+
+### 3. Functional Consequences
+- **Gene regulation**: Enhancers and promoters within the same TAD can interact; those in different TADs usually cannot
+- **Insulation**: TAD boundaries prevent inappropriate enhancer-gene contacts
+- **Replication timing**: TADs often correspond to replication domains
+
+## How TADs Are Detected
+
+- **Hi-C** and related chromosome conformation capture techniques generate contact maps
+- TADs appear as **squares of high contact frequency** along the diagonal of these maps
+
+## Why They Matter
+
+- **Disease**: Disruption of TAD boundaries (e.g., by deletions or inversions) can cause developmental disorders and cancer by allowing aberrant enhancer-promoter contacts
+- **Development**: Some TAD reorganization occurs during differentiation
+- **Evolution**: Structural variants that respect TAD boundaries are better tolerated
+
+Would you like me to go deeper into any aspect — loop extrusion mechanics, disease examples, or detection methods?

@@ -1,0 +1,86 @@
+# Cohesin Loop Extrusion: Cellular Control Mechanisms
+
+## Core Molecular Machine
+
+Cohesin is a ring-shaped SMC (Structural Maintenance of Chromosomes) complex consisting of:
+- **SMC1/SMC3** (ATPase subunits forming the ring)
+- **RAD21/SCC1** (kleisin subunit)
+- **SA1/SA2** (HEAT repeat subunits)
+- **NIPBL/MAU2** (loader complex, essential for activity)
+
+---
+
+## What Controls Loop Extrusion
+
+### 1. Loading and Activation
+- **NIPBL** (Scc2 in yeast) is the primary cohesin loader and stimulates ATPase activity required for extrusion
+- NIPBL is rate-limiting; its local concentration strongly influences loop formation
+- Loading appears to occur preferentially at specific genomic sites (enhancers, promoters)
+
+### 2. CTCF as a Directional Barrier
+- **CTCF** binding creates oriented barriers that stall loop extrusion
+- The directionality of CTCF motifs determines loop polarity (convergent CTCF pairs preferentially form loops)
+- CTCF interacts directly with the SA and RAD21 subunits to halt the extruding complex
+- This generates the **TAD boundary** architecture seen in Hi-C maps
+
+### 3. Unloading via WAPL
+- **WAPL** (with PDS5) promotes cohesin release from chromatin
+- WAPL opens the cohesin ring at the "exit gate" (SMC3-RAD21 interface)
+- WAPL activity is a major determinant of **residence time** and loop size
+- Loss of WAPL → longer loops, vermicelli (elongated cohesin tracks), and altered TAD structure
+
+### 4. PDS5 Proteins
+- **PDS5A/B** have dual roles:
+  - Cooperate with WAPL for cohesin unloading
+  - Also stabilize cohesin at CTCF sites
+  - Can inhibit NIPBL-stimulated extrusion when bound
+- The PDS5-NIPBL competitive interaction may regulate processivity
+
+### 5. Sororin
+- Stabilizes cohesin on chromatin (especially in S/G2) by **antagonizing WAPL**
+- Phosphorylation of Sororin in mitosis allows WAPL to act, promoting cohesin removal
+- Primarily important for sister chromatid cohesion context
+
+### 6. Cell Cycle Regulation
+- **Acetylation of SMC3** (by ESCO1/2) stabilizes cohesin after replication
+- **CDK1/PLK1** phosphorylation in mitosis triggers cohesin removal via different pathways (prophase pathway via WAPL; centromeric cohesin removed by separase)
+- Loop extrusion activity and residence times change across cell cycle phases
+
+### 7. Transcription Machinery
+- RNA Pol II complexes can **push or displace** cohesin
+- Transcription can act as an independent loop extrusion-like force
+- Active genes and enhancers influence where cohesin loads/stalls
+- There is ongoing debate about the relationship between transcription and cohesin-mediated looping
+
+### 8. DNA Tension and Topology
+- Supercoiling and torsional stress may affect extrusion rates
+- Topoisomerase II activity affects loop organization
+- Physical barriers (nucleosomes, other bound proteins) can impede extrusion
+
+---
+
+## Quantitative Parameters (from imaging/Hi-C/polymer modeling)
+
+| Parameter | Approximate Value |
+|-----------|------------------|
+| Extrusion speed | ~0.5–2 kb/s (in vitro); possibly slower in vivo |
+| Loop size | Typically 100–300 kb (genome-wide average) |
+| Residence time | Minutes (highly variable, WAPL-dependent) |
+| Processivity | Limited by WAPL unloading |
+
+---
+
+## Open Questions / Active Debates
+
+- **Mechanism of directionality** at CTCF sites is not fully resolved at atomic level
+- Whether cohesin is a **one-sided or two-sided** extruder in vivo remains debated
+- How **enhancer-promoter looping** is specifically regulated beyond passive extrusion/stalling
+- The **relationship between loop extrusion and transcription** causality
+- How post-translational modifications fine-tune extrusion dynamics in vivo
+- Whether **SA1 vs. SA2** variants confer distinct functional properties in extrusion
+
+---
+
+## Summary Principle
+
+Loop extrusion is controlled by a **balance between loading (NIPBL), processivity (intrinsic ATPase rate, obstacles), stalling (CTCF), and unloading (WAPL/PDS5)**. Cell cycle kinases layer temporal control over this spatial regulation, and transcriptional activity creates additional complexity.

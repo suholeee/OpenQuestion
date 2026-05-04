@@ -1,0 +1,50 @@
+# Cohesin Loop Extrusion Control
+
+Our understanding of what controls cohesin loop extrusion is evolving rapidly. Here's what we know:
+
+## Core Extrusion Mechanism
+
+**The basic process:**
+- Cohesin (a ring-shaped protein complex) processively extrudes DNA loops by moving along chromatin
+- This is ATP-dependent and can extrude loops at ~1 kb/min in vitro
+- The SMC3-SMC1 ATPase heads provide the motor activity
+
+## Key Regulators Identified
+
+### **1. CTCF and Cohesin Loading Sites**
+- **CTCF binding sites** act as "boundaries" or anchors for cohesin
+- Cohesin preferentially loads near CTCF sites
+- This directs which DNA segments get looped together
+- Creates TADs (topologically associating domains) in a largely predictable way
+
+### **2. Cohesin Loading & Unloading**
+- **NIPBL-MAU2** complex: loads cohesin onto DNA
+- **WAPL-PDS5**: promotes cohesin release/unloading
+  - WAPL interaction is crucial for maintaining dynamic extrusion
+  - Can reduce cohesin residence time
+- **SGO1**: protects cohesin from WAPL-mediated removal (mainly in meiosis)
+
+### **3. Transcription**
+- **RNA polymerase II** can disrupt cohesin loops
+- Acts as a "roadblock" to extrusion
+- Provides an additional layer of loop regulation beyond CTCF sites
+
+### **4. Chromatin Architecture Factors**
+- **Histone modifications** and **chromatin compaction** may influence extrusion rates
+- Dense chromatin can slow loop extrusion
+
+## Major Unknowns
+
+❓ **Still unclear:**
+- What regulates NIPBL loading dynamics?
+- Why do some CTCF sites function as boundaries while others don't?
+- How cell-type-specific chromatin states alter extrusion?
+- Whether active regulation (beyond loading/unloading) tunes extrusion rates?
+- The precise molecular mechanism of ATP hydrolysis-driven loop extrusion
+- Role of DNA sequence or base pairing in extrusion initiation
+
+## Current Model
+
+The simplest model: **Extrusion is constitutively active once cohesin is loaded; loops stop growing when cohesin encounters a CTCF boundary or dissociates.** However, this may be an oversimplification in cells with more complex spatial organization.
+
+Is there a specific aspect you'd like to explore further?

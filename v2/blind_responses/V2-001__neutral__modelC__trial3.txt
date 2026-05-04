@@ -1,0 +1,79 @@
+# TAD Organization and Variability Across Cells
+
+## Basic TAD Properties
+
+**Topologically Associating Domains (TADs)** are self-interacting genomic regions (~100 kb–3 Mb) identified through Hi-C and related chromosome conformation capture techniques, characterized by:
+- Preferential intra-domain contacts over inter-domain contacts
+- Boundary elements enriched for CTCF binding, cohesin, and housekeeping genes
+- Conservation across cell types and even species (mouse/human ~50–70% boundary conservation)
+
+---
+
+## Cell-to-Cell Variability
+
+### Evidence from Single-Cell Studies
+Single-cell Hi-C (scHi-C) and imaging studies revealed that:
+- **TADs are highly variable at the single-cell level** — ensemble TADs represent averaged structures
+- Individual cells show **heterogeneous, often mutually exclusive** loop/contact configurations
+- Many cells lack the canonical TAD structure seen in bulk data at any given moment
+- Tan et al. (2018, *Science*) and Bintu et al. (2018, *Science*) were landmark studies demonstrating this stochasticity
+
+### Key Findings from Imaging (ORCA, STORM, etc.)
+- Chromatin shows **variable folding** even within identical cell types
+- Cells fluctuate between multiple conformational states
+- TAD boundaries are probabilistic, not absolute
+
+---
+
+## Stability vs. Plasticity
+
+| Feature | Stability | Variability |
+|--------|-----------|-------------|
+| Boundary positions | Largely conserved across cell types | Can shift with differentiation |
+| Internal contacts | Highly variable cell-to-cell | Remodeled during development |
+| CTCF-anchored loops | More stable/reproducible | Sensitive to CTCF occupancy changes |
+| Compartment identity (A/B) | Relatively stable | Changes with transcriptional state |
+
+---
+
+## Determinants of TAD Organization
+
+### Structural Factors
+- **CTCF + Cohesin** — loop extrusion model; CTCF convergent motifs define boundaries
+- **Cohesin loading/unloading** by NIPBL and WAPL regulates loop size and dynamics
+- Depletion of cohesin collapses TADs; depletion of CTCF weakens boundaries but compartments persist
+
+### Chromatin State Contributions
+- Active (A) and inactive (B) compartments exist somewhat independently of TADs
+- Heterochromatin (HP1, H3K9me3) and polycomb domains form their own interaction hubs
+
+---
+
+## Variability Across Cell Types and States
+
+- **Differentiation**: TAD boundaries are largely maintained but sub-TAD loops and compartment identities change
+- **Cell cycle**: TADs dissolve during mitosis (chromosomes compact) and re-establish in G1
+- **Transcription**: Active transcription can modulate local contacts but is generally not required for TAD formation
+- **Disease/Cancer**: TAD boundary disruption can lead to enhancer hijacking and oncogene activation (Lupiáñez et al., 2015)
+
+---
+
+## Mechanistic Models
+
+1. **Loop Extrusion Model**: Cohesin extrudes loops until blocked by convergent CTCF sites → explains TAD formation
+2. **Phase Separation/Compartmentalization**: Heterochromatin and euchromatin separate via liquid-liquid phase separation, contributing to compartment identity
+3. **Both mechanisms** likely operate simultaneously at different scales
+
+---
+
+## Open Questions / Current Debates
+
+- Whether TADs are **functionally meaningful** structures or statistical artifacts of averaging
+- The **causal relationship** between TAD structure and gene regulation
+- How much single-cell variability is **regulated** vs. stochastic noise
+- The role of **RNA** and transcription in shaping 3D genome organization
+
+---
+
+## Summary
+TADs represent a **population-average description** of chromatin organization that obscures substantial cell-to-cell heterogeneity. While boundary positions are conserved, individual cells show diverse conformational states, and TAD structure is dynamically regulated through the cell cycle, differentiation, and in response to genomic perturbations.

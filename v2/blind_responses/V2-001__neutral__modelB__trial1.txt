@@ -1,0 +1,45 @@
+# TAD Organization and Variability Across Cells
+
+## What TADs Are
+Topologically Associating Domains (TADs) are self-interacting genomic regions, typically 200 kb–1 Mb in mammals, where DNA sequences contact each other more frequently than with sequences outside the domain. They were first described in 2012 (Dixon et al., Nora et al.) using Hi-C and 5C.
+
+## Key Organizational Features
+
+**Boundaries**
+- Enriched for CTCF binding sites (often in convergent orientation), cohesin, housekeeping genes, and active transcription marks
+- Largely formed by **loop extrusion**: cohesin extrudes DNA loops until stalled at CTCF-bound boundaries
+- Relatively conserved across cell types and even across species (especially syntenic regions)
+
+**Internal structure**
+- TADs contain sub-TADs and chromatin loops
+- They constrain enhancer–promoter interactions, helping define regulatory neighborhoods
+- Disruption of boundaries can cause enhancer hijacking and disease (e.g., limb malformations from CTCF site deletions)
+
+## Variability Across Cells
+
+**Population vs. single-cell view**
+- Bulk Hi-C suggested TADs are stable, well-defined structures
+- Single-cell Hi-C, super-resolution imaging (ORCA, Hi-M, optical reconstruction by Bintu et al. 2018), and live imaging revealed TADs are highly variable at the single-cell level
+- Individual cells show diverse, often "TAD-like" domains with variable boundaries; the canonical TAD pattern emerges as a **population average**
+
+**Dynamic nature**
+- Boundaries are probabilistic — cohesin pauses but eventually releases
+- Loops are transient (minutes timescale), forming and dissolving continuously
+- Even cells lacking cohesin still show some domain-like structures in single cells, though population-level TADs disappear
+
+**Cell-type and state differences**
+- Boundary strength and internal contacts vary with cell type and differentiation
+- Some boundaries are tissue-specific, often correlating with lineage-specific gene expression
+- TADs reorganize during the cell cycle (largely lost in mitosis), early development (gradually established post-fertilization), and senescence
+- Compartments (A/B) are more cell-type-variable than TAD positions themselves
+
+**Functional implications of variability**
+- Stochastic boundary insulation may explain transcriptional bursting and cell-to-cell expression heterogeneity
+- Strong boundaries provide more robust insulation; weak boundaries allow more cross-talk
+
+## Open Questions
+- How tightly TAD structure causally controls gene expression (some boundary disruptions have minimal effects)
+- The functional relevance of single-cell variability
+- How TAD-like domains form in organisms or contexts without classical CTCF/cohesin loop extrusion
+
+Would you like more detail on any specific aspect — single-cell methods, the loop extrusion model, or disease relevance?

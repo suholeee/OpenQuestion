@@ -1,0 +1,42 @@
+# Reconciling Cohesin Loop Extrusion Limits
+
+The apparent contradictions in cohesin loop extrusion findings can be reconciled through a unified picture involving **dynamic, heterogeneous loops constrained by multiple regulatory layers**.
+
+## The Core Picture
+
+Cohesin doesn't form static, uniform loops. Instead, it generates a **dynamic steady-state population** where loop sizes are limited by the balance between:
+
+1. **Extrusion rate** (~0.5–2 kb/s in vitro; slower in vivo due to obstacles)
+2. **Residence time on chromatin** (minutes, set by WAPL-mediated release)
+3. **Boundary encounters** (CTCF, transcription, replication forks, other cohesins)
+
+## Reconciling Specific Findings
+
+**Why in vitro loops can be huge (>1 Mb) but in vivo loops average ~100–200 kb:**
+- In vitro: naked DNA, no obstacles, no WAPL
+- In vivo: chromatin-bound proteins, RNA Pol II, nucleosome arrays, and active WAPL turnover truncate loops before they reach extrusion's intrinsic limit
+
+**Why WAPL depletion produces "vermicelli" with much larger loops:**
+- Removing the unloader extends residence time, allowing extrusion to approach its physical limits, revealing that the in vivo size is *kinetically* rather than mechanistically capped
+
+**Why CTCF depletion shifts but doesn't eliminate loops:**
+- CTCF defines *positions* of stalling, not the existence of loops
+- Without CTCF, loops still form but become more diffuse and less stereotyped — extrusion continues until other barriers or unloading intervenes
+
+**Why single-molecule and Hi-C/imaging data differ:**
+- Hi-C measures population averages of transient contacts
+- Live imaging shows individual loops are short-lived (~10–30 min) and only ~3–10% of any locus pair is "looped" at a given moment
+- The "loop" in Hi-C maps is a *probability enrichment*, not a persistent structure
+
+## Unifying Framework
+
+| Layer | Role |
+|---|---|
+| Motor activity | Sets maximum extrusion speed |
+| NIPBL/MAU2 loading | Determines where extrusion initiates |
+| CTCF | Provides oriented stalling sites |
+| Transcription | Pushes/blocks cohesin, creating dynamic boundaries |
+| WAPL | Sets the clock — residence time caps loop size |
+| Cohesin density | Multiple cohesins collide, producing nested/Z-loops |
+
+The **"loop extrusion limit" is not a single number** but emerges from this network. Different experiments probe different layers, which is why measurements diverge — yet all are consistent with a model where cohesin is a processive but interruptible motor whose output is shaped more by its cellular context than by intrinsic mechanical limits.

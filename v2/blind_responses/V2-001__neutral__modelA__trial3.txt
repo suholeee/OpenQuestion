@@ -1,0 +1,34 @@
+# TAD Organization and Cellular Variability
+
+## Key Organizational Features
+
+### Structural Characteristics
+- **Scale**: Typically 200 kb - 1 Mb in mammals, though variable
+- **Boundaries**: Defined by enrichment of CTCF and cohesin binding sites
+- **Hierarchy**: Form larger structures (meta-TADs, compartments) creating multi-level organization
+- **Conservation**: TAD boundaries are largely conserved across species and cell types
+
+## Known Variability Across Cells
+
+### 1. **Within Cell Populations**
+- **Heterogeneity is substantial**: Single-cell Hi-C reveals TAD structure varies significantly between individual cells
+- **Not all cells have identical TAD configurations** despite population-level consistency
+- TAD strength and contact patterns fluctuate across the cell cycle
+
+### 2. **Cell Type-Specific Variations**
+- **Cell differentiation alters TADs**: Different cell types show distinct boundary strengths and internal organization
+- **Developmental changes**: TADs reorganize during differentiation and development
+- **Tissue-specific patterns**: Some boundaries strengthen/weaken in specific lineages
+
+### 3. **Dynamic Processes**
+- **Cell cycle dependence**: TADs reorganize during mitosis and meiosis
+- **Temporal dynamics**: TAD contacts are transient rather than static
+- **Stimulus response**: Environmental changes (heat shock, hormones) can reorganize TADs
+
+## Current Understanding Gaps
+
+- **Functional consequences**: Which variations matter for gene regulation?
+- **Mechanistic drivers**: What determines variability in individual cells?
+- **Measurement challenges**: Single-cell TAD detection remains technically limited
+
+Would you like me to elaborate on specific aspects, such as detection methods or functional implications?

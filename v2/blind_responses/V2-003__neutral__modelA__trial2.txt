@@ -1,0 +1,41 @@
+# Chromatin Dynamics and Material Properties
+
+Chromatin—the complex of DNA and proteins in the nucleus—exhibits fascinating dynamic and material behaviors that have been increasingly characterized over the past two decades.
+
+## Dynamic Behaviors
+
+**Local mobility**: Individual chromatin loci show subdiffusive motion (mean squared displacement scales as t^α with α ≈ 0.3–0.5), reflecting constrained movement within a crowded, viscoelastic environment.
+
+**Coherent motion**: Live-cell imaging has revealed micron-scale correlated movements of chromatin domains, suggesting that regions move collectively rather than independently.
+
+**Activity-dependent dynamics**: ATP-dependent processes (transcription, remodeling, loop extrusion by cohesin/condensin) drive non-equilibrium fluctuations. Inhibiting ATP often *reduces* large-scale motion but can paradoxically *increase* local mobility in some contexts.
+
+## Material Properties
+
+Chromatin behaves as neither a simple solid nor liquid, with properties that depend strongly on length and time scales:
+
+- **Viscoelastic gel/polymer**: Micropipette aspiration and force spectroscopy of isolated nuclei suggest chromatin contributes elasticity at short extensions, while the lamina dominates at large strains (Stephens et al., 2017).
+- **Liquid-like vs. solid-like debates**: Some studies (Maeshima and colleagues) describe chromatin as a dynamic, liquid-like polymer melt, while others emphasize gel-like or glassy features with caged dynamics.
+- **Phase separation**: Heterochromatin (HP1α) and nucleolar components show liquid-liquid phase separation behavior, though more recent work suggests heterochromatin may be better described as a collapsed polymer or gel.
+
+## Organizational Principles
+
+- **TADs and compartments**: Hi-C reveals topologically associating domains and A/B compartments that segregate active and inactive chromatin, consistent with block copolymer-like microphase separation.
+- **Loop extrusion**: Cohesin actively extrudes loops, organizing TADs and contributing to non-equilibrium structure.
+- **Polymer models**: Fractal globule, strings-and-binders, and active polymer models reproduce many features of Hi-C and imaging data.
+
+## Mechanical Implications
+
+Chromatin's material properties influence:
+- Nuclear shape and mechanical stability
+- Gene regulation through 3D contacts
+- Response to mechanical stress
+- Mechanotransduction at the nuclear envelope
+
+## Open Questions
+
+- Reconciling liquid, gel, and glassy descriptions across scales
+- Quantifying how active processes shape effective rheology
+- Connecting molecular interactions (histone modifications, HP1, condensates) to bulk mechanics
+
+Would you like me to go deeper on a specific aspect—polymer modeling, phase separation, mechanical measurements, or live-imaging techniques?

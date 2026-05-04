@@ -1,0 +1,35 @@
+# Chromatin Movement in the Nucleus
+
+Chromatin is far from static—it moves through several mechanisms that operate across different scales:
+
+## 1. Diffusive (Random) Motion
+Most chromatin exhibits **constrained Brownian motion**, jiggling within a limited volume due to thermal energy. This movement is:
+- Sub-diffusive (slower than free diffusion) because chromatin is tethered and crowded
+- Typically confined to ~0.5 µm regions over short timescales
+- Influenced by local chromatin density (heterochromatin moves less than euchromatin)
+
+## 2. ATP-Dependent Active Motion
+Cells consume energy to drive directed chromatin movement:
+- **Loop extrusion** by SMC complexes (cohesin, condensin) actively reels DNA into loops
+- **Chromatin remodelers** (SWI/SNF, ISWI, etc.) reposition nucleosomes
+- **RNA polymerase and transcription** generate forces that move loci
+- **Nuclear actin and myosin** can drive longer-range relocation, especially during DNA repair
+
+## 3. Tethering and Anchoring
+Movement is constrained by attachments to nuclear landmarks:
+- **Lamina-associated domains (LADs)** anchor heterochromatin to the nuclear periphery
+- **Nucleolar-associated domains (NADs)** tether regions to the nucleolus
+- **Nuclear pore complexes** can bind active genes
+
+## 4. Phase Separation
+Liquid-liquid phase separation organizes chromatin into compartments (e.g., heterochromatin via HP1, transcriptional condensates), and these droplets can fuse, deform, and reorganize chromatin spatially.
+
+## 5. Large-Scale Repositioning
+- Genes can move between the nuclear interior and periphery upon activation/silencing
+- Damaged DNA relocates to the periphery or to repair foci
+- During differentiation, entire chromosomal territories reorganize
+
+## Functional Consequences
+Chromatin mobility affects **gene regulation** (enhancer-promoter contacts), **DNA repair efficiency** (homology search), and **genome stability**. Movement increases after DNA damage, allowing broken ends to find repair partners.
+
+Would you like me to go deeper on any particular mechanism—like loop extrusion or repair-induced motion?

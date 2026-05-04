@@ -1,0 +1,105 @@
+# Cohesin Loop Extrusion: Control Mechanisms in Cells
+
+## Core Machinery
+
+### The Cohesin Complex
+- Cohesin (SMC1-SMC3 heterodimer + kleisin RAD21/SCC1 + HEAT repeat subunits STAG1/2) is the motor
+- ATPase activity in the SMC head domains drives translocation
+- Single-molecule studies show cohesin can extrude loops asymmetrically or symmetrically depending on context
+
+### NIPBL-MAU2 (Kollerin)
+- NIPBL is the **essential loading factor** and activates cohesin's ATPase
+- Also acts as the "extrusion engine" component — NIPBL moves with the extruding end
+- NIPBL levels are rate-limiting; haploinsufficiency causes Cornelia de Lange syndrome
+- NIPBL binds DNA and likely coordinates with the SMC heads during translocation
+
+---
+
+## Boundary/Barrier Elements
+
+### CTCF
+- The primary **directional barrier** to loop extrusion
+- Convergently oriented CTCF motifs define loop anchor points
+- CTCF's N-terminus directly interacts with the SA2 (STAG2) subunit
+- Oriented binding means cohesin stalls specifically at forward-facing motifs
+- Creates the insulated neighborhoods and TAD boundaries seen in Hi-C
+
+### Other boundary elements
+- Transcribing RNA polymerase II can pause or redirect extrusion
+- Highly transcribed genes can block or push cohesin
+- Some evidence that TFIIIC and other factors mark additional pause sites
+
+---
+
+## Regulators of Loading and Unloading
+
+### Loading
+- **NIPBL/MAU2** loads cohesin preferentially at enhancers, promoters, and CTCF sites
+- Loading is coupled to chromatin accessibility
+- Cohesin-STAG1 vs. cohesin-STAG2 may have different loading preferences (STAG1 more at CTCF sites; STAG2 more broadly)
+
+### Unloading/Release
+- **WAPL** (with PDS5A/B) is the primary release factor — removes cohesin from chromatin
+- WAPL antagonizes loop extrusion by limiting residence time
+- PDS5 proteins are dual regulators: they can both stabilize cohesin at CTCF sites and cooperate with WAPL for removal
+- **Sororin** antagonizes WAPL during S phase (protecting cohesion)
+
+### Stabilization at anchors
+- Once stalled at convergent CTCF sites, cohesin is stabilized (slower WAPL-mediated release)
+- PDS5-CTCF interaction contributes to this stabilization
+
+---
+
+## Cell Cycle Control
+
+### G1/S/G2
+- Loop extrusion occurs throughout interphase
+- Cohesin loaded in G1 establishes TADs
+- In S phase, some cohesin becomes cohesion-competent (acetylated by ESCO1/2, protected by sororin)
+
+### Mitosis
+- **Prophase pathway**: WAPL + condensin activity strip most cohesin from chromosome arms
+- Centromeric cohesin protected by **Shugoshin (SGO1/2)** with PP2A
+- Loop extrusion by condensin I/II reorganizes chromosomes into mitotic loops (separate but related process)
+
+### Acetylation
+- SMC3 acetylation by **ESCO1/ESCO2** stabilizes cohesin on DNA
+- This locks in sister chromatid cohesion and partially protects from WAPL
+
+---
+
+## Transcription and Loop Extrusion Interplay
+
+- Active transcription can **push cohesin** along chromatin
+- Convergent transcription can trap cohesin between genes
+- Enhancer-promoter loops may be facilitated by extrusion bringing them into proximity
+- Cohesin and transcription machinery mutually influence each other's positioning
+
+---
+
+## Open Questions / Active Areas
+
+1. **Exact mechanistic basis of directionality** at CTCF — how does CTCF asymmetrically stop one side?
+2. Whether cohesin extrudes symmetrically or asymmetrically *in vivo* and when
+3. How extrusion speed and processivity are regulated
+4. How the ~100s timescale of loops relates to gene regulation
+5. Role of phase separation / condensates in concentrating regulators at anchors
+6. How NIPBL activity is regulated post-translationally
+7. Precise choreography between cohesin and condensin territories
+
+---
+
+## Summary Table
+
+| Factor | Role |
+|--------|------|
+| NIPBL-MAU2 | Loading, ATPase activation, extrusion |
+| CTCF | Directional barrier, loop anchoring |
+| WAPL | Unloading, limits extrusion |
+| PDS5A/B | Stabilization and WAPL co-factor |
+| ESCO1/2 | SMC3 acetylation, stabilization |
+| Sororin | Anti-WAPL during S phase |
+| SGO1/2 | Mitotic centromeric protection |
+| RNA Pol II | Can push/block cohesin |
+
+The field has advanced enormously since ~2016 when loop extrusion models were formalized, but many mechanistic details remain under active investigation.

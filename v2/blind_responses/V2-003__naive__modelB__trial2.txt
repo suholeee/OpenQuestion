@@ -1,0 +1,38 @@
+# Chromatin Movement in the Nucleus
+
+Chromatin movement inside the nucleus is a dynamic and regulated process involving several mechanisms:
+
+## Types of Movement
+
+### Constrained Diffusion
+- Chromatin loci undergo **random thermal/Brownian motion** but within a confined volume
+- Movement is subdiffusive — loci are constrained by the local chromatin environment and nuclear architecture
+- Each locus explores a limited territory (~0.5–1 μm radius on short timescales)
+
+### Active (Energy-Dependent) Movement
+- **ATP-dependent** processes can drive directed or enhanced motion
+- Involves molecular motors and chromatin remodeling complexes
+- Notably more pronounced during specific processes (repair, transcription, repositioning)
+
+## Key Mechanisms
+
+| Mechanism | Details |
+|-----------|---------|
+| **Actin/myosin** | Nuclear actin filaments contribute to directed movement |
+| **Transcription factories** | Active genes may be pulled toward transcription hubs |
+| **DNA repair** | Double-strand breaks show increased mobility (damage response) |
+| **Lamins** | Nuclear lamina tethers heterochromatin, restricting movement |
+| **Cohesin/condensin** | Loop extrusion organizes chromatin topology |
+
+## Physical Constraints
+- **Topologically associating domains (TADs)** limit local movement
+- **Phase separation** (condensates) can corral or concentrate chromatin regions
+- **Chromosome territories** keep chromosomes in preferred nuclear zones
+
+## Functional Significance
+- Gene activation (moving to euchromatic compartments)
+- V(D)J recombination
+- DNA repair coordination
+- Enhancer–promoter contacts
+
+Would you like more detail on any specific aspect?

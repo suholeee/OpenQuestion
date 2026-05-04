@@ -1,0 +1,52 @@
+# Topologically Associating Domains (TADs)
+
+## What They Are
+
+TADs are **discrete, self-interacting regions of chromatin** (DNA + proteins) that form in the 3D organization of the genome. They typically range from **~100 kb to ~1 Mb** in size and were discovered around 2012 through chromosome conformation capture techniques (Hi-C).
+
+## Basic Concept
+
+Within a TAD, DNA sequences interact with each other **much more frequently** than with sequences in neighboring TADs. Think of them as neighborhoods where local residents interact constantly but rarely visit adjacent neighborhoods.
+
+## How They Form
+
+### Key Structural Components
+- **CTCF** – a zinc finger protein that acts as an anchor/boundary element
+- **Cohesin** – a ring-shaped protein complex that holds chromatin loops together
+
+### Loop Extrusion Model
+1. Cohesin loads onto chromatin and **extrudes a growing loop**
+2. This continues until cohesin encounters **CTCF proteins bound in convergent orientations** (facing each other)
+3. CTCF acts as a **roadblock**, stalling cohesin and stabilizing the loop
+4. This creates the TAD boundary
+
+## Functional Importance
+
+| Function | Description |
+|----------|-------------|
+| **Gene regulation** | Enhancers and promoters are confined within TADs, limiting cross-boundary interactions |
+| **Insulation** | Boundaries prevent regulatory elements from affecting genes in adjacent TADs |
+| **Replication timing** | TADs correlate with replication timing units |
+
+## What Happens When TADs Break Down
+
+Disrupted TAD boundaries can cause:
+- **Developmental disorders** (e.g., limb malformations)
+- **Cancer** – oncogenes can come under influence of wrong enhancers
+- **Misregulated gene expression**
+
+## Compartments vs. TADs
+
+TADs exist within a larger organizational hierarchy:
+- **A compartments** – active, gene-rich chromatin
+- **B compartments** – inactive, gene-poor chromatin
+- TADs can switch between compartments while maintaining their structural identity
+
+## Key Techniques for Studying TADs
+- **Hi-C** – genome-wide contact mapping
+- **ChIP-seq** – mapping CTCF/cohesin binding
+- **CRISPR** – deleting boundaries to study effects
+
+---
+
+Would you like more detail on any particular aspect, such as the loop extrusion mechanism, disease implications, or experimental methods?

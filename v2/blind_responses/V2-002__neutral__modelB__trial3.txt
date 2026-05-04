@@ -1,0 +1,40 @@
+# Controls of Cohesin Loop Extrusion
+
+Our understanding of cohesin loop extrusion regulation has evolved significantly. Here's what we know:
+
+## Core Mechanism
+
+**ATPase Activity**
+- Cohesin's SMC1/SMC3 ATPase drives ATP-dependent loop extrusion
+- The process appears to actively pull DNA through a cohesin ring, though the exact mechanical details remain debated
+
+## Known Regulatory Factors
+
+### 1. **Condensin Loading and Competition**
+- Both cohesin and condensin can extrude loops
+- Their relative activities may compete for DNA
+- Condensin appears more important for mitotic chromosome condensation
+
+### 2. **DNA-Binding Proteins**
+- **CTCF and cohesin** show strong association at TADs
+- CTCF may act as an **extrusion barrier** rather than a loader
+- Convergent CTCF sites are enriched at TAD boundaries
+
+### 3. **Architectural Proteins**
+- **Mediator complex** may facilitate cohesin loading/activity
+- **WAPL** (Wings Apart Like) facilitates cohesin release from DNA
+- **Pds5** and **Scc2/Scc4** influence cohesin dynamics
+
+### 4. **Chromatin Environment**
+- Nucleosome positioning affects extrusion
+- Histone modifications may influence cohesin accessibility
+- Chromatin state/compaction impacts processivity
+
+## Key Unknowns
+
+- **Cell cycle regulation**: Why cohesin loading/activity vary dramatically between phases
+- **Quantitative control**: How cells set extrusion rates and loop sizes
+- **Real-time dynamics**: Direct observation of extrusion remains limited
+- **Multi-level integration**: How signals coordinate with transcription and replication
+
+**Current models** suggest a combination of **loading rate control**, **processivity regulation**, and **barrier positioning** together determine loop architecture.

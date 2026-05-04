@@ -1,0 +1,49 @@
+# How Cohesin Makes Chromatin Loops
+
+## The Loop Extrusion Mechanism
+
+Cohesin is a ring-shaped SMC (Structural Maintenance of Chromosomes) complex that creates loops through an ATP-dependent process called **loop extrusion**:
+
+1. **Loading**: Cohesin (composed of SMC1, SMC3, RAD21/SCC1, and STAG1/2) is loaded onto chromatin, often by the NIPBL-MAU2 complex
+2. **DNA capture**: The complex grabs a small segment of DNA
+3. **Progressive extrusion**: Using ATP hydrolysis, cohesin reels DNA through itself, with NIPBL acting as a processivity factor
+4. **Loop growth**: The chromatin fiber is progressively threaded through the ring, expanding the loop at rates of ~0.5–2 kb/second (observed in vitro)
+
+Single-molecule experiments by the Dekker, Yu, and Greene labs have directly visualized cohesin extruding DNA loops, confirming this model.
+
+## What Determines Loop Size
+
+Several factors set loop boundaries and sizes:
+
+### 1. CTCF Boundaries (Primary Determinant)
+- **CTCF** (CCCTC-binding factor) binds specific DNA motifs and acts as a "stop sign"
+- Cohesin halts preferentially at **convergent CTCF sites** (motifs pointing toward each other)
+- This explains the directionality bias seen in Hi-C maps and creates **Topologically Associating Domains (TADs)**
+
+### 2. Cohesin Residence Time
+- Loop size correlates with how long cohesin stays on DNA
+- **WAPL** unloads cohesin; depleting WAPL produces longer loops ("vermicelli" chromosomes)
+- **ESCO1/2** acetylation and **sororin** stabilize cohesin, enabling longer loops
+- **PDS5A/B** regulate this balance
+
+### 3. Extrusion Speed and ATP
+- Mutations affecting ATPase activity slow extrusion and shrink loops
+- NIPBL levels modulate processivity
+
+### 4. Collisions and Crowding
+- Cohesins encountering each other or other obstacles (transcription complexes, replication forks) can stall
+- Active transcription pushes cohesin, biasing loop positions
+
+### 5. Typical Loop Sizes
+- Average mammalian loops: **~100–300 kb**
+- Range: tens of kb to >1 Mb
+- WAPL depletion can extend loops to several Mb
+
+## Key Experimental Evidence
+
+- **Hi-C maps** show "loop anchors" enriched at convergent CTCF sites
+- **Acute cohesin depletion** abolishes TADs and loops
+- **CTCF depletion** weakens boundaries without eliminating loops
+- **In vitro reconstitution** with purified cohesin + DNA + ATP recapitulates extrusion
+
+This loop extrusion framework unifies chromosome organization with regulation of gene expression, V(D)J recombination, and DNA repair.

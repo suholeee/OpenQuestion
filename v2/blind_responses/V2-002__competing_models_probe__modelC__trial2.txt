@@ -1,0 +1,69 @@
+# Competing Models for Limiting Cohesin Loop Length In Vivo
+
+## Background
+Cohesin extrudes chromatin loops via an ATP-dependent mechanism, but loops in vivo are far shorter than what the enzyme could theoretically produce if left unconstrained. Several models have been proposed to explain this limitation.
+
+---
+
+## Major Competing Models
+
+### 1. **CTCF Boundary Model**
+- CTCF bound at convergently oriented motifs acts as a **roadblock/barrier** that stalls or stops the cohesin extruder
+- Cohesin accumulates at CTCF sites, creating defined loop anchors (seen as peaks in Hi-C)
+- Evidence: depletion of CTCF causes loss of loop domain boundaries; orientation of CTCF motifs determines loop directionality
+- **Limitation of model**: Explains loop *position* more than loop *size* per se; many loops lack CTCF anchors
+
+### 2. **Wapl-Mediated Unloading (Residence Time) Model**
+- **Wapl** (and Pds5) promotes cohesin release from chromatin
+- Loop size is determined by the **balance between extrusion speed and unloading rate**
+- Short residence time = short loops before cohesin falls off
+- Evidence: Wapl depletion leads to dramatically longer loops and "vermicelli" chromosomes; Wapl overexpression shortens loops
+- This is essentially a **kinetic competition** model
+
+### 3. **Sororin/Pds5 Stabilization Model**
+- Pds5 can either promote Wapl activity (loop limiting) or, when bound by Sororin, stabilize cohesin
+- The relative activities of these regulators tune loop length
+- Related to the Wapl model but emphasizes the molecular switch nature of the complex
+
+### 4. **Molecular Crowding / Traffic Jam Model**
+- Multiple cohesin complexes extruding on the same fiber collide with each other
+- **Steric collisions** between adjacent extruding cohesins limit individual loop growth
+- Predicts that loop size depends on cohesin density on chromatin
+- Evidence: simulations show that high cohesin density produces smaller loops even without explicit unloading
+
+### 5. **Processivity / ATP Hydrolysis Rate Model**
+- The intrinsic **biochemical processivity** of cohesin's ATPase limits how far it can extrude before pausing or stalling
+- Loop size reflects the engine's stepping rate × active time
+- Supported by single-molecule studies showing variable extrusion rates and pausing
+
+### 6. **Chromatin Tension / Mechanical Feedback Model**
+- As a loop grows, increasing **DNA tension** or chromatin compaction provides mechanical resistance
+- The extruder stalls when the force required exceeds what ATP hydrolysis can provide
+- More prominent in polymer simulation frameworks
+
+### 7. **Condensin Competition / Compartment Exclusion**
+- Cohesin operates within a context of **compartmentalization** (A/B compartments)
+- Phase separation of chromatin compartments may restrict cohesin movement to certain domains, effectively limiting loop extension
+- Related to the observation that cohesin loops are largely confined within compartments
+
+---
+
+## Key Experimental Evidence Distinguishing Models
+
+| Perturbation | Observation | Favors |
+|---|---|---|
+| Wapl depletion | Longer, more prominent loops | Residence time model |
+| CTCF depletion | Loss of specific loop anchors, but TADs partially persist | CTCF as boundary, not sole limiter |
+| Cohesin loading factor (Nipbl) reduction | Fewer, shorter loops | Density/traffic model |
+| Smc3 acetylation mutants | Altered loop stability | Biochemical processivity |
+
+---
+
+## Current Synthesis
+Most researchers now favor a **multi-factor model** where:
+1. **Wapl-mediated unloading** sets a baseline residence time (primary loop size determinant)
+2. **CTCF** provides specific pause/stop points that define reproducible loop anchors
+3. **Cohesin density** modulates through steric effects
+4. **Compartment organization** provides a broader structural context
+
+The relative contributions likely vary by cell type, cell cycle stage, and genomic context.

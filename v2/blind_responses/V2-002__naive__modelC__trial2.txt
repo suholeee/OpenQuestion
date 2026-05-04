@@ -1,0 +1,61 @@
+# Cohesin-Mediated Chromatin Loop Extrusion
+
+## The Basic Mechanism: Loop Extrusion
+
+Cohesin forms chromatin loops through an **active loop extrusion** process, powered by ATP hydrolysis.
+
+### Structural Basis
+Cohesin is a ring-shaped SMC (Structural Maintenance of Chromosomes) complex consisting of:
+- **SMC1 and SMC3** — long coiled-coil ATPase subunits forming a heterodimer
+- **RAD21/SCC1** — kleisin subunit bridging the SMC heads
+- **HEAT repeat subunits** (SA1/SA2, PDS5, WAPL) — regulatory proteins
+
+The complex forms a tripartite ring with two distinct "gates" (kleisin-SMC3 entry gate; SMC1-SMC3 ATPase head gate).
+
+### Extrusion Cycle
+1. **Loading**: Cohesin is loaded onto chromatin, often at CTCF sites or transcriptionally active regions (facilitated by NIPBL/MAU2 loader complex)
+2. **Translocation**: The ATPase heads undergo conformational changes, reeling in DNA on both sides — effectively "walking" along chromatin while extruding a loop
+3. **Asymmetric vs. symmetric extrusion**: Evidence suggests cohesin can extrude asymmetrically (one-sided) or symmetibly (both sides simultaneously)
+4. **Release**: WAPL/PDS5 promotes cohesin unloading, collapsing the loop
+
+## What Determines Loop Size?
+
+### 1. CTCF Boundary Elements (Primary Determinant)
+- CTCF protein acts as a **directional roadblock** to extrusion
+- Convergently oriented CTCF motifs (→ ···· ←) stall cohesin on both sides, defining loop anchors
+- This is why most stable loops connect convergent CTCF sites
+- Tandem or divergent CTCF pairs do **not** efficiently form loops
+
+### 2. Extrusion Speed vs. Cohesin Residence Time
+Loop size ≈ **extrusion rate × residence time**
+- Extrusion rates ~1 kb/s measured in vitro
+- Residence time controlled by WAPL-mediated unloading
+- Longer residence → larger loops
+
+### 3. Cohesin Density
+- High cohesin density on chromatin limits how far any individual complex can extrude before encountering another
+- Neighboring extruding complexes act as steric barriers
+
+### 4. Transcription
+- Active RNA polymerase can **push** cohesin along chromatin, potentially enlarging loops
+- Strong transcription units can relocate cohesin and reshape loop boundaries
+
+### 5. Cohesin Regulators
+| Factor | Effect on Loops |
+|--------|----------------|
+| NIPBL | Loading; more NIPBL → more/larger loops |
+| WAPL | Unloading; loss of WAPL → longer, "vermicelli" loops |
+| PDS5 | Stabilizes cohesin; modulates loop size |
+| Sororin | Stabilizes cohesin (S-phase/cohesion) |
+
+### 6. Chromatin Compaction State
+- Heterochromatin and nucleosome density create physical impedance
+- Open chromatin (accessible regions) permits faster extrusion
+
+## Functional Consequence: TADs
+
+The interplay of loop extrusion + CTCF barriers creates **Topologically Associating Domains (TADs)** — the ~100 kb–1 Mb insulated neighborhoods that organize enhancer–promoter contacts and regulate gene expression.
+
+---
+
+**Summary**: Cohesin extrudes loops by ATP-driven translocation along chromatin, and loop size is primarily set by the positions of convergent CTCF boundary elements, modulated by the kinetic competition between extrusion rate and WAPL-mediated unloading.

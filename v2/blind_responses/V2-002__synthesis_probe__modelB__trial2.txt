@@ -1,0 +1,41 @@
+# Reconciling Cohesin Loop Extrusion Limits
+
+The underlying picture that reconciles different findings involves understanding **cohesin as a dynamic, multi-stage process** rather than a single mechanism:
+
+## Key Reconciling Concepts
+
+### 1. **Variable Loop Sizes Depending on Context**
+- **In vitro vs. in vivo**: In vitro single-molecule studies often show loops reaching 100+ kb, while chromatin immunoprecipitation (ChIP) and Hi-C detect a broader distribution
+- **Genome position-dependent**: Different genomic regions show different typical loop sizes (50-300 kb range)
+
+### 2. **Multiple Limiting Factors**
+
+The limits aren't determined by one mechanism but several competing processes:
+
+- **ATP hydrolysis cycles** - determines extrusion speed and processivity
+- **DNA topology** - supercoiling buildup can halt extrusion
+- **Chromatin fiber structure** - nucleosomes and higher-order chromatin create resistance
+- **Protein obstacles** - other DNA-binding proteins act as physical barriers (CTCF, transcription factors)
+
+### 3. **Two-Stage Process**
+
+```
+Fast extrusion → Slowing/stalling → Final loop size
+(initial phase)    (barrier encounters)
+```
+
+### 4. **CTCF and TAD Architecture**
+
+Rather than stopping extrusion abruptly, CTCF sites are:
+- **Preferred stalling positions** (convergent CTCF orientation)
+- **Weak but cumulative barriers** rather than absolute stops
+- **Enriched at TAD boundaries** but not universally present
+
+## Unified Model
+
+The reconciliation is that **loop size is emergent** from:
+1. Cohesin's intrinsic extrusion capability (~1-10 kb/sec)
+2. Time spent extruding (processivity limited by ATP, dissociation)
+3. Environmental barriers encountered
+
+This explains why findings vary across different experimental methods while being fundamentally consistent.

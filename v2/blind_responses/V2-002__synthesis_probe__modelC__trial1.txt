@@ -1,0 +1,40 @@
+## Reconciling Cohesin Loop Extrusion Limits
+
+The underlying picture that reconciles seemingly contradictory findings about how far cohesin can extrude loops is the **"extrusion until collision/barrier"** model, but more specifically the reconciliation centers on distinguishing between:
+
+---
+
+### The Core Reconciling Picture: **Processivity vs. Functional Loop Size Are Separate Parameters**
+
+**The apparent conflict:**
+- Biochemical/single-molecule studies suggested cohesin has relatively limited intrinsic processivity (tens of kb before falling off)
+- Genomic/Hi-C data showed loops and compartment boundaries spanning hundreds of kb to ~1 Mb
+- CTCF-anchored loops can be very large, yet cohesin must traverse the entire distance
+
+**The reconciling framework:**
+
+1. **Cohesin is reloaded frequently** – Rather than one cohesin molecule extruding the entire loop, multiple loading/reloading events (facilitated by NIPBL/MAU2 loader) effectively extend the apparent reach. The *in vivo* loop size reflects steady-state population behavior, not single-molecule runs.
+
+2. **CTCF acts as a "roadblock/ratchet"** – CTCF barriers capture and stabilize cohesin, so even short extrusion runs accumulate cohesin at barriers, making large loops *appear* in ensemble data without requiring single long runs.
+
+3. **Sororin/PDS5 modulate residence time** – Factors that slow cohesin dissociation effectively increase the functional processivity in vivo beyond the intrinsic biochemical limit.
+
+4. **The "diffusion + extrusion" hybrid** – Some data suggest cohesin can also slide/diffuse along chromatin (passively) in addition to active extrusion, extending effective range.
+
+---
+
+### The Unifying Picture:
+
+> **Large genomic loops emerge from the *collective statistics* of many short extrusion events, barrier capture, and stabilization—not from single highly processive cohesin motors.**
+
+This is analogous to how a ratchet-and-pawl system can move objects large distances through many small irreversible steps, with CTCF sites acting as the pawls that prevent backsliding.
+
+---
+
+### Key supporting evidence:
+- Cohesin accumulates at CTCF sites proportional to loop anchor strength
+- Degradation of NIPBL collapses loops, showing active reloading is essential
+- Single-molecule experiments show ~100 kb processivity, sufficient if CTCF capture is efficient
+- Simulations reproducing Hi-C data require reload rates consistent with short intrinsic processivity
+
+This picture places **loop size as an emergent property of the reaction-diffusion balance** between loading, extrusion, barrier capture, and unloading—not a direct readout of single-molecule motor processivity.

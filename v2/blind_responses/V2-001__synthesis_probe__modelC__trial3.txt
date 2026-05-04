@@ -1,0 +1,37 @@
+# Reconciling Population Hi-C and Single-Cell TAD Organization
+
+This is an excellent question that gets at a fundamental challenge in chromatin biology. Here's the underlying picture:
+
+## The Core Paradox
+
+**Population Hi-C** (bulk measurements) shows:
+- Clear, consistent TAD boundaries
+- Reproducible chromatin contact patterns
+- Stable, defined domain structures
+
+**Single-cell Hi-C/imaging** reveals:
+- Highly variable TAD organization between cells
+- Fluid, dynamic domain boundaries
+- Individual cells often lack "canonical" TADs
+
+## The Reconciling Framework
+
+### 1. **Statistical Averaging Creates Apparent Organization**
+- Population Hi-C is a weighted average across millions of cells with *different* configurations
+- TADs emerge as the "consensus" pattern, not necessarily reflecting any individual cell's actual structure
+- This is analogous to averaging blurry photographs to get a sharp image
+
+### 2. **Shared Biophysical Constraints, Flexible Boundaries**
+- All cells use similar mechanisms (loop extrusion, cohesin, CTCF)
+- These mechanisms create *tendencies* toward certain contact patterns rather than rigid structures
+- Individual cells sample around these "preferred" states with stochastic variation
+
+### 3. **Functionally Meaningful Flexibility**
+The variability serves purposes:
+- **Responsiveness**: Cells can rapidly reorganize without waiting for population-level coordination
+- **Regulatory access**: Fluid boundaries allow genes to interact with different enhancers
+- **Cell-type specificity**: Different cell types show different "average" TADs
+
+## Key Insight
+
+**The underlying picture is one of *dynamic heterogeneity constrained by shared rules*:** rather than TADs being fixed architectural features, they're emergent statistical properties arising from probabilistic chromatin folding rules that operate consistently but not deterministically across cells.

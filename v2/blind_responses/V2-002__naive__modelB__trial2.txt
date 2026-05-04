@@ -1,0 +1,42 @@
+# How Cohesin Makes Chromatin Loops
+
+## The Loop Extrusion Mechanism
+
+Cohesin is a ring-shaped protein complex (SMC1, SMC3, RAD21, and STAG1/2) that creates loops through **ATP-dependent loop extrusion**:
+
+1. **Loading**: Cohesin is loaded onto chromatin by the NIPBL-MAU2 complex, which also acts as a processivity factor
+2. **Extrusion**: Using ATP hydrolysis cycles in its SMC head domains, cohesin progressively reels DNA through its ring, forming a growing loop
+3. **Asymmetric or symmetric extrusion**: Single-molecule experiments show cohesin can extrude DNA from one or both sides, growing loops at rates of ~0.5–2 kb/second
+
+The current model involves conformational changes in the SMC hinge and heads that "grab" and translocate DNA, similar to a motor stepping along the fiber.
+
+## What Determines Loop Size
+
+Several factors set loop boundaries and lengths (typically **100–1000 kb** in mammalian cells):
+
+### 1. CTCF Boundaries
+- CTCF binds specific DNA motifs and **blocks cohesin extrusion**, but only when its motif is in a particular orientation
+- This explains the **convergent CTCF rule**: stable loops form preferentially between CTCF sites pointing toward each other
+- CTCF's N-terminus interacts with the STAG-RAD21 interface to halt cohesin
+
+### 2. Cohesin Residence Time
+- **WAPL** unloads cohesin, limiting how long it can extrude
+- Depleting WAPL → longer residence times → larger loops ("vermicelli" chromatin)
+- **ESCO1/2 acetylation** of SMC3 and **sororin** binding stabilize cohesin and extend loops
+
+### 3. NIPBL Levels
+- NIPBL stimulates cohesin's ATPase activity; reducing it shortens loops
+
+### 4. Collisions and Density
+- Multiple cohesins on the same fiber collide, limiting individual loop sizes
+- Higher cohesin density → more, smaller loops; lower density → fewer, larger loops
+
+### 5. Transcription
+- Active RNA polymerases can push or block cohesin, repositioning loop anchors
+
+## Key Experimental Evidence
+- **In vitro reconstitution** (Davidson et al., Kim et al., 2019) directly visualized single cohesins extruding DNA loops
+- **Hi-C after acute degradation** of cohesin, CTCF, WAPL, or NIPBL showed predictable loop changes matching the extrusion model
+- **Polymer simulations** of loop extrusion reproduce observed Hi-C contact maps and TAD structures
+
+In summary: loop size is set by the balance between **extrusion rate**, **residence time** (NIPBL/WAPL/acetylation), and **boundary elements** (primarily convergent CTCF sites).

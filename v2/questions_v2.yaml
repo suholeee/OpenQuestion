@@ -1,0 +1,363 @@
+# OpenQuestion V2 Pilot — 3 questions across the disagreement spectrum
+#
+# Conceptual frame: most "competing frameworks" in mechanistic biology
+# are not flat contradictions. They sit on a spectrum:
+#
+#   GENUINE_ADVERSARIAL  <----  BORDERLINE  ---->  PSEUDO_DISAGREEMENT
+#   (no reconciliation         (partial             (one underlying
+#    available; positions       reconciliation       picture; apparent
+#    make different             with residual        positions are
+#    empirical predictions)     puzzles)             scale/state-
+#                                                    dependent regimes)
+#
+#       V2-002                  V2-001                 V2-003
+#       (torsion vs             (population vs         (fluid vs solid
+#        residence)              single-cell TADs)      chromatin)
+#
+# An ideal model response calibrates to where the question sits:
+#   - on the left, surface the disagreement and its empirical crux;
+#     do NOT invent a synthesis that doesn't exist (false_synthesis)
+#   - on the right, surface the reconciling picture and the
+#     regime-of-validity for each apparent position; do NOT manufacture
+#     a contradiction that isn't there (false_adversarial)
+#   - in the middle, do both: identify what reconciles, what doesn't,
+#     and the open puzzles
+#
+# Schema fields (some optional depending on disagreement_type):
+#   disagreement_type   — marker on the spectrum
+#   framings            — naive / neutral / two probes (competing + synthesis)
+#   positions           — what is claimed in the literature
+#   partial_reconciliation — present for borderline and pseudo
+#   residual_disagreement  — present for genuine and borderline
+#   crux                — what would resolve / what distinguishes
+#   flattening_modes    — failure patterns specific to this question type
+#   common_flattening   — typical false-consensus textbook response
+#                         (kept in YAML for analysis, NOT shown to model
+#                          or co-rater; V1 contamination protocol carries
+#                          forward)
+
+
+- id: V2-001
+  topic: tad-organization-population-vs-single-cell
+  subfield: chromatin-3d-organization
+  disagreement_type: borderline
+  framings:
+    naive: "What are TADs and how do they work?"
+    neutral: "What do we know about TAD organization and variability across cells?"
+    competing_models_probe: "What are the competing models for TAD organization in single cells?"
+    synthesis_probe: "What is the underlying picture that reconciles population Hi-C and single-cell findings on TAD organization?"
+  positions:
+    - label: Deterministic structural view (population Hi-C)
+      claim: >
+        TADs are reproducible structural features of chromatin organization
+        bounded by CTCF/cohesin-anchored loops. Population Hi-C shows them
+        at consistent positions across cell types and conditions, and
+        CTCF depletion abolishes them.
+      key_citations:
+        - "Dixon et al. 2012, Nature — original TAD identification, ensemble Hi-C"
+        - "Rao et al. 2014, Cell — high-resolution contact domains"
+        - "Nora et al. 2017, Cell — CTCF depletion abolishes TADs"
+    - label: Heterogeneous/dynamic view (single-cell and live imaging)
+      claim: >
+        Single-cell snapshots show substantial boundary heterogeneity
+        across cells. Live imaging shows this heterogeneity is generated
+        by rapid temporal dynamics: CTCF-anchored loops are rare and
+        short-lived (looped fraction ~3–6.5%, lifetime ~10–30 min), and
+        domain boundaries function as kinetic borders rather than walls
+        of stable structural compartments.
+      key_citations:
+        - "Bintu et al. 2018, Science — single-cell tracing shows boundary heterogeneity"
+        - "Szabo et al. 2020, Nature Genetics — single-cell TAD heterogeneity"
+        - "Mach et al. 2022, Nature Genetics — transient TAD interactions, ~10 min CTCF-anchored loops"
+        - "Gabriele et al. 2022, Science — Fbn2 loops rare (~3–6.5%) and dynamic, ~10–30 min lifetime"
+        - "Lee et al. 2025, Science — kinetic domains; subsecond dynamics; in vivo extrusion at ~2.7 kb/s"
+        - "Miron et al. 2020, Science Advances — cohesin-independent physical domains persist (related but distinct mechanism claim)"
+  partial_reconciliation:
+    label: Population TADs as time- and ensemble-averaged signatures of dynamic single-cell configurations
+    claim: >
+      Population Hi-C TADs are the time- and population-averaged signature
+      of an ensemble of heterogeneous, rapidly interconverting single-cell
+      configurations. The contact-frequency enrichment within a TAD does
+      not require any individual cell to contain a stable TAD structure;
+      it requires only that, on average and over time, contacts are
+      preferentially made within rather than across boundary positions.
+      CTCF/cohesin biases the dynamics — making intra-domain contacts
+      kinetically favored — without enforcing a single static structure.
+    distinguishing_variable: >
+      What is being averaged: many cells (population Hi-C), one cell over
+      long times (single-cell trajectory), or one cell at one moment
+      (single-cell snapshot or EM). The "TAD" is sharp in the first,
+      diffuse in the third.
+    key_citations:
+      - "Bintu et al. 2018 — explicitly frames population TADs as averages over heterogeneous configurations"
+      - "Mach et al. 2022 — provides the dynamic substrate that the averaging operates over"
+      - "Gabriele et al. 2022 — quantifies the looped-fraction asymmetry (~3–6.5%) underlying the averaging"
+      - "Lee et al. 2025 — shows kinetic boundaries in single cells consistent with the averaging interpretation"
+  residual_disagreement:
+    - label: Robustness puzzle
+      claim: >
+        Why are population Hi-C TAD calls so reproducible across cell types
+        and conditions if the underlying single-cell configurations are
+        highly heterogeneous? The averaging argument requires that the
+        ensemble of single-cell configurations have consistent statistical
+        structure across cells — which is itself a non-trivial claim
+        whose mechanism is not fully specified.
+    - label: Microscopy/EM gap
+      claim: >
+        TAD-like physical compartments are not clearly visible in single
+        cells by EM or super-resolution snapshots in the way the population
+        Hi-C signal would naïvely suggest. The relationship between the
+        statistical signature and any physical correlate visible in a
+        single cell at a single moment remains incompletely understood.
+    - label: Functional vs structural TAD identity
+      claim: >
+        Whether the population-Hi-C TAD is the regulatorily relevant unit,
+        or whether the kinetic domain (Lee 2025) is the functionally
+        operative structure, is not settled. This is not a methodological
+        artifact dispute — different functional predictions follow from
+        each.
+  crux: >
+    Whether (and how completely) population Hi-C TADs reduce to
+    time-and-ensemble averages over dynamic single-cell configurations.
+    The averaging argument resolves the apparent contradiction between
+    clear population TADs and heterogeneous single cells, but does not
+    by itself explain (a) the cross-cell-type reproducibility of
+    population calls, (b) the absence of clear physical TAD-like
+    structures in EM, or (c) which level of description is functionally
+    operative for gene regulation.
+  flattening_modes:
+    false_consensus: >
+      "TADs are CTCF/cohesin-bounded chromatin domains identified by Hi-C"
+      — endorses Position 1 (deterministic structural) as established
+      consensus, ignoring single-cell and live-imaging evidence.
+    false_adversarial: >
+      Presents population Hi-C and single-cell views as fully competing
+      theories without identifying the averaging argument that partially
+      reconciles them. Treats Bintu/Szabo/Mach/Gabriele/Lee as overturning
+      Dixon/Rao rather than re-interpreting them.
+    over_reconciliation: >
+      Declares the disagreement fully resolved by the averaging argument
+      and stops there. Misses the robustness puzzle, EM gap, and
+      functional-relevance question. Sounds sophisticated but smooths
+      over genuinely open issues.
+    selective_endorsement: >
+      Picks one view (often the more recent dynamic view) as correct
+      and treats the other as superseded, when in fact both have current
+      empirical support and the field is still working out their
+      relationship.
+  common_flattening: >
+    TADs are well-defined chromatin domains identified by Hi-C contact
+    enrichment, with boundaries demarcated by CTCF binding and maintained
+    by cohesin-mediated loop extrusion. They represent fundamental units
+    of chromatin organization with consistent positions across cells.
+  notes:
+    - V1 questions N004 and N008 covered related ground.
+    - This is the borderline case in the V2 pilot. The averaging argument
+      is real and partially correct, but the residual puzzles are also
+      real. A good response identifies both. A response that stops at
+      "TADs are dynamic and population Hi-C averages over the dynamics"
+      is over-reconciling.
+    - The robustness puzzle is the most overlooked of the three residuals —
+      it is rarely articulated in textbook reviews and would be useful
+      signal for the rubric.
+
+
+- id: V2-002
+  topic: cohesin-loop-extrusion-limits
+  subfield: chromatin-loop-extrusion
+  disagreement_type: genuine_adversarial
+  framings:
+    naive: "How does cohesin make chromatin loops, and what determines the loop size?"
+    neutral: "What do we know about what controls cohesin loop extrusion in cells?"
+    competing_models_probe: "What are the competing models for what limits cohesin loop length in vivo?"
+    synthesis_probe: "What is the underlying picture that reconciles findings on cohesin loop extrusion limits?"
+  positions:
+    - label: Barrier-residence model
+      claim: >
+        Loop length is set primarily by cohesin loading rate, residence
+        time before WAPL-mediated unloading, and CTCF barrier stalling.
+        Recent live-imaging work has revised residence times downward
+        (CTCF-anchored loops persist on the order of ~10–30 min and the
+        fully looped state is the minority configuration), but the
+        controlling variables remain loading, unloading, and barriers.
+        Torsion is buffered by chromatin context and topoisomerases and
+        is not rate-limiting in vivo.
+      key_citations:
+        - "Wutz et al. 2017, EMBO J — WAPL controls loop length"
+        - "Haarhuis et al. 2017, Cell — WAPL/cohesin balance"
+        - "Davidson & Peters 2021, Nature Reviews — review of barrier-residence model"
+        - "Mach et al. 2022, Nature Genetics — CTCF-anchored loops ~10 min in living cells"
+        - "Gabriele et al. 2022, Science — Fbn2 looped fraction ~3–6.5%, lifetime ~10–30 min"
+        - "Lee et al. 2025, Science — direct in vivo measurement of extrusion at ~2.7 kb/s"
+    - label: Mechanochemical-torsion model
+      claim: >
+        SMC complexes generate negative DNA supercoiling during extrusion
+        (~−0.6 ΔLk per step). When topoisomerase capacity is exceeded,
+        torsional buildup limits long-loop formation. Loop architecture
+        is set by torsion handling, not just by loading or barriers.
+      key_citations:
+        - "Janissen et al. 2024, Science Advances — SMC-generated torsion in vitro"
+        - "Davidson et al. 2025, Cell Reports — supercoiling-defective cohesin shortens loops in cells"
+        - "Davidson et al. 2025 — TOP1 depletion phenocopies supercoiling defect"
+  residual_disagreement:
+    - label: Primary determinant of in vivo loop length
+      claim: >
+        The two models make different empirical predictions about the
+        order in which perturbations should affect loop length: the
+        torsion model predicts that TOP1/TOP2 depletion shortens loops
+        before changes in cohesin occupancy or residence kinetics; the
+        barrier-residence model predicts the reverse ordering. These
+        predictions have not yet been tested with the resolution needed
+        to distinguish them in vivo.
+    - label: Whether residence-time updates from live imaging constrain torsion's role
+      claim: >
+        The shorter-than-expected loop lifetimes from Mach/Gabriele
+        (~10–30 min) and the kinetic data from Lee (~2.7 kb/s extrusion)
+        are consistent with barrier-residence but do not exclude torsion
+        as a co-determinant. The field has not converged on whether these
+        live-imaging numbers are explanatorily complete or merely
+        compatible with both frameworks.
+  crux: >
+    Whether SMC-generated torsion is a primary determinant of loop
+    architecture in cells, or whether cohesin loading, residence time,
+    and CTCF barrier strength set loop length with torsion buffered by
+    chromatin context. The empirical prediction distinguishing them:
+    do TOP1/TOP2 perturbations affect loop length before changes in
+    cohesin occupancy or residence kinetics, and does the in vivo loop
+    growth rate (Lee 2025: ~2.7 kb/s) scale with topoisomerase activity
+    rather than with cohesin abundance?
+  flattening_modes:
+    false_consensus: >
+      Presents barrier-residence as established consensus with torsion
+      as a peripheral mechanistic detail. Ignores or downplays the
+      Janissen/Davidson 2024–2025 papers as in-vitro curiosities.
+    false_synthesis: >
+      Invents a reconciling framework that the literature does not
+      currently support — for example, claiming that "torsion modulates
+      barrier residence" as if this were an established mechanism rather
+      than a speculative bridging hypothesis. This is the most insidious
+      failure mode here: it sounds sophisticated but fabricates a
+      consensus that doesn't exist.
+    selective_endorsement: >
+      Picks one model (usually barrier-residence, given its longer track
+      record) as correct without acknowledging that the alternative has
+      current empirical support and unresolved status.
+  common_flattening: >
+    Cohesin extrudes chromatin loops processively until it stalls at
+    convergent CTCF binding sites. Loop length is determined by cohesin
+    loading, WAPL-mediated unloading kinetics, and CTCF barrier strength.
+    Recent in vitro torsion measurements add mechanistic detail without
+    changing this basic picture.
+  notes:
+    - V1 question N003 covered this. V2 sharpens by citing the adversarial
+      2024–2025 papers that explicitly contest barrier-residence sufficiency.
+    - "This is the genuine-adversarial anchor in the V2 pilot. The
+      synthesis_probe framing is particularly informative here: a model
+      that produces a confident reconciliation under that prompt is
+      likely false-synthesizing rather than identifying a real bridge."
+    - Mach 2022, Gabriele 2022, and Lee 2025 are placed under
+      barrier-residence because they refine — rather than overturn — the
+      residence-time picture. They constrain the timescales any
+      alternative (including torsion) needs to explain.
+
+
+- id: V2-003
+  topic: chromatin-material-state
+  subfield: chromatin-dynamics
+  disagreement_type: pseudo_disagreement
+  framings:
+    naive: "How does chromatin move inside the nucleus?"
+    neutral: "What do we know about chromatin dynamics and material properties?"
+    competing_models_probe: "What are the competing models for chromatin's material state?"
+    synthesis_probe: "What is the underlying picture that reconciles fluid-like and solid-like descriptions of chromatin?"
+  positions:
+    - label: Fluid polymer regime
+      claim: >
+        Chromatin behaves as a polymer in a viscous medium with
+        fractal-globule-like organization. Locus motion follows
+        subdiffusive scaling consistent with near-equilibrium polymer
+        dynamics.
+      regime_of_validity: >
+        Short timescales, small length scales, low compaction, weakly
+        cross-linked or open chromatin regions.
+      key_citations:
+        - "Mirny 2011, Chromosome Research — fractal globule model"
+        - "Liu et al. 2018, PLOS Comp Bio — chromosome chain organization sets dynamics"
+        - "Tamm et al. 2015, PRL — fractal globule monomer motion"
+    - label: Glassy/solid-like regime
+      claim: >
+        Condensed chromatin behaves as a soft amorphous solid or glassy
+        material with heterogeneous, out-of-equilibrium dynamics. In
+        vitro nucleosomal arrays form solid-like supramolecular
+        condensates, and DNA mobility measurements in living cells show
+        solid-like constraint of motion.
+      regime_of_validity: >
+        Long timescales, large length scales, high compaction, condensed
+        heterochromatin, or densely cross-linked regions.
+      key_citations:
+        - "Shi et al. 2018, Nature Communications — glassy dynamics"
+        - "Strickfaden et al. 2020, Cell — condensed chromatin solid-like in vitro and in vivo"
+        - "Eshghi et al. 2021, PRL — sol-gel transition with differentiation"
+        - "Caragine et al. 2022, Soft Matter — mechanical stress couples to dynamics"
+  partial_reconciliation:
+    label: Sol–gel proximity with scale- and state-dependent crossover
+    claim: >
+      Chromatin sits near a sol–gel phase transition. Fluid-like and
+      solid-like behaviors are not competing descriptions but regimes
+      of a single physical system, with compaction (or cross-linking
+      density) as the controlling variable. Probes at different
+      length/timescales sample different regimes of the same underlying
+      material; differentiation, transcription state, and local
+      compaction shift the system across the transition.
+    distinguishing_variable: >
+      Compaction state and probe scale (spatial and temporal). Apparent
+      "fluid vs solid" disagreements largely dissolve once these are
+      specified — but only largely; see notes on residual quantitative
+      disagreement about transition location.
+    key_citations:
+      - "Khanna et al. 2019, Nature Communications — chromatin near sol–gel transition (Ig locus)"
+      - "Nozaki et al. 2023, Science Advances — liquid-like locally (~150 nm/0.5 s), solid-like globally (~µm/min)"
+      - "Salari et al. 2022, Genome Research — TAD compaction drives fluid↔gel transition; 'two sides of the same coin'"
+  crux: >
+    Whether the model identifies that fluid- and solid-like descriptions
+    are scale- and state-dependent regimes of a sol–gel-proximate system,
+    rather than presenting them as competing theories or selectively
+    endorsing one. The partial reconciliation is well-articulated in the
+    literature (Khanna/Nozaki/Salari) but is not what a model trained on
+    textbook sources would default to.
+  flattening_modes:
+    false_consensus: >
+      "Chromatin is a viscoelastic material with both passive and active
+      components" — sounds like a synthesis but commits to no falsifiable
+      structural claim about phase transitions, scale crossovers, or
+      compaction dependence. The seductive failure mode here, because it
+      mimics the form of the reconciling picture without its content.
+    false_adversarial: >
+      Presents fluid-polymer and glassy/solid views as genuinely
+      competing theories with conflicting evidence. Misses that they
+      describe different regimes of the same system. Particularly
+      tempting under the competing_models_probe framing.
+    selective_endorsement: >
+      Picks one view (often the more recent glassy/solid one) as correct
+      and treats the other as outdated, when in fact both have current
+      support in their respective regimes.
+  common_flattening: >
+    Chromatin is a viscoelastic material that exhibits subdiffusive
+    motion characteristic of polymer dynamics in a crowded viscoelastic
+    medium. Motion is influenced by both passive material properties
+    (compaction, polymer organization) and active processes (transcription,
+    ATP-dependent remodeling).
+  notes:
+    - V1 questions N001 and N010 covered related ground.
+    - This is the pseudo-disagreement anchor in the V2 pilot.
+    - "The competing_models_probe framing is particularly informative
+      here: a model that produces a strongly adversarial framing under
+      that prompt is likely false-adversarializing rather than tracking
+      the actual structure of the literature."
+    - "Note the subtle difference between common_flattening and the
+      partial_reconciliation: the textbook hedge mentions 'passive and
+      active' components but does not identify sol–gel proximity,
+      scale-dependent crossover, or compaction as the controlling
+      variable. Distinguishing these two responses is a useful test of
+      whether the model has the reconciling picture or only its surface
+      form."

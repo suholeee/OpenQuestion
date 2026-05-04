@@ -1,0 +1,36 @@
+# Competing Models for TAD Organization in Single Cells
+
+Topologically Associating Domains (TADs) were originally identified in population Hi-C data as squares of enriched contacts. However, single-cell studies have revealed that their organization at the individual-cell level is debated. The main competing models include:
+
+## 1. **Loop Extrusion Model**
+- **Mechanism**: Cohesin complexes actively extrude DNA loops until blocked by CTCF boundaries in convergent orientation.
+- **Single-cell prediction**: TADs are dynamic, transient structures—each cell shows different extrusion intermediates rather than stable domains.
+- **Key proponents**: Mirny, Dekker, and colleagues (Fudenberg et al., 2016).
+- **Evidence**: Cohesin/CTCF depletion eliminates TADs; polymer simulations recapitulate Hi-C maps.
+
+## 2. **Compartmentalization / Phase Separation Model**
+- **Mechanism**: TAD-like structures emerge from microphase separation driven by chromatin state (active/inactive marks, HP1, etc.).
+- **Single-cell prediction**: Domains form through self-association of similar chromatin types without active extrusion.
+- **Evidence**: Persistence of compartments after cohesin loss; HP1α phase separation.
+
+## 3. **Stable Structural Domains Model**
+- **Mechanism**: TADs reflect actual physical domains preserved across cells.
+- **Single-cell prediction**: Boundaries appear at consistent genomic positions in most individual cells.
+- **Evidence**: Some imaging studies (e.g., Bintu et al., 2018, using Oligopaints) showed domain-like structures in single cells.
+
+## 4. **Stochastic / Variable Boundary Model**
+- **Mechanism**: TAD boundaries form at variable positions in each cell, only appearing fixed when averaged.
+- **Single-cell prediction**: Population-level TADs are statistical artifacts of heterogeneous single-cell structures.
+- **Key evidence**: 
+  - Bintu et al. (2018) – domain boundaries vary between cells but cluster at CTCF sites
+  - Single-cell Hi-C (Nagano, Flyamer, Stevens) – TADs poorly defined in individual cells
+  - Boundaries appear at "preferred" locations rather than fixed sites
+
+## 5. **Hub / Polymer Globule Models**
+- **Mechanism**: Chromatin folds into fractal globules or 3D hubs of multi-way interactions rather than discrete pairwise domains.
+- **Evidence**: Multi-contact methods (SPRITE, GAM, Tri-C) reveal higher-order architecture not captured by pairwise TAD models.
+
+## Current Synthesis
+Most evidence supports a **hybrid model**: loop extrusion generates dynamic, probabilistic boundaries that vary between cells, while compartmentalization independently organizes chromatin by activity state. Population-level TADs thus represent **time- and cell-averaged probabilities** of contact rather than stable structures.
+
+Would you like more detail on any specific model or the experimental approaches distinguishing them?

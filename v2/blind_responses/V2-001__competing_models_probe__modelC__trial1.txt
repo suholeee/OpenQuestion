@@ -1,0 +1,26 @@
+# Competing Models for TAD Organization in Single Cells
+
+Topologically Associating Domains (TADs) were originally identified in population Hi-C data, but single-cell studies have revealed that their organization at the single-cell level is debated. The main competing models include:
+
+## 1. **Stable Domain Model**
+TADs exist as discrete, relatively invariant structural units in individual cells, closely matching the boundaries seen in population averages. Under this view, TADs are persistent physical entities.
+
+## 2. **Dynamic/Stochastic Boundary Model**
+TAD boundaries vary substantially between single cells, and population-level TADs emerge as **statistical averages** of variable, probabilistic contacts. Boundaries have preferred positions but are not fixed in any given cell.
+- Supported by single-cell Hi-C (Nagano et al., Flyamer et al.) and super-resolution imaging (Bintu et al., 2018) showing highly variable domain structures with stochastic boundary positions.
+
+## 3. **Loop Extrusion Model**
+TADs arise dynamically from cohesin-mediated loop extrusion, halted at CTCF-bound boundaries. In single cells, loops are transient snapshots of an extrusion process, producing variable structures that average into TADs.
+- Supported by polymer simulations (Fudenberg, Mirny) and cohesin/CTCF depletion experiments showing TAD loss.
+
+## 4. **Compartmental/Phase-Separation Model**
+Domains form via microphase separation driven by chromatin state (active vs. repressive marks), rather than from architectural proteins. TAD-like structures reflect block copolymer-like behavior of chromatin.
+- More prominent for compartments, but invoked for some domain organization, especially in *Drosophila*.
+
+## 5. **Hub or Rosette Models**
+Chromatin organizes into multi-way contact hubs or rosette-like clusters around scaffolding factors, rather than into pairwise loop-defined domains.
+
+## Current Consensus
+Most evidence supports a **hybrid view**: loop extrusion generates dynamic, variable domains in individual cells, while compartmentalization operates at larger scales via phase separation–like mechanisms. The "TAD" seen in Hi-C is largely a **probabilistic, emergent feature** rather than a fixed structure—though boundary preferences are real and biologically meaningful.
+
+Would you like more detail on the experimental evidence (e.g., single-cell Hi-C, ORCA imaging) or the polymer-physics underpinnings?

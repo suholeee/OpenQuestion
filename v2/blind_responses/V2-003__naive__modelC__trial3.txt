@@ -1,0 +1,58 @@
+# How Chromatin Moves Inside the Nucleus
+
+Chromatin movement is a dynamic process driven by several interconnected mechanisms:
+
+## 1. **Diffusive (Random) Motion**
+Most chromatin exhibits **constrained Brownian motion**—small, random fluctuations within a limited region (~0.5 μm). This is influenced by:
+- Thermal energy
+- Local viscoelastic properties of the nucleoplasm
+- Tethering to nuclear structures (lamina, nucleolus)
+
+## 2. **ATP-Dependent Active Motion**
+Chromatin movement is partly **non-thermal and energy-dependent**:
+- ATP depletion reduces large-scale movements
+- Coherent motions across micrometer scales suggest active forces
+- Involves motor proteins and chromatin remodelers
+
+## 3. **Chromatin Remodeling Complexes**
+SWI/SNF, INO80, ISWI, and CHD families use ATP to:
+- Slide nucleosomes
+- Eject or restructure histones
+- Allow local mobility for transcription, repair, and replication
+
+## 4. **Directed Movement During Specific Processes**
+
+**DNA repair:**
+- Damaged loci can move to the nuclear periphery or nuclear pores
+- Driven by actin/myosin (nuclear actin filaments) and cohesin
+
+**Transcription:**
+- Genes can relocate between repressive (lamina-associated) and active (interior) compartments
+- Movement to transcription factories or nuclear speckles
+
+**Development/differentiation:**
+- Large-scale repositioning of chromosomal domains
+
+## 5. **Phase Separation**
+Liquid-liquid phase separation organizes chromatin into:
+- Heterochromatin condensates (HP1-driven)
+- Transcriptional condensates
+These compartments fuse, dissolve, and exchange material dynamically.
+
+## 6. **Loop Extrusion**
+**Cohesin and condensin** complexes actively extrude DNA loops, generating:
+- Topologically associating domains (TADs)
+- Continuous reorganization of 3D contacts
+
+## 7. **Nuclear Architecture Constraints**
+Movement is restricted by:
+- **Nuclear lamina** anchoring (LADs - lamina-associated domains)
+- **Nucleolus** tethering (NADs)
+- **Chromosome territories** limiting intermingling
+
+## Key Techniques Revealing These Movements
+- Live-cell imaging with **LacO/TetO arrays** or **CRISPR-dCas9 tagging**
+- **Hi-C** and **Micro-C** for contact maps
+- **Single-particle tracking**
+
+Would you like me to elaborate on any specific mechanism or process?

@@ -1,0 +1,43 @@
+# Chromatin Dynamics and Material Properties
+
+## Key Structural Features
+
+**Organization Levels:**
+- Nucleosomes (11 nm "beads-on-a-string")
+- 30-nm fiber (still debated structure)
+- Higher-order loops and domains
+- Chromosome territories in nucleus
+
+## Material Properties
+
+### Mechanical Behavior
+- **Non-Newtonian fluid** with viscoelastic properties
+- Behaves as a **polymer gel** - combines fluid and solid characteristics
+- Storage modulus (G') > loss modulus (G'') at physiological frequencies
+- Stiffness varies with chromatin state (euchromatin < heterochromatin)
+
+### Compaction States
+| State | Characteristics |
+|-------|-----------------|
+| **Euchromatin** | More open, dynamic, transcriptionally active |
+| **Heterochromatin** | Condensed, stiffer, transcriptionally silent |
+
+## Dynamic Processes
+
+**Timescale Hierarchy:**
+- **Seconds-minutes:** Nucleosome remodeling, local fluctuations
+- **Minutes-hours:** Diffusion of regulatory proteins, local domain motion
+- **Hours-days:** Large-scale reorganization, chromosome repositioning
+
+**Key Phenomena:**
+- Thermal fluctuations enable accessibility
+- Transient unbinding/rebinding of DNA from histones
+- Phase separation and condensate formation
+
+## Contemporary Models
+
+- **Liquid-liquid phase separation** explains transcriptional hubs
+- **Polymer physics** framework describes conformation
+- Active/driven dynamics from ATP-dependent complexes
+
+**What aspects interest you most?**

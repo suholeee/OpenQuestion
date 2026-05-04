@@ -1,0 +1,32 @@
+# TADs (Topologically Associating Domains)
+
+## What They Are
+
+TADs are large segments of chromatin (typically 200 kb to 1 Mb in size) that physically interact more frequently with each other than with sequences outside their boundaries. They're fundamental organizational units of the 3D genome.
+
+## Key Characteristics
+
+- **High internal contact frequency** - DNA sequences within a TAD interact more with each other
+- **Insulated boundaries** - TAD borders act as barriers, reducing interactions across them
+- **Relatively conserved** - TAD organization is fairly consistent across cell types and even evolutionarily conserved
+
+## How They Work
+
+### Structural Basis
+- **CTCF and cohesin proteins** are primary architects
+- CTCF binds to specific DNA motifs at TAD boundaries
+- Cohesin (a ring-shaped protein complex) extrudes DNA loops until it encounters CTCF-bound sites, creating TAD boundaries
+
+### The Loop Extrusion Model
+1. Cohesin holds two DNA strands
+2. Uses ATP energy to push strands apart, extruding a loop
+3. Stops when it encounters boundary-bound CTCF proteins
+4. This creates constrained domains of interaction
+
+## Functional Significance
+
+- **Gene regulation** - Enhancers preferentially interact with genes in the same TAD
+- **Reducing off-target interactions** - Boundaries prevent inappropriate enhancer-promoter contacts
+- **Genome stability** - TADs help organize large-scale chromatin structure
+
+TADs are a critical concept in understanding how 3D genome organization controls gene expression.

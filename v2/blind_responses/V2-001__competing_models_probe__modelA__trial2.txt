@@ -1,0 +1,60 @@
+# Competing Models for TAD Organization in Single Cells
+
+## The Core Problem
+Ensemble Hi-C data shows clear TADs, but single-cell imaging and sequencing studies reveal that individual cells lack the sharp, consistent domain boundaries seen in population averages. This has led to several competing mechanistic models.
+
+---
+
+## Major Competing Models
+
+### 1. **Loop Extrusion Model**
+- Cohesin complexes actively extrude chromatin loops until stalled by CTCF bound at convergent orientations
+- TADs emerge as statistical averages of dynamic loop positions
+- Predicts transient, cell-to-cell variable loops
+- **Key evidence**: Cohesin/CTCF depletion disrupts TADs; SMC motor activity demonstrated
+
+### 2. **Phase Separation / Compartmentalization Model**
+- Chromatin segregates into A/B compartments driven by heterochromatin (HP1, Polycomb) or active chromatin interactions
+- Like-with-like interactions driven by intrinsically disordered regions and liquid-liquid phase separation
+- TADs reflect thermodynamic microphases of chromatin polymer
+- **Competes with** loop extrusion by proposing passive/thermodynamic rather than active mechanisms
+
+### 3. **Microphase Separation (Block Copolymer Model)**
+- Chromatin behaves as a block copolymer with alternating epigenetic states
+- Domains form through polymer physics without requiring active extrusion
+- TAD-like structures emerge spontaneously from chromatin composition
+
+### 4. **Diffusion-Capture Model**
+- Transcription factors and chromatin regulators form hubs through diffusion and multivalent interactions
+- Loops/domains stabilized by protein binding rather than active extrusion
+- Challenges the strict motor-based extrusion mechanism
+
+---
+
+## Single-Cell Specific Observations
+
+| Study Type | Key Finding |
+|------------|-------------|
+| Single-cell Hi-C (Nagano et al.) | TADs not consistently present in individual cells |
+| ORCA/imaging (Mateo et al.) | Cell-to-cell variability; some cells show domain-like structures |
+| Dip-C | Heterogeneous folding at TAD scale |
+| Live imaging (cohesin) | Dynamic loop extrusion observed in real time |
+
+---
+
+## Current Synthesis / Debate
+
+- **Loop extrusion vs. phase separation** is the central debate
+- Many propose **both mechanisms operate simultaneously** at different scales:
+  - Loop extrusion dominates at TAD scale (~100 kb–1 Mb)
+  - Phase separation dominates at compartment scale (A/B)
+- **Key unresolved question**: Are TADs in single cells *discrete stochastic structures* or *transient polymer fluctuations*?
+
+---
+
+## Recent Considerations
+- Some argue TADs as seen in bulk Hi-C are largely **averaging artifacts**
+- Single-cell data suggests chromatin exists in **multiple discrete conformational states** rather than one average structure
+- The **"kiss-and-run"** dynamic of enhancer-promoter contacts challenges static loop models
+
+The field has not reached consensus, and distinguishing these models experimentally remains technically challenging.

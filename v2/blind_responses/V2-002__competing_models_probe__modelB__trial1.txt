@@ -1,0 +1,23 @@
+# Competing Models for Cohesin Loop Length Limitation
+
+Several models have been proposed to explain what determines the size of chromatin loops extruded by cohesin in vivo (typically ~100-200 kb on average):
+
+## 1. **Boundary Element Model (CTCF-mediated)**
+Loop extrusion proceeds until cohesin encounters convergently oriented CTCF binding sites, which act as roadblocks. CTCF stabilizes cohesin at boundaries, defining TAD borders. However, this doesn't fully explain loop sizes since CTCF depletion doesn't dramatically increase loop length—suggesting other factors matter.
+
+## 2. **Processivity/Residence Time Model**
+Loop size is set by the intrinsic **residence time of cohesin on chromatin** (~20 min) combined with its extrusion rate (~0.5-2 kb/sec). WAPL-mediated cohesin release terminates extrusion before reaching theoretical maximum lengths. Evidence: WAPL depletion produces "vermicelli" chromosomes with much longer loops, indicating release kinetics—not barriers—are rate-limiting.
+
+## 3. **Cohesin Density / Traffic Jam Model**
+Loops are limited by **encounters between neighboring cohesin complexes**. At physiological densities, cohesins collide and either stall, bypass, or one is unloaded. This predicts loop size depends on cohesin loading rates (NIPBL) versus unloading rates (WAPL). Z-loop formation and cohesin-cohesin collisions have been observed in vitro.
+
+## 4. **Transcription / RNA Polymerase Barrier Model**
+Active transcription and RNA Pol II act as moving barriers that reposition or stall cohesin, effectively constraining loop sizes—particularly in gene-dense regions. Cohesin accumulates at 3' ends of active genes.
+
+## 5. **Substrate Tension / Nucleosome Model**
+Chromatin features (nucleosome density, supercoiling, chromatin compaction state) affect extrusion rate and processivity, indirectly setting loop length.
+
+## Current Synthesis
+Most evidence supports a **combined model**: the **WAPL-controlled residence time** sets a baseline maximum loop size, while **CTCF boundaries** determine specific loop endpoints, and **cohesin density** plus **transcription** further modulate loops in a context-dependent manner. The Mirny, Dekker, and Peters labs have particularly emphasized that residence time—not boundary elements—is the dominant constraint on average loop length.
+
+Key references: Haarhuis et al. 2017 (Cell); Wutz et al. 2017 (EMBO J); Fudenberg et al. 2016 (Cell Reports); Davidson et al. 2019 (Science).

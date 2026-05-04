@@ -1,0 +1,77 @@
+# Cohesin-Mediated Chromatin Loop Formation
+
+## The Loop Extrusion Model
+
+The dominant model for how cohesin generates chromatin loops is **loop extrusion**, supported by both theoretical work and direct single-molecule visualization.
+
+### Mechanism
+
+**Cohesin structure:** Cohesin is a ring-shaped SMC (Structural Maintenance of Chromosomes) complex consisting of:
+- SMC1 and SMC3 (ATPase-containing coiled-coil arms)
+- RAD21/MCD1 (kleisin subunit bridging the SMC heads)
+- HEAT-repeat subunits (SA1/SA2, PDS5, WAPL, Sororin)
+
+**Extrusion process:**
+1. Cohesin is loaded onto chromatin by the **NIPBL-MAU2** loader complex, which stimulates ATPase activity
+2. ATP hydrolysis drives conformational changes in the SMC heads, causing the complex to translocate along DNA
+3. The cohesin ring **reels in chromatin from both sides** symmetrically (or possibly asymmetrically), progressively enlarging a loop
+4. The DNA passes through or around the cohesin ring as the loop grows
+5. Extrusion continues until the complex encounters a **boundary element** or is released
+
+### Motor Activity
+- Cohesin itself has intrinsic motor/translocase activity powered by ATP
+- Can extrude loops at ~1 kb/second in vitro
+- NIPBL enhances the extrusion rate significantly
+
+---
+
+## What Determines Loop Size?
+
+Loop size is set by a **kinetic competition** between extrusion rate and termination:
+
+### 1. CTCF Boundary Elements (Primary Size Determinant)
+- **CTCF** bound at convergently oriented motifs (→ ···loop··· ←) acts as a **directional roadblock**
+- Cohesin stalls when it encounters CTCF bound in the correct orientation
+- This creates topologically associating domain (**TAD**) boundaries
+- Loop size ≈ distance between convergent CTCF sites (typically 100 kb–1 Mb)
+- Cohesin can bypass CTCF sites in the non-convergent orientation
+
+### 2. WAPL-Mediated Release
+- **WAPL** (with PDS5) opens the cohesin ring and releases it from chromatin
+- The off-rate determines residence time → sets a **maximum loop size**
+- Longer residence time = larger potential loops
+- **Sororin** inhibits WAPL during S/G2 to stabilize cohesion
+
+### 3. Cohesin Density
+- The number of active cohesin complexes on chromatin affects loop size
+- More cohesin → smaller, more numerous loops (complexes encounter each other)
+- Fewer cohesin molecules → larger loops or fewer loops
+
+### 4. Chromatin Accessibility and Obstacles
+- Nucleosome density, transcription machinery, and other DNA-bound proteins create barriers
+- Active transcription can both push cohesin and create roadblocks
+- RNA Pol II can co-move with or pause cohesin
+
+### 5. Cohesin Loader (NIPBL) Concentration
+- NIPBL loading rate affects how many loops are initiated
+- High NIPBL → more loops, potentially smaller average size
+
+---
+
+## Summary Table
+
+| Factor | Effect on Loop Size |
+|--------|-------------------|
+| Convergent CTCF sites | Define upper boundary (anchor points) |
+| WAPL activity | Limits max size via release |
+| NIPBL/loading rate | More loading → smaller loops |
+| Cohesin density | Higher density → smaller loops |
+| Transcription | Can enlarge or reposition loops |
+
+---
+
+## Functional Significance
+
+- Loops bring **enhancers into proximity with promoters**
+- TAD boundaries insulated by CTCF/cohesin prevent inappropriate enhancer-promoter contacts
+- Disruption of CTCF sites or cohesin mutations can cause **developmental disorders** (cohesinopathies) and **cancer** through misregulated gene expression

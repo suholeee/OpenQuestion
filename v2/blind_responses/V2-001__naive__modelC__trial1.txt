@@ -1,0 +1,48 @@
+# Topologically Associating Domains (TADs)
+
+## What Are TADs?
+
+TADs are **self-interacting regions of chromatin** (DNA + proteins) that act as fundamental organizational units of the genome. They were first described around 2012 using chromosome conformation capture techniques (Hi-C).
+
+---
+
+## Key Features
+
+- Typically **200kb to 1 Mb** in size in mammals
+- DNA sequences **within a TAD interact frequently** with each other
+- Sequences **across TAD boundaries interact much less**
+- There are estimated to be ~2,000–4,000 TADs in a human genome
+
+---
+
+## How They Work
+
+### Structural Mechanism
+- **CTCF** (a DNA-binding protein) and **cohesin** are the primary architects
+- Cohesin forms a ring that **extrudes chromatin loops**
+- This process stops when cohesin encounters **CTCF bound at convergent sites** (facing each other)
+- This creates insulated neighborhoods
+
+### Functional Role
+- Keep **enhancers and promoters** in contact within the same TAD
+- **Prevent** enhancers from activating genes in neighboring TADs
+- Help coordinate **gene regulation** across a chromosomal region
+
+---
+
+## Why They Matter
+
+| Context | Significance |
+|---------|-------------|
+| Development | Gene expression programs are TAD-dependent |
+| Disease | TAD boundary disruption can misroute enhancers to wrong genes |
+| Cancer | Structural variants often disrupt TAD boundaries |
+| Evolution | TADs are partially conserved across species |
+
+---
+
+## When Boundaries Break Down
+
+Disrupted TAD boundaries can cause **"enhancer hijacking"** — an enhancer normally controlling one gene instead activates a neighboring oncogene, which has been linked to cancers and developmental disorders.
+
+Would you like more detail on any particular aspect?

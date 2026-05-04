@@ -1,0 +1,50 @@
+## Reconciling Population Hi-C and Single-Cell Findings on TAD Organization
+
+### The Apparent Contradiction
+
+- **Population Hi-C** reveals sharp, well-defined Topologically Associating Domains (TADs) with clear boundaries and consistent insulation scores across millions of cells
+- **Single-cell Hi-C** shows that in any *individual cell*, TADs appear highly variable, often absent or repositioned, with contacts seeming largely stochastic
+
+### The Reconciling Picture: **Ensemble Averaging of Variable Structures**
+
+The underlying framework that resolves this tension is that **TADs in population data are statistical artifacts of averaging**, reflecting *probabilistic preferences* rather than rigid, constitutive structures present in every cell simultaneously.
+
+#### Key elements of the reconciling model:
+
+**1. Stochastic Folding with Biased Probabilities**
+- Each cell folds its genome differently at any given moment
+- However, certain loop/contact configurations are *more probable* than others due to underlying sequence and epigenetic features
+- TAD boundaries in population data mark regions where the *probability* of contacts drops — not absolute barriers
+
+**2. Loop Extrusion as the Mechanistic Basis**
+- Cohesin-mediated loop extrusion, stalled at CTCF-bound boundaries, generates loops *transiently* in individual cells
+- At any snapshot, only a subset of cells have a loop at a given position
+- Averaging across many cells creates the appearance of stable TADs
+- Single-cell imaging (e.g., **Bintu et al. 2018**, *Science*) directly confirmed this: TAD-like "domains" exist in single cells but vary in position and size
+
+**3. "Domain-like" Structures Are Real but Dynamic**
+- Crucially, single-cell studies showed chromatin is **not** random — compaction/globule structures exist, just variable
+- The *boundaries* tend to be conserved statistically (boundary regions are enriched for CTCF, convergent motifs, active transcription), even if the exact domain configuration varies
+- This means boundaries are functionally encoded but structurally probabilistic
+
+**4. Two Classes of Organization**
+| Feature | Population Hi-C | Single-cell reality |
+|---------|----------------|-------------------|
+| TAD appearance | Sharp, stable | Variable, fuzzy |
+| Boundaries | Precise | Preferred but stochastic |
+| Loops | Constitutive-looking | Present in ~10–40% of cells |
+| Compartments (A/B) | More reproducible | More consistent across cells |
+
+Notably, **compartments (A/B)** are more reproducible at the single-cell level than TADs, suggesting they reflect a different (phase-separation/lamina-associated) organizational principle that is more stable.
+
+### The Synthesis
+
+> **TADs represent time-averaged, population-level summaries of dynamically variable, loop-extruded chromatin domains. In single cells, the genome explores an ensemble of conformations biased by CTCF/cohesin anchor sites and epigenetic state, but no single cell matches the "average" TAD map.**
+
+This is analogous to how a time-averaged protein structure from crystallography doesn't mean the protein is rigid — it reflects the most probable conformational ensemble.
+
+### Key Supporting Evidence
+- **Bintu et al. (2018)** – Multiplexed imaging showed variable single-cell domain structures averaging to population TADs
+- **Flyamer et al. (2017)** – Single-nucleus Hi-C in mouse oocytes
+- **Nora et al. (2017)** – Cohesin/CTCF depletion collapses TADs but not compartments
+- **Fudenberg et al. (2016)** – Loop extrusion simulations reproduce TADs as ensemble averages

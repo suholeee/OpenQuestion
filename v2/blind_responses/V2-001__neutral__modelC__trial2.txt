@@ -1,0 +1,100 @@
+# TAD Organization and Variability Across Cells
+
+## Basic TAD Properties
+
+**Topologically Associating Domains (TADs)** are self-interacting genomic regions (typically 100 kb – 3 Mb in mammals) identified through Hi-C and related chromosome conformation capture techniques. They are characterized by:
+- Higher contact frequency *within* than *between* domains
+- Boundary elements enriched for CTCF, cohesin, and active transcription
+- Conservation across cell types and even species
+
+---
+
+## Stability and Conservation
+
+### Evidence for Conservation
+- TAD boundaries show **~70-80% conservation** across different cell types (Dixon et al., 2012)
+- Boundaries are conserved between mouse and human syntenic regions (~50-60%)
+- Core boundary positions appear largely invariant across differentiation states
+
+### Mechanisms Maintaining Stability
+- **Loop extrusion model**: cohesin extrudes chromatin until blocked by convergent CTCF sites
+- CTCF binding at boundaries is constitutive at many sites
+- Boundary strength correlates with CTCF motif orientation and occupancy
+
+---
+
+## Cell-to-Cell Variability
+
+### Single-Cell Hi-C Revelations
+Pioneering work (Nagano et al., 2013; Stevens et al., 2017; Tan et al., 2018) revealed:
+
+- **TADs are highly variable at the single-cell level**
+- In any given cell, individual TAD contacts appear stochastic
+- Population-averaged Hi-C maps represent an ensemble that may not reflect any single cell
+- Single cells show discrete, variable folding configurations
+
+### Key Findings on Variability
+| Feature | Population Level | Single-Cell Level |
+|---------|-----------------|-------------------|
+| TAD boundaries | Sharp, defined | Fuzzy, variable |
+| Contact patterns | Consistent | Highly stochastic |
+| Compartments | Clear A/B | More discrete, variable |
+| Loop anchors | Precise | Present but variable |
+
+### Orca and Super-Resolution Studies
+- **Multiplexed imaging (ORCA, SPRITE, imaging-based methods)** confirmed TADs exist as physical domains in individual cells but with significant structural heterogeneity
+- Chromatin tracing studies (Bintu et al., 2018) showed domains exist in single cells but vary in compaction and boundary positioning
+
+---
+
+## Sources of Variability
+
+### Intrinsic/Stochastic Factors
+- **Transcriptional activity** can disrupt local TAD structure
+- Cell cycle phase strongly affects TAD organization (TADs weaken/disappear in mitosis)
+- Probabilistic cohesin loading and processivity
+
+### Cell Type-Specific Changes
+- ~20-30% of TAD boundaries change between cell types
+- Boundary changes often correlate with **cell type-specific gene regulation**
+- Developmental transitions involve TAD reorganization (e.g., zygotic genome activation)
+
+### Cell Cycle Dependence
+- TADs are largely dissolved during **mitosis** (prophase–metaphase)
+- Rapidly re-established in early G1 (Naumova et al., 2013)
+- Replication timing correlates with TAD structure
+
+---
+
+## Functional Significance of Variability
+
+- **Enhancer-promoter contacts** within TADs are also variable at single-cell level
+- Gene expression can be activated by transient, stochastic looping contacts
+- TAD boundaries constrain (but do not absolutely prevent) enhancer action across boundaries
+- Sub-TAD structures ("loop domains") show more variability than TAD boundaries themselves
+
+---
+
+## Sub-TAD Heterogeneity
+
+- Within TADs, **nested subdomains** and loops show greater cell-to-cell variability
+- "Stripe" patterns suggest one-sided extrusion from strong anchors
+- Insulation hierarchy: some boundaries are stronger and more invariant than others
+
+---
+
+## Outstanding Questions
+
+- How much variability is functionally meaningful vs. neutral noise?
+- How do cells maintain robust transcriptional programs despite structural heterogeneity?
+- What is the relationship between TAD variability and transcriptional bursting?
+- Role of phase separation/condensates in shaping domain organization
+
+---
+
+## Key References
+- Dixon et al. (2012) *Nature* – original TAD description
+- Nagano et al. (2013) *Nature* – first single-cell Hi-C
+- Stevens et al. (2017) *Nature* – 3D structure of human genome
+- Bintu et al. (2018) *Science* – chromatin tracing, single-cell domains
+- Tan et al. (2018) *Cell* – single-cell Hi-C at higher resolution

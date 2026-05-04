@@ -1,0 +1,76 @@
+# Cohesin-Mediated Chromatin Loop Extrusion
+
+## The Basic Mechanism: Loop Extrusion
+
+Cohesin forms chromatin loops through an **active, ATP-dependent loop extrusion** process rather than passive diffusion or static crosslinking.
+
+### Structural Basis
+Cohesin is a ring-shaped SMC (Structural Maintenance of Chromosomes) complex consisting of:
+- **SMC1 and SMC3** — coiled-coil ATPase subunits forming a V-shaped dimer
+- **RAD21/SCC1** — kleisin subunit bridging the SMC head domains
+- **HEAT repeat subunits** (SA1/SA2, Pds5, WAPL) — regulatory roles
+
+The complex forms a tripartite ring capable of entrapping DNA.
+
+---
+
+## Mechanism of Loop Extrusion
+
+### Current Model (Asymmetric/Asymmetric stepping)
+1. **DNA loading** — cohesin is loaded onto chromatin, facilitated by the **NIPBL-MAU2 loader complex**, which stimulates ATPase activity
+2. **ATP hydrolysis** drives conformational changes in the SMC head domains, causing the complex to **translocate along DNA**
+3. The complex reels in DNA from one (or both) sides, progressively **enlarging a loop**
+4. This has been directly visualized by **single-molecule imaging** (Davidson et al. 2019; Kim et al. 2019)
+
+### Power Stroke Model
+- ATP binding → engagement of SMC heads → DNA gripping/stepping
+- ATP hydrolysis → release and reset
+- Net directional movement extrudes ~1 kb/sec in vitro
+
+---
+
+## What Determines Loop Size?
+
+Loop size is set by the **balance between extrusion rate and release**:
+
+### 1. CTCF Boundary Elements (Primary determinant)
+- **CTCF** bound at convergently oriented motifs acts as a **directional roadblock**
+- Cohesin stalls when it encounters CTCF in the correct orientation
+- This creates **loops anchored at CTCF sites** (TAD boundaries)
+- The genomic distance between convergent CTCF sites defines loop size
+
+### 2. WAPL-Mediated Release
+- **WAPL** (cohesin unloader) opens the cohesin ring and releases it from DNA
+- Higher WAPL activity → shorter residence time → smaller loops
+- WAPL inhibition (e.g., by Sororin in S/G2) → longer loops
+
+### 3. Cohesin Density/Processivity
+- Number of active cohesin complexes on chromatin
+- Intrinsic extrusion speed (~0.5–2 kb/s) and processivity before falling off
+
+### 4. DNA-Binding Obstacles
+- Nucleosomes, other DNA-binding proteins, and transcription machinery can impede or redirect extrusion
+- **Actively transcribing RNA Pol II** can push cohesin along or block it
+
+### 5. Cell Cycle Stage
+- **G1/S**: Sororin stabilizes cohesin → larger loops
+- **Mitosis**: Condensin takes over; cohesin loops restructured
+- Cohesin acetylation (by ESCO1/2) stabilizes SMC3, affecting processivity
+
+---
+
+## Summary Table
+
+| Factor | Effect on Loop Size |
+|--------|-------------------|
+| Convergent CTCF sites | Sets upper boundary (anchor points) |
+| WAPL activity | ↑ WAPL → smaller loops |
+| NIPBL levels | ↑ NIPBL → more/larger loops |
+| Cohesin acetylation | Stabilizes → larger loops |
+| Transcription | Can reposition or block extrusion |
+
+---
+
+## Functional Consequence
+
+This mechanism underlies **topologically associating domains (TADs)** — the ~100 kb–1 Mb chromatin domains seen in Hi-C data — and brings enhancers into proximity with promoters for gene regulation.

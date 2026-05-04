@@ -1,0 +1,45 @@
+# Competing Models for Cohesin Loop Length Limits
+
+The length of cohesin-mediated DNA loops is constrained by several proposed mechanisms, and there's active debate about which dominates in vivo:
+
+## 1. **Diffusion-Based Models**
+- **Brownian motion limit**: Loop extrusion is fundamentally limited by 1D diffusion along DNA, where the cohesin motor encounters increasing difficulty maintaining processivity on longer substrates
+- **Empirical observation**: Supports a "weak" constraint that allows loops up to ~500 kb-1 Mb, but with declining frequency at larger sizes
+
+## 2. **Mechanical Tension/Energy Models**
+- **DNA bending/torsional stress**: Extending loops generates increasing mechanical resistance
+- **Energetic penalty**: Longer loops may require more ATP per base pair or encounter unfavorable thermodynamic conditions
+- *Challenge*: Cohesin can extrude very large loops (~1-2 Mb), suggesting this isn't a hard limit
+
+## 3. **Chromatin Architecture Models**
+- **Nucleosome encounters**: Nucleosomes act as obstacles that stall extrusion
+- **Higher-order structure**: Accessible vs. inaccessible chromatin domains physically constrain loop growth
+- **Support**: Different loop sizes in euchromatin vs. heterochromatin
+
+## 4. **Topological Models**
+- **DNA supercoiling**: Accumulating superhelical tension ahead of the extrusion motor
+- **Topoisomerase requirement**: May be necessary for continued extrusion at longer lengths
+- **Evidence**: Some studies suggest topological constraints matter, others find they're minimal
+
+## 5. **Collision/Saturation Models**
+- **Cohesin crowding**: Multiple cohesin complexes create physical crowding that limits loop expansion
+- **Competing extruders**: Loop growth is restricted by other cohesin complexes or architectural proteins
+- **Empirical support**: Loop size distributions change with cohesin concentration
+
+## 6. **Protein Boundary Models**
+- **Hard stops**: Specific DNA-binding proteins (CTCF, condensin, etc.) create insurmountable barriers
+- **Soft boundaries**: Weakly binding proteins create probabilistic stops via transient interactions
+
+## Current Consensus & Tensions
+
+**Points of agreement:**
+- Multiple mechanisms likely contribute simultaneously
+- Loop length varies with genomic context
+- No single universal limit exists
+
+**Remaining questions:**
+- Which mechanism is **primary** vs. secondary?
+- Does the dominant mechanism **vary by cell type** or chromatin state?
+- How do these mechanisms **interact** (synergistically or redundantly)?
+
+Recent single-molecule studies and live-cell imaging are helping discriminate among these models, but the answer likely involves **multiple overlapping constraints** rather than one dominant mechanism.

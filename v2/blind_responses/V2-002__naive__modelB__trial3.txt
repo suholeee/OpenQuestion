@@ -1,0 +1,46 @@
+# How Cohesin Makes Chromatin Loops
+
+## The Mechanism: Loop Extrusion
+
+Cohesin is a ring-shaped protein complex (SMC1, SMC3, RAD21/SCC1, and STAG1/2) that forms chromatin loops through an **ATP-dependent loop extrusion** process:
+
+1. **Loading**: Cohesin is loaded onto DNA by the NIPBL-MAU2 complex, which also acts as its essential ATPase activator
+2. **Extrusion**: The complex grabs a small DNA loop and progressively reels in DNA from both sides (or asymmetrically), enlarging the loop
+3. **Translocation**: This proceeds at ~0.5–2 kb/second, powered by ATP hydrolysis cycles in the SMC head domains
+4. **Release**: WAPL unloads cohesin from chromatin, terminating extrusion
+
+Single-molecule experiments (Kim et al., 2019; Davidson et al., 2019) directly visualized human cohesin extruding DNA loops in vitro, confirming this model.
+
+## What Determines Loop Size?
+
+Several factors set loop dimensions, which average ~100–200 kb in mammalian cells:
+
+### 1. CTCF Boundary Elements
+- **CTCF** binds specific DNA motifs and acts as a "stop signal" for cohesin
+- Crucially, CTCF blocks cohesin **directionally**: it halts extrusion only when its N-terminus faces the approaching cohesin
+- This explains why TAD (topologically associating domain) boundaries show **convergent CTCF motifs**
+
+### 2. Cohesin Residence Time
+- The balance between **NIPBL** (loader/activator) and **WAPL** (unloader) determines how long cohesin stays on chromatin
+- WAPL depletion → longer residence → larger loops ("vermicelli" chromosomes)
+- Loop size scales roughly with residence time × extrusion speed
+
+### 3. Cohesin Density
+- Multiple cohesins on the same fiber can collide, limiting individual loop expansion
+- "Traffic jams" near boundaries create the stripe patterns seen in Hi-C maps
+
+### 4. Transcription and Other Roadblocks
+- RNA polymerase II can push cohesin along DNA, repositioning loop anchors
+- Highly transcribed genes often appear as boundary elements
+
+### 5. Chromatin State
+- Heterochromatin and nucleosome density can slow or impede extrusion
+
+## Key Evidence
+
+- **Hi-C maps** show characteristic "loop dots" at convergent CTCF sites
+- **Cohesin depletion** abolishes TADs and loops within minutes
+- **CTCF depletion** removes loop boundaries but not loops themselves
+- **WAPL depletion** dramatically extends loop sizes
+
+This loop extrusion mechanism organizes the genome into TADs, regulates enhancer-promoter contacts, and facilitates V(D)J recombination and DNA repair.

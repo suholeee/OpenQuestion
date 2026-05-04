@@ -1,0 +1,37 @@
+# Competing Models for Cohesin Loop Length Limits
+
+There are several competing mechanistic models for what determines maximum cohesin loop length in vivo:
+
+## 1. **Loop Extrusion Model (Active Limits)**
+
+### The "Roadblock" Variants
+- **Boundary element model**: Cohesin actively extrudes DNA until it encounters architectural proteins (CTCF, YY1) at loop boundaries, which act as physical or functional barriers
+- **Collision model**: Extrusion stops when cohesin meets other proteins or complexes on DNA
+- These suggest **5-300 kb typical loop sizes** depending on boundary element spacing
+
+## 2. **Intrinsic Mechanical Constraints**
+
+### Physical/Energetic Limits
+- **ATP depletion**: Cohesin has limited energy to continue extrusion
+- **DNA tension/geometry**: Large loops experience greater mechanical stress
+- **Chromatin structure**: Nucleosomes and higher-order structure create resistance to extrusion
+- These predict loop sizes scale with **energetic input and local chromatin context**
+
+## 3. **Molecular Crowding & Kinetic Trapping**
+
+- Loop size limited by **probability of dissociation** during extrusion process
+- Longer extrusion events = higher chance cohesin releases before reaching theoretical maximum
+- Predicts **exponential distribution** of loop sizes rather than discrete limits
+
+## 4. **RNA/Other Non-DNA Factors**
+
+- Emerging evidence that **nascent RNA** and **RNA-binding proteins** may occupy and constrain loop growth
+- Could create additional physical barriers to extrusion
+
+## Current Evidence Status
+
+- **CTCF boundary elements** clearly correlate with loop domains (strong support for roadblock model)
+- But **significant looping occurs in CTCF-knockout cells** (argues against exclusive roadblock control)
+- **In vitro extrusion continues** beyond typical in vivo loop sizes (suggests in vivo has additional constraints)
+
+The most likely scenario involves **multiple interacting factors** rather than a single mechanism.

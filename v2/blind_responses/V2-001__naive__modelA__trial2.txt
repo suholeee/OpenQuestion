@@ -1,0 +1,43 @@
+# TADs: Topologically Associating Domains
+
+**TADs (Topologically Associating Domains)** are self-interacting regions of the genome where DNA sequences physically interact with each other more frequently than with sequences outside the domain. They're a fundamental unit of 3D genome organization in most eukaryotes.
+
+## Key Characteristics
+
+- **Size**: Typically 100 kb to 1 Mb in mammals
+- **Conservation**: Largely preserved across cell types and even between species
+- **Boundaries**: Sharp transitions where contact frequency drops significantly
+
+## How They Work
+
+### Formation Mechanism: Loop Extrusion
+
+The leading model involves two key players:
+
+1. **Cohesin** – a ring-shaped protein complex that loads onto DNA and actively extrudes loops, reeling DNA through itself
+2. **CTCF** – a DNA-binding protein that acts as a "stop sign" for cohesin
+
+The process:
+- Cohesin loads onto chromatin and extrudes a growing loop
+- Extrusion continues until cohesin encounters CTCF bound at TAD boundaries (in a specific orientation)
+- This creates a loop where the two CTCF sites are brought together
+- The DNA *inside* the loop interacts frequently, while crossing the boundary is restricted
+
+### Functional Consequences
+
+- **Gene regulation**: Enhancers and promoters within the same TAD can interact; those separated by boundaries usually cannot
+- **Insulation**: TAD boundaries prevent inappropriate enhancer-gene contacts
+- **Replication timing**: TADs often correspond to coordinated replication units
+
+## Why They Matter
+
+- **Disease**: Disruption of TAD boundaries (e.g., by deletions or mutations) can cause aberrant gene activation, linked to developmental disorders and cancers like leukemia
+- **Development**: Proper TAD organization is essential for tissue-specific gene expression
+- **Detection**: TADs are typically identified using **Hi-C** (a chromosome conformation capture technique) that produces characteristic triangular patterns on contact maps
+
+## Hierarchy
+
+TADs exist within a larger organizational hierarchy:
+- **A/B compartments** (multi-Mb active vs. inactive regions) → **TADs** → **sub-TADs/loops** → **chromatin fibers**
+
+Would you like more detail on any specific aspect, such as loop extrusion, Hi-C techniques, or disease implications?

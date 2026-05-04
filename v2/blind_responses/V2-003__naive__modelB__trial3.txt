@@ -1,0 +1,47 @@
+# Chromatin Movement in the Nucleus
+
+Chromatin movement inside the nucleus is a complex, regulated process involving multiple mechanisms:
+
+## Types of Movement
+
+### Constrained Diffusion
+- Chromatin loci undergo **random, Brownian-like motion** within a restricted volume
+- Movement is constrained to a defined territory (~0.5 μm radius) on short timescales
+- Each chromosome occupies a distinct **chromosome territory**
+
+### Directed/Active Movement
+- Specific loci can undergo larger, directed displacements
+- Often associated with changes in transcriptional state or DNA repair
+
+---
+
+## Mechanisms Driving Movement
+
+### Passive (Diffusive)
+- Thermal/Brownian motion of the nucleoplasm
+- Viscosity and crowding of the nuclear environment limit displacement
+
+### Active Mechanisms
+- **Actin and nuclear myosins** – nuclear actin filaments and myosin motors can drive directed movement
+- **ATP-dependent remodeling** – chromatin remodelers (e.g., SWI/SNF) contribute to repositioning
+- **Transcription machinery** – RNA polymerase activity can generate forces moving genes toward transcription factories
+- **Lamins and nuclear envelope** – tethering/release from the nuclear lamina repositions loci
+
+---
+
+## Functional Contexts
+
+| Event | Movement |
+|-------|----------|
+| Gene activation | Movement away from lamina toward interior |
+| DNA repair (DSBs) | Increased mobility at damage sites |
+| Meiosis | Telomere clustering (bouquet formation) |
+| Differentiation | Repositioning relative to compartments |
+
+---
+
+## Key Constraints
+- **Topologically associating domains (TADs)** and **loop extrusion** (via cohesin/CTCF) organize chromatin and influence its dynamics
+- The **A/B compartment** organization reflects functional segregation that changes during differentiation
+
+Chromatin movement is thus a balance between stochastic diffusion, physical constraints, and active, energy-dependent processes.

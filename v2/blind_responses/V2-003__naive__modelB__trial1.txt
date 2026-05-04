@@ -1,0 +1,55 @@
+# Chromatin Movement in the Nucleus
+
+Chromatin movement inside the nucleus is a dynamic and regulated process involving several mechanisms:
+
+## Types of Movement
+
+### Constrained Diffusion
+- Chromatin loci undergo **random thermal/Brownian motion** but within a confined volume
+- Movement is subdiffusive — chromatin is tethered and constrained rather than freely diffusing
+- Each locus explores a limited "territory" over short timescales
+
+### Active (ATP-dependent) Movement
+- More directed, larger-scale movements requiring energy
+- Can be **~10× faster** than passive diffusion
+- Involves molecular motors and chromatin remodelers
+
+---
+
+## Key Mechanisms
+
+### Actin/Myosin System
+- Nuclear actin filaments and myosin motors can physically translocate chromatin
+- Important for repositioning during DNA repair and gene activation
+
+### ATP-dependent Remodeling Complexes
+- Complexes like **SWI/SNF** generate torsional forces that move nucleosomes
+- Contribute to local chromatin mobility
+
+### Transcription Machinery
+- Active transcription can drive chromatin movement toward **transcription factories**
+- RNA polymerase translocation creates mechanical forces
+
+### Lamins & Nuclear Scaffold
+- The nuclear lamina **constrains** peripheral chromatin
+- Loss of lamins increases chromatin mobility
+
+---
+
+## Functional Contexts
+
+| Context | Type of Movement |
+|---------|-----------------|
+| DNA repair (DSBs) | Increased mobility, clustering at repair foci |
+| Gene activation | Relocation toward nuclear interior |
+| Heterochromatin | Generally more restricted movement |
+| Mitosis | Large-scale chromosome condensation/segregation |
+
+---
+
+## Key Features
+- Chromatin occupies distinct **chromosome territories**
+- Movement is generally **constrained but not static**
+- The **nuclear architecture** (lamina, nucleolus, speckles) creates functional compartments that influence where chromatin moves
+
+Would you like more detail on any specific aspect?

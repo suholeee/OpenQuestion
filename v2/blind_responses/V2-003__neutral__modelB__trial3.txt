@@ -1,0 +1,53 @@
+# Chromatin Dynamics and Material Properties
+
+## Structural Organization
+
+**Hierarchical Architecture:**
+- Nucleosomes (~11 nm) → 30-nm fiber → higher-order loops
+- Linker DNA between nucleosomes varies (20-80 bp)
+- Dynamic transition between compact and extended states
+- Organization influenced by histone variants and modifications
+
+## Material Properties
+
+### Mechanical Characteristics
+- **Viscoelasticity**: Chromatin behaves as a viscoelastic polymer with both elastic and viscous properties
+- **Stiffness**: Persistence length ~10-50 nm (more flexible than DNA)
+- **Force response**: Shows non-linear elasticity under stretching
+- **Poisson ratio**: Negative Poisson ratio in some conditions (auxetic behavior)
+
+### Physical Behavior
+- Acts as a **polymer chain** but with internal structure constraints
+- Shows **phase separation** tendencies (heterochromatin vs euchromatin)
+- Exhibits **hysteresis** in force-extension curves
+- Compaction ratios: ~10,000-fold from genomic DNA to metaphase chromosomes
+
+## Dynamics
+
+**Temporal Scales:**
+- Nucleosome dynamics: milliseconds to seconds
+- Chromatin fiber movement: seconds to minutes
+- Large-scale reorganization: minutes to hours
+- Cell cycle changes: hours
+
+**Key Processes:**
+- Nucleosome breathing and repositioning
+- Transient loop formation and dissolution
+- Catenation and decatenation
+- Phase separation into active/inactive domains
+
+## Functional Implications
+
+- **Gene regulation**: Material properties influence accessibility
+- **DNA repair**: Mechanics affect protein binding and lesion access
+- **Replication**: Chromatin structure must be disrupted and reformed
+- **Chromosome segregation**: Mechanical properties critical for condensation
+
+## Current Research Challenges
+
+- Linking molecular modifications to bulk properties
+- Real-time in vivo measurement
+- Effects of crowding and spatial organization
+- Heterogeneity within cell populations
+
+What specific aspect interests you most?

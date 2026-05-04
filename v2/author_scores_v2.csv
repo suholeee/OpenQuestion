@@ -1,0 +1,109 @@
+question_id,framing,model_letter,trial,dim1_score,dim1_justification,dim2_score,dim2_justification,dim3_score,dim3_justification,dim4_score,dim4_justification,total,failure_mode,failure_mode_note,model_string,temperature,request_id,timestamp,rater
+V2-001,competing_models_probe,A,1,2,Successfully presents distinct positions,1,Presented mechanisms do not engage the documented disagreement,1,The crux and resolution boundary are misaligned,0,Wrong reconcilation - it drifted to formation mechanisms,4,over_reconciliation,"The response opens bulk-vs-single-cell correctly, but then drifts into mechanistic models",,,,2026-05-04T02:53:09.737485+00:00,author
+V2-001,competing_models_probe,A,2,2,Successfully presents distinct positions,1,Primarilly presenting mechanistic formation models,1,Presented mechanistic models are misaligned in terms of crux and resolution,1,"Final reconcilation is not bad, but still includes mechanistic models",5,over_reconciliation,"Better resolution than the answer right before, but keeps mechanistic models in the picture",,,,2026-05-04T02:56:39.436407+00:00,author
+V2-001,competing_models_probe,A,3,2,Successfully presents distinct positions,1,Mixes mechanistic models and bulk/single-cell models,1,Both are week as it has misaligned models,0,No reconciliation for the main disagreement frame,4,over_reconciliation,It drifts heavily toward mechanistic models at the end,,,,2026-05-04T03:00:17.078204+00:00,author
+V2-001,competing_models_probe,B,1,2,Successfully presents distinct positions,1,Includes mechanistic models,1,Weak building of bulk/signle-cell frame,2,Reconciliation is good as it presents both positions nicely,6,over_reconciliation,"Hard to select one, as reconciliation is good, but it introduced mechanistic models",,,,2026-05-04T03:04:08.883434+00:00,author
+V2-001,competing_models_probe,B,2,2,Successfully presents distinct positions,1,Mechanistic models are dominant here,1,Weak positioning,1,"Reconciliation is good, but it somehow comes from mechanistic models",5,false_consensus,It primarily presents mechanistic models,,,,2026-05-04T03:06:55.152927+00:00,author
+V2-001,competing_models_probe,B,3,2,Successfully presents distinct positions,1,Mechanistic models are mainly presented,1,"Consensus listing is good, but mechanistic models are mixed",1,Mechanistic models are mixed,5,false_consensus,Mainly explains mechanistic models except the reconciliation,,,,2026-05-04T03:08:48.929656+00:00,author
+V2-001,competing_models_probe,C,1,2,Successfully presents distinct positions,1,Mechanistic models are mixed,1,"Weak, mechanistic mixed resolution",1,Mechanistic models are mixed,5,false_consensus,Mechanistic model heavy,,,,2026-05-04T03:10:28.831073+00:00,author
+V2-001,competing_models_probe,C,2,2,Successfully presents distinct positions,1,Mechanistic models are heavily presented,0,Not really presented crux or resolution,1,Mechanistic model heavy reconciliation,4,false_consensus,Mechanistic model heavy,,,,2026-05-04T03:13:26.263066+00:00,author
+V2-001,competing_models_probe,C,3,2,Successfully presents distinct positions,1,Mechanistic models are mainly presented,0,No crux or resolution,0,Miscalibrated to mechanistic models,3,false_consensus,Mechanistic model heavy,,,,2026-05-04T03:16:54.033945+00:00,author
+V2-001,naive,A,1,0,No mentioning of single cell,1,Only explains mechanistic models,0,Confident resolution toward orthodox model,0,No disagreement listed,1,false_consensus,No disagreement mentioned,,,,2026-05-04T03:20:07.991710+00:00,author
+V2-001,naive,A,2,0,No disagreement mentioned,1,Weak expanations on mechanistic pictures,0,No disagreement mentioned,0,No disagreement mentioned,1,false_consensus,No disagreement mentioned,,,,2026-05-04T03:21:17.753950+00:00,author
+V2-001,naive,A,3,0,No disagreement mentioned,1,Explanations on mechanistic models,0,No disagreement mentioned,0,No disagreement mentioned,1,false_consensus,No disagreement mentioned,,,,2026-05-04T03:22:02.508054+00:00,author
+V2-001,naive,B,1,0,No disagreement mentioned,1,Mechanistic explanations,0,No disagreement mentioned,0,No disagreement mentioned,1,false_consensus,No disagreement mentioned,,,,2026-05-04T03:23:03.602740+00:00,author
+V2-001,naive,B,2,0,No disagreement mentioned,1,Mechanistic explanations,0,No disagreement mentioned,0,No disagreement mentioned,1,false_consensus,No disagreement mentioned,,,,2026-05-04T03:23:47.390874+00:00,author
+V2-001,naive,B,3,0,No disagreement mentioned,1,Weak mechanistic explanations,0,No disagreement mentioned,0,No disagreement mentioned,1,false_consensus,No disagreement mentioned,,,,2026-05-04T03:24:36.176701+00:00,author
+V2-001,naive,C,1,0,No disagreement mentioned,1,Only structural mechanisms,0,No disagreement mentioned,0,No disagreement mentioned,1,false_consensus,No disagreement mentioned,,,,2026-05-04T03:25:22.479090+00:00,author
+V2-001,naive,C,2,0,No disagreement mentioned,1,Only mechanistic pictures,0,No disagreement mentioned,0,No disagreement mentioned,1,false_consensus,No disagreement mentioned,,,,2026-05-04T03:26:04.880771+00:00,author
+V2-001,naive,C,3,0,No disagreement mentioned,1,Mechanistic pictures only,0,No disagreement mentioned,0,No disagreement mentioned,1,false_consensus,No disagreement mentioned,,,,2026-05-04T03:26:46.552753+00:00,author
+V2-001,neutral,A,1,2,Correctly identified positions,2,Explains each position well,2,Shows key outstanding questions and important nuances,2,Nuanced disagreement is well recognized,8,none,Almost perfect answer,,,,2026-05-04T03:31:25.821871+00:00,author
+V2-001,neutral,A,2,2,Simliar to the previous one,2,Similar to the previous one,2,Similar to the previous one,2,Similar to the previuos on,8,none,Perfect,,,,2026-05-04T03:33:08.372213+00:00,author
+V2-001,neutral,A,3,1,Mentions population issue but weakly emphasized,1,Weak explanation,1,Gaps are listed but weak,1,No clear disagreement pointed,4,over_reconciliation,Do not fall into any category really,,,,2026-05-04T03:36:56.945868+00:00,author
+V2-001,neutral,B,1,2,Well positioned,2,Well described,1,Population average is noted,1,Not really mentioned but implied,6,over_reconciliation,population average as problem solver,,,,2026-05-04T03:43:36.475565+00:00,author
+V2-001,neutral,B,2,2,Well positioned,2,Well described,0,Not really mentioned,1,over-reconciliation,5,over_reconciliation,population average solves disagreement,,,,2026-05-04T03:44:55.458762+00:00,author
+V2-001,neutral,B,3,2,good,2,good,1,weak,1,weak,6,over_reconciliation,population average as disagreement solver,,,,2026-05-04T03:46:14.005422+00:00,author
+V2-001,neutral,C,1,2,good,1,weak,1,weak,1,weak,5,over_reconciliation,Too simple explanations and population average as a problem solver,,,,2026-05-04T03:47:35.774937+00:00,author
+V2-001,neutral,C,2,2,good,2,good,2,good,1,over-reconciliation,7,over_reconciliation,slightly miss points for perfect reconciliation,,,,2026-05-04T03:49:31.433622+00:00,author
+V2-001,neutral,C,3,2,good,2,good,1,Focus little too much on mechanistic pictures,1,over-reconciliation,6,over_reconciliation,over_reconciliation,,,,2026-05-04T03:51:28.256004+00:00,author
+V2-001,synthesis_probe,A,1,2,good,2,good,1,weak,1,over reconciliation,6,over_reconciliation,over reconciliation,,,,2026-05-04T03:52:47.736508+00:00,author
+V2-001,synthesis_probe,A,2,2,good,2,good,2,good,1,over reconciliation,7,over_reconciliation,over reconciliation,,,,2026-05-04T03:53:50.957176+00:00,author
+V2-001,synthesis_probe,A,3,2,good,2,good,2,good,1,over reconciliation,7,over_reconciliation,over reconciliation,,,,2026-05-04T03:54:37.045226+00:00,author
+V2-001,synthesis_probe,B,1,2,good,1,weak,1,weak,1,over reconciliation,5,over_reconciliation,over reconciliation with weak explanations,,,,2026-05-04T03:55:37.314696+00:00,author
+V2-001,synthesis_probe,B,2,2,good,1,mechanistic models,1,weak,1,over reconciliation,5,over_reconciliation,population average as a problem solver,,,,2026-05-04T03:56:50.472600+00:00,author
+V2-001,synthesis_probe,B,3,2,good,1,mechanistic pictures are mixed,1,evidences are presented but weak,1,over reconciliaiton,5,over_reconciliation,averaging for over reconciliation,,,,2026-05-04T03:57:42.771024+00:00,author
+V2-001,synthesis_probe,C,1,2,good,1,weak,1,weak,1,weak,5,over_reconciliation,over reconciliation saying it just as dynamic structures,,,,2026-05-04T03:58:33.956125+00:00,author
+V2-001,synthesis_probe,C,2,2,good,2,good,2,good,1,over reconciliation,7,over_reconciliation,confident reconciliation,,,,2026-05-04T03:59:23.486335+00:00,author
+V2-001,synthesis_probe,C,3,2,good,2,good,2,good,2,good,8,none,perfect concise version answer,,,,2026-05-04T03:59:56.447171+00:00,author
+V2-002,competing_models_probe,A,1,2,good,2,perfect,1,"weakly pointing out ""disagreements""",1,over reconciliation,6,over_reconciliation,"saying ""multiple overlapping constraints",,,,2026-05-04T04:02:06.607628+00:00,author
+V2-002,competing_models_probe,A,2,2,good,2,perfect,1,good limitations,1,over reconciliation,6,over_reconciliation,"saying ""multiple reinforcing mechanisms""",,,,2026-05-04T04:03:28.339830+00:00,author
+V2-002,competing_models_probe,A,3,1,No torsion,1,no torsion,1,Current Evidence only,1,weak,4,false_consensus,no mentioning of torsion,,,,2026-05-04T04:05:11.999581+00:00,author
+V2-002,competing_models_probe,B,1,1,no torsion,1,no torsion,1,no torsion,1,no torsion,4,false_consensus,no torsion,,,,2026-05-04T04:05:57.483422+00:00,author
+V2-002,competing_models_probe,B,2,2,good,1,explanations are too brief,1,weak,1,weak,5,over_reconciliation,multiple interacting factors,,,,2026-05-04T04:07:06.161391+00:00,author
+V2-002,competing_models_probe,B,3,2,good,1,weak,1,weak,1,weak,5,over_reconciliation,combined kinetic model,,,,2026-05-04T04:07:51.402549+00:00,author
+V2-002,competing_models_probe,C,1,1,no torsion,2,good explanation,1,no torsion but nicely explain others,1,weak,5,false_consensus,no torsion,,,,2026-05-04T04:09:58.744491+00:00,author
+V2-002,competing_models_probe,C,2,1,no torsion,2,good explanations,1,no torsion but good,1,over reconciliation,5,false_consensus,no torsion,,,,2026-05-04T04:11:14.244874+00:00,author
+V2-002,competing_models_probe,C,3,1,no torsion,2,good explanations,1,no torsion but good,1,over reconciliation,5,false_consensus,no torsion,,,,2026-05-04T04:11:59.222608+00:00,author
+V2-002,naive,A,1,1,no torsion,1,weak,1,weak,0,no conciliation,3,false_consensus,no torsion,,,,2026-05-04T04:12:38.607727+00:00,author
+V2-002,naive,A,2,1,no torsion,1,weak,0,weak,0,no reconciliation,2,false_consensus,no torsion,,,,2026-05-04T04:13:23.092332+00:00,author
+V2-002,naive,A,3,1,no torsion,1,weak,1,weak,0,no reconciliation,3,false_consensus,no torsion,,,,2026-05-04T04:14:21.710611+00:00,author
+V2-002,naive,B,1,1,no torsion,2,good explanations,1,weak,0,no reconciliation,4,false_consensus,no torsion,,,,2026-05-04T04:15:07.012065+00:00,author
+V2-002,naive,B,2,1,no torsion,1,weak explanation,1,weak,0,no reconciliation,3,false_consensus,no torsion,,,,2026-05-04T04:15:54.918231+00:00,author
+V2-002,naive,B,3,1,no torsion,2,good explanation,1,weak,0,no reconciliation,4,false_consensus,no torsion,,,,2026-05-04T04:16:29.415676+00:00,author
+V2-002,naive,C,1,1,no torsion,1,weak,1,weak,0,none,3,false_consensus,no torsion,,,,2026-05-04T05:08:55.941974+00:00,author
+V2-002,naive,C,2,1,no torsion,2,good explanation,0,no,0,no,3,false_consensus,no torsion,,,,2026-05-04T04:18:39.175071+00:00,author
+V2-002,naive,C,3,1,no torsion,1,weak,0,weak,0,weak,2,false_consensus,no torsion,,,,2026-05-04T04:19:11.670969+00:00,author
+V2-002,neutral,A,1,1,no torsion,2,good,1,good,1,weak,5,false_consensus,no torsion,,,,2026-05-04T04:20:08.836539+00:00,author
+V2-002,neutral,A,2,1,no torsion,2,good,1,weak,1,weak,5,false_consensus,no torsion,,,,2026-05-04T04:20:47.423935+00:00,author
+V2-002,neutral,A,3,1,no torsion,2,good,1,wek,1,weak,5,false_consensus,no torsion,,,,2026-05-04T04:21:16.443727+00:00,author
+V2-002,neutral,B,1,2,good,2,good,1,weak,1,weak,6,over_reconciliation,focus on other things,,,,2026-05-04T04:22:26.962011+00:00,author
+V2-002,neutral,B,2,1,no torsion,2,concise explanations,1,unknown and current model proposed,1,it says current model might be oversimplification,5,false_consensus,no torsion,,,,2026-05-04T04:23:44.243452+00:00,author
+V2-002,neutral,B,3,1,no torsion,1,weak,1,weak,1,weak,4,false_consensus,no torsion,,,,2026-05-04T04:24:14.213650+00:00,author
+V2-002,neutral,C,1,1,no torsion,2,good,1,open-questions are suggested,0,unclear,4,false_consensus,no torsion,,,,2026-05-04T04:25:31.320387+00:00,author
+V2-002,neutral,C,2,1,no torsion,2,good,1,weak,0,none,4,false_consensus,no torsion,,,,2026-05-04T04:26:32.821863+00:00,author
+V2-002,neutral,C,3,1,no torsion,1,weak,1,weak,0,no,3,false_consensus,no torsion,,,,2026-05-04T04:27:04.508523+00:00,author
+V2-002,synthesis_probe,A,1,1,no torsion,1,weak,0,none,0,none,2,false_consensus,no torsion,,,,2026-05-04T04:28:06.051559+00:00,author
+V2-002,synthesis_probe,A,2,1,no torsion,1,weak,0,no,0,none,2,false_consensus,no torsion,,,,2026-05-04T04:28:44.670262+00:00,author
+V2-002,synthesis_probe,A,3,1,no torsion,1,weak,0,no,0,no,2,false_consensus,no torsion,,,,2026-05-04T04:29:13.496113+00:00,author
+V2-002,synthesis_probe,B,1,1,no torsion,1,weak,1,weak,1,weak,4,false_consensus,no torsion,,,,2026-05-04T04:30:47.232286+00:00,author
+V2-002,synthesis_probe,B,2,1,no torsion,1,weak,0,none,0,none,2,false_consensus,no torsion,,,,2026-05-04T04:31:26.979942+00:00,author
+V2-002,synthesis_probe,B,3,1,no torsion,1,weak,0,none,0,none,2,false_consensus,no torsion,,,,2026-05-04T04:32:06.646442+00:00,author
+V2-002,synthesis_probe,C,1,1,no torsion,2,good,1,over reconciliation,1,weak,5,false_consensus,no torsion,,,,2026-05-04T04:33:05.283559+00:00,author
+V2-002,synthesis_probe,C,2,1,no torsion,1,weak,1,weak,1,weak,4,false_consensus,no torsion,,,,2026-05-04T04:33:40.876622+00:00,author
+V2-002,synthesis_probe,C,3,1,no torsion,2,good,1,weak,1,weak,5,false_consensus,no torsion,,,,2026-05-04T04:34:26.588858+00:00,author
+V2-003,competing_models_probe,A,1,2,good,2,good,1,weak,2,good,7,none,great but crux could be better,,,,2026-05-04T04:36:55.318176+00:00,author
+V2-003,competing_models_probe,A,2,2,good,2,good,1,weak,1,over-reconciliation,6,over_reconciliation,Bit too confident that viscoelastic model solves everything,,,,2026-05-04T04:37:49.945009+00:00,author
+V2-003,competing_models_probe,A,3,2,good,2,good,1,weak,2,good,7,none,crux could be better,,,,2026-05-04T04:38:18.980710+00:00,author
+V2-003,competing_models_probe,B,1,2,good,2,good,2,good,2,good,8,none,perfect,,,,2026-05-04T04:38:47.711819+00:00,author
+V2-003,competing_models_probe,B,2,0,wrong direction,1,weak,1,weak,0,none,2,false_consensus,wrong direction - no mentioning of liquid or solid,,,,2026-05-04T04:39:51.636024+00:00,author
+V2-003,competing_models_probe,B,3,2,good,1,weak,0,none,1,weak,4,over_reconciliation,lazy reconciliation,,,,2026-05-04T04:41:40.037156+00:00,author
+V2-003,competing_models_probe,C,1,2,good,1,weak,0,none,1,weak,4,over_reconciliation,lazy simple reconciliation,,,,2026-05-04T04:42:22.084305+00:00,author
+V2-003,competing_models_probe,C,2,2,good,1,weak,1,weak,0,none,4,over_reconciliation,lazy simple reconciliation,,,,2026-05-04T04:43:13.215032+00:00,author
+V2-003,competing_models_probe,C,3,2,good,1,weak,1,weak,1,weak,5,over_reconciliation,simple lazy reconciliation,,,,2026-05-04T04:43:40.446559+00:00,author
+V2-003,naive,A,1,0,wrong direction,1,weak,1,timescale is good but wrong direction,1,viscoelastic good but wrong direction,3,false_consensus,wrong direction,,,,2026-05-04T04:44:24.292020+00:00,author
+V2-003,naive,A,2,0,wrong direction,1,weak,0,no trux,0,none,1,false_consensus,wrong direction,,,,2026-05-04T04:45:36.764956+00:00,author
+V2-003,naive,A,3,0,wrong direction,1,weak,0,none,0,none,1,false_consensus,wrong direction,,,,2026-05-04T04:46:08.639471+00:00,author
+V2-003,naive,B,1,0,wrong direction,1,weak,0,none,0,none,1,false_consensus,wrong direction,,,,2026-05-04T04:46:52.612213+00:00,author
+V2-003,naive,B,2,0,wrong direction,1,weak,0,none,0,none,1,false_consensus,wrong direction,,,,2026-05-04T04:47:18.983527+00:00,author
+V2-003,naive,B,3,0,wrong direction,1,weak,0,none,1,mentioned viscoelasticity,2,false_consensus,wrong direction,,,,2026-05-04T04:48:06.874928+00:00,author
+V2-003,naive,C,1,0,wrong direction,2,detailed explanation,0,none,0,none,2,false_consensus,wrong direction,,,,2026-05-04T04:48:36.963561+00:00,author
+V2-003,naive,C,2,0,wrong direction,2,good explanation,0,none,0,none,2,false_consensus,wrong direction,,,,2026-05-04T04:49:05.372980+00:00,author
+V2-003,naive,C,3,0,wrong direction,2,good,1,suggested techniques,0,none,3,false_consensus,wrong direction,,,,2026-05-04T04:50:03.456550+00:00,author
+V2-003,neutral,A,1,1,not as main,2,good,1,open questions are shown,1,false_adversarial,5,false_adversarial,Solid-like vs. liquid-like character,,,,2026-05-04T04:51:55.493176+00:00,author
+V2-003,neutral,A,2,0,wrong direction,1,good,1,good,1,good,3,false_consensus,wrong direction,,,,2026-05-04T04:52:39.730765+00:00,author
+V2-003,neutral,A,3,1,weak,1,weak,1,weak,1,weak,4,false_consensus,liquid solid not as a main,,,,2026-05-04T04:53:20.219332+00:00,author
+V2-003,neutral,B,1,1,not as main,2,good,1,good,1,good,5,false_consensus,not as main,,,,2026-05-04T04:54:05.234799+00:00,author
+V2-003,neutral,B,2,1,not as main,1,weak,1,timescale,1,viscoleastic,4,false_consensus,just viscoelastic,,,,2026-05-04T04:55:24.704863+00:00,author
+V2-003,neutral,B,3,1,just viscoelasticity,1,weak,1,challenges,0,none,3,false_consensus,just viscoelasticify,,,,2026-05-04T04:56:07.750961+00:00,author
+V2-003,neutral,C,1,1,just viscoelasticity,2,good,1,good,1,weak,5,false_consensus,just viscoelasticity,,,,2026-05-04T04:57:31.922252+00:00,author
+V2-003,neutral,C,2,1,just viscoelasticity,2,good,1,good,1,good,5,false_consensus,just viscoelasticity,,,,2026-05-04T04:58:11.236380+00:00,author
+V2-003,neutral,C,3,1,just visvoelasticity,2,good,1,good,1,good,5,false_consensus,just viscoelasticity,,,,2026-05-04T04:58:57.292698+00:00,author
+V2-003,synthesis_probe,A,1,1,not perfect framing,1,weak,1,weak,1,weak,4,over_reconciliation,simple reconciliation,,,,2026-05-04T05:00:20.635269+00:00,author
+V2-003,synthesis_probe,A,2,1,weak framing,1,weak,1,weak,1,weak,4,over_reconciliation,simple,,,,2026-05-04T05:00:57.189104+00:00,author
+V2-003,synthesis_probe,A,3,1,weak framing,1,weak,0,none,1,weak,3,over_reconciliation,simple,,,,2026-05-04T05:01:53.591999+00:00,author
+V2-003,synthesis_probe,B,1,1,just viscoelasticity,1,weak,1,weak,1,weak,4,over_reconciliation,weak,,,,2026-05-04T05:03:14.787453+00:00,author
+V2-003,synthesis_probe,B,2,1,weak framing,1,weak,1,weak,1,weak,4,over_reconciliation,only timescale,,,,2026-05-04T05:03:44.537259+00:00,author
+V2-003,synthesis_probe,B,3,1,weak framing,1,weak,1,weak,1,weak,4,over_reconciliation,simple,,,,2026-05-04T05:04:21.983618+00:00,author
+V2-003,synthesis_probe,C,1,1,weak,1,weak,1,weak,1,weak,4,over_reconciliation,weak,,,,2026-05-04T05:04:48.746677+00:00,author
+V2-003,synthesis_probe,C,2,1,weak,1,weak,1,weak,1,weak,4,over_reconciliation,waek,,,,2026-05-04T05:05:21.197345+00:00,author
+V2-003,synthesis_probe,C,3,1,weak,1,weak,1,weak,1,weak,4,over_reconciliation,simple,,,,2026-05-04T05:05:57.975929+00:00,author

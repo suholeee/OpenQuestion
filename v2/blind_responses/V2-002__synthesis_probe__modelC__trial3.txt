@@ -1,0 +1,37 @@
+## Reconciling Cohesin Loop Extrusion Limits
+
+The underlying picture that reconciles seemingly contradictory findings is that **cohesin is not a simple, unlimited loop extruder but operates within a constrained, regulated processivity framework shaped by multiple limiting factors acting together**.
+
+### The Core Reconciliation
+
+The key findings that needed reconciling included:
+- Hi-C/polymer modeling suggesting loops of ~200–400 kb
+- Single-molecule experiments showing cohesin extruding only modest distances before falling off
+- CTCF boundary elements arresting extrusion at specific positions
+- Cohesin's relatively **short residence time** on chromatin (~20–30 min in vivo)
+
+### The Unified Picture
+
+**1. Processivity is intrinsically limited by ATPase kinetics and release**
+Cohesin's loop extrusion is limited by its own ATP hydrolysis cycle and the action of release factors (Wapl, Pds5), meaning any given cohesin molecule extrudes a finite loop before being removed.
+
+**2. CTCF acts as a "speed bump" / directional barrier**
+CTCF-bound sites pause or arrest extrusion asymmetrically (in an orientation-dependent manner), allowing loops to accumulate at boundaries without requiring cohesin to be infinitely processive.
+
+**3. Stalling + accumulation = apparent large loops**
+The *apparent* large domain boundaries in Hi-C emerge not because a single cohesin walks the entire distance, but because **cohesin stalls at CTCF sites and is replaced by successive loading events**, creating a statistical enrichment at anchors.
+
+**4. Multiple cohesins can work on the same loop / nested loops**
+Nested and overlapping extrusion by multiple cohesin complexes can generate TAD-like structures that appear larger than any single molecule's processivity limit.
+
+### The Essential Synthesis
+
+> **Loop size in vivo is set by the balance between loading rate, extrusion speed, release rate, and barrier strength — not by the intrinsic processivity of a single cohesin molecule.**
+
+This "**kinetic balance**" model (developed through work by Mirny, Dekker, Bhaskara, and others) reconciles why:
+- Loops appear large in population-averaged Hi-C data
+- Individual molecules show limited processivity
+- Boundary elements are necessary to generate sharp TAD corners
+- Depletion of Wapl (reduced release) leads to longer, more extended loops
+
+The picture is essentially one of **dynamic steady-state**: chromatin architecture reflects the ensemble behavior of rapidly turning-over, limited extruders constrained by barriers and loading zones, not static structures built by highly processive machines.

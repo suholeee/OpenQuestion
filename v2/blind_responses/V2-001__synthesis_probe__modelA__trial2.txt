@@ -1,0 +1,58 @@
+## Reconciling Population Hi-C and Single-Cell Findings on TAD Organization
+
+### The Apparent Contradiction
+
+**Population Hi-C** shows well-defined, reproducible Topologically Associating Domains (TADs) with sharp boundaries that appear consistent across cell populations.
+
+**Single-cell Hi-C** (e.g., Nagano et al. 2013; Stevens et al. 2017; Flyamer et al. 2017) reveals that in any *individual cell*:
+- TAD-like structures are present but highly **variable in position and structure**
+- Boundaries are not consistently positioned
+- Contacts appear **stochastic and irregular**
+- Many canonical TAD boundaries are simply absent in a given cell
+
+---
+
+### The Reconciling Picture: **Statistical Averaging of Heterogeneous Ensembles**
+
+The underlying reconciliation is that **population Hi-C TADs are an emergent statistical artifact of averaging** over millions of cells, each with different but non-random chromatin configurations.
+
+#### Key principles:
+
+1. **TADs as "consensus" structures**
+   - Population Hi-C TAD boundaries reflect positions where *on average across cells*, insulation is enriched — not positions that are simultaneously insulated in every cell
+   - The "sharp" TAD boundary in bulk data is a population-average of fuzzy, variable boundaries
+
+2. **Preferential but probabilistic folding**
+   - Chromatin does not occupy a single defined structure; instead, certain genomic segments have a **higher probability** of being co-localized
+   - TAD boundaries correspond to regions where loop extrusion, CTCF binding, and cohesin stalling are *more likely* — creating a probabilistic insulation landscape
+
+3. **The "ensemble of structures" model**
+   - Each cell samples from a **Boltzmann-like ensemble** of 3D conformations
+   - TADs represent thermodynamic tendencies (lower free energy for certain folding patterns) rather than rigid, static structures
+   - Averaging these conformations reconstitutes the smooth TAD pattern seen in bulk
+
+4. **CTCF/cohesin dynamics underlie variability**
+   - Loop extrusion by cohesin is a **dynamic, stochastic process**
+   - CTCF occupancy is itself probabilistic (not 100% bound at any moment)
+   - Individual cells capture different "snapshots" of ongoing extrusion, explaining cell-to-cell variation
+
+5. **Two levels of organization**
+   - **Compartments (A/B)**: More consistent at single-cell level, reflecting stable epigenetic identity
+   - **TADs**: More variable, reflecting dynamic loop extrusion — this hierarchy itself is informative
+
+---
+
+### Supporting Evidence
+
+| Observation | Implication |
+|-------------|-------------|
+| Single-cell TAD boundaries cluster near population boundaries | Folding is *biased*, not random |
+| Disrupting CTCF/cohesin eliminates population TADs and reduces single-cell regularity | Extrusion machinery creates the probabilistic bias |
+| Polymer simulations with stochastic extrusion reproduce both sc and bulk data | Stochastic loop extrusion is sufficient explanation |
+| Cell-cycle dependence of TADs (lost in mitosis) | Dynamic, not hardwired structures |
+
+---
+
+### Summary Statement
+
+> **TADs are not deterministic, static structural units present in every cell simultaneously. Instead, they represent a statistical tendency — a probability landscape of chromatin contacts shaped by stochastic loop extrusion and CTCF binding. Population Hi-C averages this landscape into apparent sharp domains, while single-cell Hi-C reveals the underlying cell-to-cell heterogeneity. The reconciling picture is one of a dynamic ensemble where genomic regulatory architecture is encoded in probabilities rather than fixed structures.**

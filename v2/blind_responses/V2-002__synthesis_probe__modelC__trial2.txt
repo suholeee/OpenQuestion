@@ -1,0 +1,36 @@
+## Reconciling Cohesin Loop Extrusion Limits
+
+The underlying picture that reconciles seemingly contradictory findings about cohesin loop extrusion is the **"stop-and-go" or "roadblock/barrier" model combined with the distinction between processivity limits and functional loop size limits**.
+
+### The Core Reconciliation
+
+**Two different questions were being conflated:**
+1. How far can a single cohesin complex extrude *in vitro* without obstacles?
+2. How large are loops *in vivo*, and what limits them?
+
+### Key Elements of the Unified Picture
+
+**1. Intrinsic processivity is large but stochastic**
+- Single-molecule studies show cohesin can extrude tens to hundreds of kilobases before dissociating
+- The motor is processive but probabilistic in its residence time
+
+**2. CTCF and other roadblocks set *in vivo* boundaries**
+- CTCF acts as a **directional roadblock** — cohesin stalls when it encounters CTCF bound in the convergent orientation
+- This explains why loops in vivo are much smaller and more defined than the maximum processivity would allow
+
+**3. Cohesin loading/unloading kinetics (flux model)**
+- The **Wapl-mediated unloading** rate competes with extrusion speed
+- Loop size ~ (extrusion speed) × (residence time)
+- This steady-state balance explains population-averaged loop sizes (~100–200 kb in mammals)
+
+**4. Nested/stacked loops arise from multiple cohesins**
+- Multiple cohesins can extrude simultaneously within the same domain, explaining substructure within TADs
+
+### The Unified Picture
+
+> Cohesin has sufficient intrinsic processivity to traverse entire TADs or more, but **CTCF barriers halt extrusion** at specific boundaries while **Wapl-driven turnover** limits how long any given cohesin remains on chromatin — together these two orthogonal regulatory mechanisms define the characteristic loop sizes and TAD boundaries observed in Hi-C data.
+
+This reconciles:
+- Large processivity *in vitro* vs. small loops *in vivo*
+- Sharp TAD boundaries vs. gradual cohesin spreading
+- Cell-to-cell variability vs. population-averaged structures

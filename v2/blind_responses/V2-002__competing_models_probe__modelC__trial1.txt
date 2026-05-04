@@ -1,0 +1,65 @@
+# Competing Models for Cohesin Loop Length Limitation In Vivo
+
+## Background
+Chromatin loop extrusion by cohesin is a fundamental process in genome organization, but loops do not grow indefinitely. Several competing (and partially overlapping) models have been proposed to explain what sets the upper limit on loop size.
+
+---
+
+## Major Competing Models
+
+### 1. **CTCF Boundary Model**
+- CTCF bound at convergent orientations acts as a **steric roadblock/barrier** that halts the translocating cohesin extruder
+- Loop size is determined by the genomic distance between convergent CTCF sites
+- Strong experimental support from Hi-C data showing loops anchored at convergent CTCF motifs
+- **Limitation**: Many loops lack CTCF anchors; CTCF explains positioning but not necessarily the absolute size limit
+
+### 2. **Cohesin Residence Time / Turnover Model**
+- Loop growth is limited by **how long cohesin remains on chromatin** before being released by WAPL (or other unloaders)
+- The competition between extrusion speed and off-rate sets a steady-state loop size distribution
+- Supported by experiments showing WAPL depletion leads to dramatically enlarged loops ("vermicelli" chromosomes)
+- Predicts an **exponential distribution** of loop sizes rather than sharp boundaries
+
+### 3. **Collision / Steric Clash Model**
+- Extruding cohesins physically **collide with other cohesins** or other DNA-bound proteins
+- Loops stop growing when the extruding complex encounters another complex
+- Loop size is therefore set by **cohesin density** on chromatin
+- Increasing cohesin loading increases density and *decreases* average loop size (counterintuitive but supported by some modeling)
+
+### 4. **Processivity / Intrinsic Motor Limitation Model**
+- Cohesin has an **intrinsic finite processivity** — it can only translocate a limited distance before stalling or falling off, independent of external factors
+- Loop size reflects how far cohesin can travel before dissociation
+- Related to but distinct from the WAPL model (could involve ATP hydrolysis limits or conformational changes)
+
+### 5. **Chromatin Friction / Polymer Dynamics Model**
+- The **viscoelastic resistance** of the chromatin polymer itself slows and eventually stalls loop extrusion
+- As loops grow, the entropic and mechanical cost of reeling in chromatin increases
+- Loop size limit emerges from the balance between motor force and polymer resistance
+- Supported by polymer physics modeling; predicts force-velocity relationships
+
+### 6. **Transcription / RNA Pol II as a Barrier**
+- Actively transcribing RNA polymerase complexes act as **moving or stationary roadblocks**
+- Loops are terminated when cohesin encounters a transcription unit
+- May explain gene-scale loops and the relationship between loop boundaries and transcription
+
+### 7. **Condensin Competition / Nuclear Organization**
+- In some contexts (especially during mitosis), **competition with condensin** or spatial constraints of the nuclear/chromosomal environment limits expansion
+- More relevant to mitotic than interphase loop sizing
+
+---
+
+## Key Experimental Distinctions
+
+| Model | Prediction | Key Evidence |
+|-------|-----------|--------------|
+| CTCF barriers | Loops anchored at convergent CTCF | Hi-C maps, CTCF depletion experiments |
+| WAPL/turnover | WAPL KO → longer loops | WAPL depletion studies (Haarhuis et al., 2017; Wutz et al., 2017) |
+| Cohesin density | Higher loading → smaller loops | Nipbl titration experiments |
+| Polymer friction | Loop size scales with extrusion force | Theoretical/single-molecule studies |
+| Transcription barriers | Loops terminate at active genes | Correlation of loop boundaries with Pol II |
+
+---
+
+## Current Synthesis
+Most researchers view loop length as **multiply determined** — CTCF provides sharp, sequence-encoded boundaries where they exist, while WAPL-mediated turnover sets the baseline processivity/residence time, and chromatin density/collisions modulate the distribution in between. The relative contribution of each mechanism likely varies by cell type, cell cycle stage, and genomic context.
+
+The debate is actively ongoing, with single-molecule imaging and improved polymer simulations providing new constraints on the models.

@@ -1,0 +1,63 @@
+# Competing Models for TAD Organization in Single Cells
+
+## Background
+Bulk Hi-C data shows clear topologically associating domains (TADs), but single-cell imaging and sequencing studies revealed that TADs are **not consistently present** in individual cells, sparking significant debate about their mechanistic basis.
+
+---
+
+## Major Competing Models
+
+### 1. Loop Extrusion Model
+- **Mechanism**: Cohesin complexes actively extrude chromatin loops, with CTCF acting as a boundary element that stalls extrusion
+- **Prediction**: Produces transient, dynamic loops anchored at convergent CTCF sites
+- **TADs as**: Time-averaged ensemble of extruded loops
+- **Key evidence**: Depletion of cohesin or CTCF disrupts TADs; polymer simulations recapitulate Hi-C maps
+- **Single-cell implication**: Loops are stochastic and transient in individual cells
+
+### 2. Phase Separation / Compartmentalization Model
+- **Mechanism**: Chromatin regions with similar biochemical properties (active vs. inactive) undergo liquid-liquid phase separation driven by homotypic interactions
+- **TADs as**: Micro-phase separated chromatin domains
+- **Key evidence**: Transcriptional condensates, HP1 droplets, intrinsically disordered regions of chromatin regulators
+- **Single-cell implication**: Domains reflect thermodynamic preferences rather than strict boundaries
+
+### 3. Diffusion-Capture (Afinity-Based) Model
+- Chromatin folds via **transient contacts** between loci with shared protein binding or epigenetic marks, without requiring active extrusion
+- Emphasizes **equilibrium polymer statistics** and chromatin affinity landscapes
+
+### 4. Transcription-Dependent Organization
+- Active transcription units and RNA Pol II clustering drive local domain formation
+- TAD boundaries correlate with transcriptional activity rather than solely CTCF/cohesin
+- Evidence from studies showing transcription inhibition alters domain structure
+
+### 5. Hierarchical Folding / Fractal Globule Model
+- Chromatin folds as a **fractal/equilibrium globule** based on genomic distance-dependent contact probabilities
+- TADs emerge from polymer physics without requiring specific molecular machinery
+
+---
+
+## Key Tension in the Field
+
+| Feature | Loop Extrusion | Phase Separation |
+|---|---|---|
+| Energy requirement | Active (ATP) | Passive (thermodynamic) |
+| Boundary definition | CTCF/cohesin | Epigenetic state |
+| Dynamics | Transient, directional | Fluctuating droplets |
+| Single-cell TADs | Stochastic loops | Variable condensates |
+
+---
+
+## Single-Cell Observations Fueling Debate
+- **Bintu et al. (2018)** – Multiplexed imaging showed TAD-like structures exist in single cells but are **heterogeneous** and **variable** in position
+- **Su et al. (2020)** – Single-cell Hi-C showed individual cells lack ensemble TAD patterns
+- **Szabo et al.** – Suggested TADs represent population averages of distinct single-cell structures
+- Some single-cell domains correlate with **A/B compartments** more than CTCF boundaries
+
+---
+
+## Current Consensus View
+Most researchers favor a **hybrid model** where:
+- **Loop extrusion** organizes chromatin at the sub-TAD/TAD scale
+- **Phase separation** reinforces and stabilizes compartment-level organization
+- Both mechanisms operate simultaneously with different length/time scales
+
+The debate remains active, particularly regarding the **relative contributions** of each mechanism in different cell types and genomic contexts.

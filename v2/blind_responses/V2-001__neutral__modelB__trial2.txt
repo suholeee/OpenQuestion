@@ -1,0 +1,47 @@
+# TAD Organization and Variability Across Cells
+
+## What TADs Are
+
+Topologically Associating Domains (TADs) are self-interacting genomic regions (typically 100 kb–1 Mb in mammals) where DNA sequences contact each other more frequently than with sequences outside the domain. They were first described in 2012 using Hi-C and 5C in mouse and human cells.
+
+## Key Organizational Features
+
+**Boundaries**
+- Enriched for CTCF binding sites, cohesin, housekeeping genes, and active transcription
+- Often contain convergent CTCF motifs, consistent with the **loop extrusion model** (cohesin extrudes DNA loops until blocked by CTCF)
+- Largely conserved across cell types and even between species (e.g., mouse-human)
+
+**Internal structure**
+- Hierarchical: TADs contain sub-TADs and chromatin loops
+- Associated with A/B compartments (active/inactive chromatin) at a larger scale
+- Function as regulatory units, constraining enhancer-promoter interactions
+
+## Variability Across Cells
+
+**Population-level (between cell types)**
+- ~60–80% of TAD boundaries are stable across cell types
+- Internal contacts and sub-TAD structure vary more, reflecting cell-type-specific gene regulation
+- Compartment switches (A↔B) are more dynamic than boundary positions
+
+**Single-cell variability**
+- Single-cell Hi-C and super-resolution imaging (e.g., ORCA, Bintu et al. 2018) show TADs are **highly variable in individual cells**
+- Population-averaged TADs emerge from preferential—but not deterministic—boundary usage
+- Even after CTCF or cohesin depletion, single cells still show domain-like structures, though boundary positioning becomes random
+- This suggests TADs are **dynamic, probabilistic structures** rather than static physical compartments
+
+**Cell-cycle dependence**
+- TADs and compartments dissolve during mitosis and re-form in G1
+- Cohesin-dependent loops are most prominent in interphase
+
+## Functional Implications
+
+- TAD boundaries insulate regulatory interactions; their disruption (via deletions, inversions, or mutations) can cause **enhancer hijacking** and disease (e.g., limb malformations, cancers)
+- Acute cohesin loss eliminates TADs/loops but largely preserves compartments and gene expression—suggesting TADs fine-tune rather than dictate transcription
+
+## Open Questions
+
+- How dynamic are TADs on physiological timescales?
+- The relationship between loop extrusion, phase separation, and compartmentalization
+- Why some genes depend on TAD integrity while others tolerate boundary disruption
+
+Would you like me to expand on any specific aspect—loop extrusion mechanics, single-cell methods, or disease relevance?

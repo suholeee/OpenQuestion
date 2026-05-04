@@ -1,0 +1,40 @@
+# Chromatin Movement in the Nucleus
+
+Chromatin exhibits dynamic, non-random movement through several mechanisms:
+
+## Types of Movement
+
+### 1. **Brownian Motion (Thermal Diffusion)**
+- Random, thermal fluctuations at the smallest scale
+- Provides baseline movement for chromatin segments
+- Influenced by viscosity of the nucleoplasm
+
+### 2. **Active Movement**
+- **ATP-dependent processes** driven by:
+  - Chromatin remodeling complexes
+  - Motor proteins (myosin, kinesin-like proteins)
+  - Transcription machinery
+- Allows directed repositioning beyond random diffusion
+
+### 3. **Large-Scale Rearrangements**
+- **Looping and folding** of chromatin fiber
+- **Chromosome territory movements** (chromosomes occupy discrete nuclear regions)
+- **Locus repositioning** between active and repressive compartments
+
+## Key Constraints
+
+| Factor | Effect |
+|--------|--------|
+| **Nuclear volume** | Confines movement to ~10 μm³ |
+| **Chromatin density** | Creates viscous environment; slows diffusion |
+| **Protein-DNA interactions** | Temporary anchoring points |
+| **Nuclear lamina** | Peripheral boundary |
+
+## Physiological Triggers
+
+- **Gene activation**: loci move to active nuclear regions
+- **DNA repair**: recruitment to damage sites
+- **Replication**: temporal coordination of S-phase
+- **Transcription**: repositioning near transcription factories
+
+Most chromatin moves relatively **slowly** (microseconds to seconds for small segments), while maintaining **organizational memory** through sustained interactions.

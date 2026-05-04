@@ -1,0 +1,32 @@
+# Reconciling Cohesin Loop Extrusion Limits
+
+The apparent contradictions in cohesin loop extrusion findings can be reconciled through a **dynamic, multi-scale picture** with several key elements:
+
+## The Core Picture
+
+**Cohesin extrudes loops processively but transiently**, with its activity bounded by multiple, overlapping constraints rather than a single hard limit. The "average loop size" measured in any experiment reflects a *steady-state distribution* shaped by:
+
+1. **Processivity** (how far a single complex extrudes before falling off)
+2. **Residence time** (set by WAPL-mediated release, typically ~10–20 min)
+3. **Barriers** (CTCF, transcription, other cohesins, replication forks)
+4. **Extrusion rate** (~0.5–2 kb/s in vitro; likely slower in vivo)
+
+## How Apparent Contradictions Resolve
+
+**In vitro vs. in vivo discrepancies:** Single-molecule experiments on naked DNA show fast, long extrusion (hundreds of kb), while Hi-C-derived loop sizes average ~100–200 kb. The difference reflects chromatin's crowded environment—nucleosomes, RNA Pol II, and other cohesins act as steric/kinetic obstacles, not that the motor is intrinsically limited.
+
+**WAPL depletion experiments:** Removing WAPL causes "vermicelli" chromosomes with much larger loops, showing the limit isn't motor processivity per se but turnover. Loops grow until cohesin is unloaded.
+
+**CTCF as a boundary, not a barrier to extrusion itself:** CTCF stabilizes cohesin at convergent sites, creating *apparent* loop endpoints. Loops in CTCF-depleted cells still form but lack defined anchors—extrusion continues, anchoring is what's lost.
+
+**"Traffic" effects:** Multiple cohesins on the same fiber collide. Loop sizes therefore depend on cohesin density (NIPBL-loaded), explaining why NIPBL or cohesin overexpression and depletion both shift loop distributions.
+
+## The Unified Model
+
+A loop's final size = (extrusion rate × residence time) − (encounters with barriers and other cohesins). 
+
+This means **no single "limit" exists**; instead, observed loop sizes are emergent from competing kinetic processes. Different perturbations (WAPL loss, CTCF loss, transcription inhibition, NIPBL changes) each tune one parameter, producing seemingly contradictory results that all fit one framework.
+
+This view is supported by polymer simulations (e.g., Mirny lab) that reproduce Hi-C contact maps using these parameters as inputs.
+
+Would you like me to go deeper into any particular aspect—the in vitro biophysics, the polymer modeling, or specific experimental controversies?

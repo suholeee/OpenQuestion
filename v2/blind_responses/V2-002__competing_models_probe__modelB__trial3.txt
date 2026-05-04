@@ -1,0 +1,30 @@
+# Competing Models for Cohesin Loop Length Limits In Vivo
+
+Several non-mutually exclusive models have been proposed to explain why cohesin-extruded loops reach characteristic sizes (typically ~100-200 kb in mammalian interphase) rather than continuing indefinitely:
+
+## 1. CTCF Boundary Model
+Loops terminate when cohesin encounters convergently oriented CTCF sites. CTCF stabilizes cohesin and blocks further extrusion, defining TAD boundaries. This is the dominant model for explaining specific loop positions but doesn't fully explain loop *length* in CTCF-depleted regions or non-vertebrate systems.
+
+## 2. Residence Time / Processivity Model
+Loop length is set by the intrinsic dwell time of cohesin on chromatin, governed by the balance between loading (NIPBL/MAU2) and unloading (WAPL). Loops grow until cohesin is released. Key evidence:
+- WAPL depletion → longer loops, "vermicelli" chromosomes
+- Increasing cohesin residence time enlarges loops proportionally
+- This model treats length as kinetically rather than positionally determined
+
+## 3. Cohesin Density / Traffic Model
+Multiple cohesins on the same fiber collide and limit each other's extrusion. Loop size depends on the spacing between loaded cohesins (set by NIPBL loading frequency). Predictions:
+- Z-loops, nested loops, and stalled extrusion arise from collisions
+- Loop length ≈ inverse of linear cohesin density
+- Supported by single-molecule and polymer simulation work (Banigan, Mirny)
+
+## 4. Transcription / RNA Pol II Barrier Model
+Active transcription repositions or blocks cohesin. RNA Pol II acts as a moving barrier, pushing cohesin to gene 3' ends and constraining loop extension across active genes. Evidence from Busslinger et al. and subsequent work shows transcription reshapes cohesin distribution independently of CTCF.
+
+## 5. Tension / Force-Dependent Stalling Model
+Extrusion slows or stalls under chromatin tension as loops grow. In vitro, condensin and cohesin show force-dependent extrusion rates (stalling around ~1 pN). Loop size could be limited by accumulating tension from supercoiling, nucleosomes, or chromatin stiffness.
+
+## 6. ATP / Substrate Limitation
+Less prominent, but extrusion rate and processivity depend on ATP turnover and the SMC ATPase cycle. Cohesin's relatively low extrusion rate in vitro (~0.5-1 kb/s) combined with finite residence time mathematically caps loop size.
+
+## Current Synthesis
+Most researchers favor a **combined kinetic model**: loop length is set primarily by the **WAPL-controlled residence time** combined with **extrusion velocity**, with **CTCF and transcription acting as positional modulators** and **cohesin-cohesin collisions** providing density-dependent limits. The relative contribution of each remains actively debated, particularly across cell types and cell cycle stages.

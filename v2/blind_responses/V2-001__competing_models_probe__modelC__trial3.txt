@@ -1,0 +1,32 @@
+# Competing Models for TAD Organization in Single Cells
+
+Topologically Associating Domains (TADs) appear as robust features in population Hi-C data, but single-cell studies have revealed significant heterogeneity, leading to several competing models:
+
+## 1. **Loop Extrusion Model**
+- **Mechanism**: Cohesin (and condensin) actively extrudes DNA loops until blocked by CTCF boundaries
+- **Single-cell prediction**: TADs are dynamic, transient structures; individual cells show variable loop positions but boundaries are statistically enriched at CTCF sites
+- **Key support**: Cohesin/CTCF depletion experiments; polymer simulations match Hi-C data
+- **Proponents**: Mirny, Dekker, Nasmyth labs
+
+## 2. **Compartmentalization / Phase Separation Model**
+- **Mechanism**: TADs form through microphase separation driven by chromatin state (active vs. inactive marks), with similar regions self-associating
+- **Single-cell prediction**: Domain organization reflects epigenetic state rather than active extrusion
+- **Key support**: Active and inactive chromatin segregate; TADs persist after cohesin loss in some contexts
+- **Proponents**: Cavalli, Bantignies labs
+
+## 3. **Stochastic / "TAD-less" Single-Cell Model**
+- **Mechanism**: TADs are emergent population-average features; individual cells show highly variable, often unrelated domain structures
+- **Single-cell prediction**: Domain boundaries vary substantially cell-to-cell; population TADs are statistical artifacts of averaging
+- **Key support**: Single-cell Hi-C (Nagano et al.) and super-resolution imaging (Bintu et al. 2018) showing variable structures
+- **Proponents**: Zhuang lab, others
+
+## 4. **Hybrid/Reconciled Models**
+- Most current views integrate elements: loop extrusion creates dynamic, probabilistic contacts that, combined with compartmental forces, generate boundaries preferentially at CTCF sites
+- Single cells exhibit variable structures, but boundary *probabilities* are non-random
+
+## Key Distinguishing Evidence
+- **Imaging (ORCA, Hi-M, OligoSTORM)**: Shows TAD-like domains in single cells but with variable boundaries
+- **Cohesin depletion**: Eliminates TADs in Hi-C but compartments persist → suggests two distinct mechanisms
+- **Live imaging**: Supports dynamic loop formation timescales (~10-20 min)
+
+The field increasingly views these not as mutually exclusive but as **co-existing mechanisms** operating at different scales and timescales.

@@ -1,0 +1,26 @@
+# Competing Models for Cohesin Loop Length Limitation
+
+Several models have been proposed to explain what determines the size of cohesin-extruded loops in vivo, which are typically ~100-200 kb despite cohesin's potential for much longer extrusion:
+
+## 1. **Boundary Element Model (CTCF-centric)**
+Loops are limited primarily by convergent CTCF binding sites that block extrusion. In this view, loop size reflects the spacing of CTCF anchors, and cohesin would extrude further if not stopped. Supported by Hi-C changes upon CTCF depletion.
+
+## 2. **Processivity/Residence Time Model**
+Loop length is set by cohesin's intrinsic residence time on chromatin (~10-20 min) multiplied by its extrusion rate. WAPL-mediated release terminates extrusion before reaching maximum potential length. WAPL depletion produces "vermicelli" chromosomes with much longer loops, supporting this model.
+
+## 3. **Collision/Traffic Model**
+Loops are limited by encounters between multiple cohesin complexes on the same chromatin fiber. Cohesins block, bypass, or stack against each other, with loop size depending on cohesin density. Predictions include Z-loops and nested structures observed in single-molecule experiments.
+
+## 4. **Transcription/RNA Pol II Barrier Model**
+Active transcription machinery acts as a moving barrier that pushes or stalls cohesin, redistributing it and limiting loop extension. Supported by cohesin accumulation at 3' ends of genes and effects of transcription inhibition.
+
+## 5. **Tension/Force-Limited Model**
+Extrusion stalls when opposing force exceeds cohesin's stall force (~0.1-1 pN). Chromatin stiffness, supercoiling, or nucleosome density would set effective loop maxima. Less direct in vivo evidence.
+
+## 6. **ATP/Cofactor Limitation Models**
+Local concentrations of NIPBL/MAU2 loader, ATP, or other cofactors limit sustained extrusion.
+
+## Current Synthesis
+Most evidence suggests these mechanisms operate **in combination**: WAPL-controlled residence time sets a baseline maximum, CTCF creates discrete boundaries within that range, and transcription/cohesin collisions further modulate the distribution. The relative contributions remain actively debated, particularly between the residence-time and boundary-element views.
+
+Would you like more detail on the experimental evidence for any specific model?

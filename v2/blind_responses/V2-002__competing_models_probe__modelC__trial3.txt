@@ -1,0 +1,72 @@
+# Competing Models for Limiting Cohesin Loop Length In Vivo
+
+## Background
+Cohesin extrudes chromatin loops via an ATP-dependent motor mechanism, but loop sizes in vivo are far smaller than what the enzyme could theoretically produce given sufficient time. Several competing (and potentially complementary) models explain this constraint.
+
+---
+
+## 1. **CTCF Boundary Model**
+- Convergently oriented CTCF sites act as **directional roadblocks/stall sites** that halt cohesin translocation
+- Loops form preferentially between convergent CTCF motifs
+- Evidence: Hi-C shows strong loop anchors at convergent CTCF; inverting CTCF motifs repositions loop boundaries
+- **Limitation**: Doesn't fully explain loops without CTCF anchors or intra-CTCF domain structure
+
+---
+
+## 2. **Cohesin Unloading / Processivity Limit Model**
+- **WAPL** (and PDS5) promotes cohesin release from chromatin
+- Loop size is limited by the **residence time** of cohesin before WAPL-mediated unloading
+- Kinetic competition: extrusion rate × mean dwell time = mean loop size
+- Evidence: WAPL depletion leads to longer loops and "vermicelli" chromosomes; increased cohesin-on-chromatin time expands loops
+
+---
+
+## 3. **Molecular Brake / Cohesin Slow-Down Model**
+- Factors (e.g., **PDS5, NIPBL regulators**) reduce extrusion velocity without necessarily causing full release
+- Impediments reduce the rate of loop growth rather than truncating residence time
+- Nucleosomes and chromatin-bound proteins act as **friction elements**
+
+---
+
+## 4. **Collision / Traffic Jam Model**
+- The linear density of cohesin on chromatin means extruding complexes **collide with each other**
+- Collisions halt further extrusion, limiting loop size independent of CTCF
+- Predicts loop size scales inversely with cohesin density
+- Evidence: Modeling studies show collision-limited loops consistent with observed TAD sizes
+
+---
+
+## 5. **DNA Tension / Mechanical Feedback Model**
+- As loops grow, the **restoring force of chromatin** (entropic/elastic) increases
+- At some loop size, mechanical tension stalls the motor
+- Cohesin's stall force sets a physical upper bound on loop size
+- Evidence: Single-molecule experiments show cohesin stalls under ~1 pN force
+
+---
+
+## 6. **Transcription / RNAPII as Barriers**
+- Active **RNA polymerase** complexes can halt or push cohesin
+- Transcription units act as dynamic barriers shaping loop boundaries
+- Can explain gene-body-associated loop anchors and transcription-dependent TAD reorganization
+
+---
+
+## 7. **Condensin Competition (mitotic context)**
+- In mitosis, **condensin I and II** compete with cohesin for loop extrusion
+- The balance of activities from different SMC complexes limits individual loop sizes
+
+---
+
+## Key Quantitative Parameters (shared across models)
+
+| Parameter | Role |
+|-----------|------|
+| Extrusion velocity (~0.5–2 kb/s in vitro) | Sets how fast loops grow |
+| Residence time (minutes in vivo) | Limits total loop length if unloading is rate-limiting |
+| Cohesin density | Determines collision frequency |
+| CTCF occupancy | Determines stalling probability |
+
+---
+
+## Current Consensus
+The field generally views loop size as **multiply constrained**: CTCF provides discrete stall sites, WAPL/PDS5 regulate processivity, and cohesin-cohesin collisions fill in the gaps. No single model is sufficient alone, and quantitative polymer simulations suggest all mechanisms contribute to the observed ~100–400 kb median loop/TAD sizes in mammalian cells.

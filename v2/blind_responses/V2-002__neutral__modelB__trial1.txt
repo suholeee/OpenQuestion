@@ -1,0 +1,54 @@
+# Controls of Cohesin Loop Extrusion
+
+Our understanding of cohesin loop extrusion regulation has grown significantly, though many details remain unclear. Here's what we know:
+
+## **ATP Hydrolysis & Motor Activity**
+
+- **ATP-dependent translocation**: Cohesin uses ATP hydrolysis to extrude loops by moving along DNA
+- **Motor protein mechanism**: The SMC (structural maintenance of chromosomes) subunits act as non-canonical motors
+- **Rate control**: ATP availability and hydrolysis rates influence extrusion speed (~1-2 kb/second)
+
+## **DNA Topology**
+
+- **Supercoiling state**: Local DNA supercoiling affects extrusion efficiency
+- **Chromatin structure**: Nucleosomes and higher-order chromatin may create barriers or modulate extrusion
+- **DNA sequence**: Some evidence suggests GC-rich regions or specific motifs might influence cohesin movement
+
+## **Protein Cofactors & Modifications**
+
+- **WAPL (Wings Apart-Like)**: Key negative regulator that promotes cohesin unloading
+- **PDS5**: Mediates WAPL function and influences loop dynamics
+- **Acetylation** (KAT7/HBO1): Stabilizes cohesin on chromatin
+- **Phosphorylation**: Various kinases regulate cohesin-DNA interactions
+
+## **Architectural Proteins**
+
+- **CTCF & YY1**: Insulator proteins that can block or redirect loop extrusion
+- **Condensin**: May compete or cooperate with cohesin
+- **HP1**: Affects accessibility in heterochromatin
+
+## **Cell Cycle Regulation**
+
+- **S/G2 phase**: Cohesin loading peaks during replication
+- **Mitosis**: Polo kinase and aurora kinases regulate cohesin
+- **CDK activity**: Influences phosphorylation patterns of regulatory proteins
+
+## **Transcription**
+
+- **Emerging evidence**: RNA polymerase II may pause extrusion or interact with cohesin
+- **Active chromatin**: Transcribed regions show altered loop patterns
+- **Direction dependency**: Some data suggest extrusion may be influenced by transcriptional activity
+
+## **Key Unknowns**
+
+- **Extrusion directionality**: Why cohesin shows directional bias on some loci
+- **Pause sites**: Full catalog and mechanisms of natural pause sites
+- **Quantitative regulation**: How cells tune absolute levels and rates of extrusion
+- **In vivo kinetics**: Real-time dynamics in living cells remain largely unmeasured
+- **Energy metabolism**: How cellular energy states influence extrusion
+
+## **Major Questions Still Open**
+
+The field is actively investigating whether extrusion is primarily self-limited (intrinsic "slip-off" frequency) versus externally blocked at topologically associating domain (TAD) boundaries.
+
+What aspect interests you most?

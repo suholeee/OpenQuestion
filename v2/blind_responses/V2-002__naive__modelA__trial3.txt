@@ -1,0 +1,55 @@
+# Cohesin-Mediated Chromatin Looping
+
+## The Mechanism: Loop Extrusion Model
+
+Cohesin creates chromatin loops through a process called **loop extrusion**:
+
+### Step-by-Step Process
+
+1. **Ring Loading**
+   - Cohesin (a ring-shaped protein complex) is loaded onto DNA by NIPBL/MAU2 (loading factors)
+   - The ring encircles DNA strands at the loading site
+
+2. **Active Loop Extrusion**
+   - Cohesin translocates along DNA in an ATP-dependent manner
+   - This movement progressively pulls chromatin fibers through the ring
+   - Both DNA strands are pushed through simultaneously, growing the loop
+
+3. **Loop Stabilization**
+   - The expanding loop creates physical proximity between distant genomic loci
+   - The loop anchors at two DNA segments (loop base)
+
+4. **Loop Release**
+   - Cohesin eventually dissociates from DNA
+   - The loop collapses unless stabilized by other factors
+
+## Determinants of Loop Size
+
+### **Primary Determinants**
+
+| Factor | Effect |
+|--------|--------|
+| **Boundary Elements (CTCF sites)** | Major determinant—cohesin stalls at CTCF-bound regions oriented in convergent fashion |
+| **Cohesin Processivity** | How far cohesin can extrude before dissociating |
+| **Cohesin Abundance** | Limited cohesin may create smaller loops |
+| **Chromatin Context** | Nuclear crowding, nucleosome density |
+
+### **CTCF Orientation Model**
+- CTCF binding sites act as "brake points"
+- **Convergent orientation** (→←): Stops loop extrusion—smaller, defined loops
+- **Divergent orientation** (←→): Allows continued extrusion—larger loops
+- **Tandem orientation**: Variable effects
+
+### **Cohesin Dissociation**
+- Spontaneous dissociation limits maximum loop size
+- Typical loop sizes range from **10 kb to >1 Mb**
+- Average: **50-200 kb** in mammalian cells
+
+## Biological Significance
+
+**Loop size determines:**
+- Gene-enhancer interactions and regulation
+- Topologically associating domain (TAD) formation (~200-900 kb)
+- Genomic insulation from ectopic regulatory elements
+
+This elegant system allows dynamic 3D genome organization with predictable, function-specific architecture.

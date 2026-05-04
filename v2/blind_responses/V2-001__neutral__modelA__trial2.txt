@@ -1,0 +1,90 @@
+# TAD Organization and Cell-to-Cell Variability
+
+## Key Characteristics of TADs
+
+### Basic Properties
+- **Size**: Typically 200 kb - 1 Mb, though highly variable
+- **Conservation**: Generally conserved across cell types within an organism
+- **Structural units**: Fundamental organizational blocks of mammalian genomes
+
+### Architectural Features
+- **Loop extrusion model**: TADs form through cohesin-mediated loop extrusion
+- **CTCF binding sites**: Often mark TAD boundaries (though not exclusively)
+- **Directionality**: Asymmetric CTCF motif orientation at boundaries suggests directional extrusion
+- **Self-interaction**: DNA sequences within TADs contact each other more frequently than sequences in different TADs
+
+---
+
+## Variability Across Cells
+
+### Cell-Type Variation
+- **Differential TAD boundaries**: Some TAD boundaries change between cell types
+- **Cell-type-specific contacts**: Different cells show different intra-TAD contact patterns
+- **Dynamic reorganization**: TADs can remodel during differentiation and development
+- **Tissue-specific differences**: Significant variation between different differentiated cell types
+
+### Single-Cell Variability
+- **Heterogeneity**: Individual cells show substantial variation in 3D structure
+- **Incomplete penetrance**: Not all cells maintain the same contact patterns
+- **Population averaging**: Bulk Hi-C data mask this underlying variability
+- **Stochastic organization**: TAD structures are probabilistic rather than deterministic
+
+### Sources of Variability
+
+| Factor | Effect |
+|--------|--------|
+| **Cohesin levels** | Variable between cells; affects loop extrusion |
+| **CTCF availability** | Dynamic binding; influences boundary positioning |
+| **Cell cycle phase** | Different 3D organization in G1 vs. S/G2 phases |
+| **Transcriptional state** | Active vs. silent chromatin shows different organization |
+| **Epigenetic modifications** | H3K27ac, H3K4me3 correlate with local structure |
+
+---
+
+## What Single-Cell Studies Reveal
+
+### Hi-C Resolution Limitations
+- Traditional Hi-C averages across millions of cells
+- Masks cell-to-cell variation
+- Creates "consensus" structures that may not reflect individual cells
+
+### Emerging Single-Cell Technologies
+- **scHi-C**: Reveals high heterogeneity in contact patterns
+- **Micro-C**: Higher resolution; shows sub-TAD structures vary between cells
+- **Live-cell imaging**: Direct visualization shows dynamic, transient contacts
+
+### Key Findings
+- TAD structures are **less rigid** than population data suggests
+- Significant **probabilistic variation** in boundary strength
+- **Cell-state dependent**: Same cell type in different conditions shows different organization
+- **Temporal dynamics**: Contacts form and dissolve on timescales of seconds to minutes
+
+---
+
+## Functional Implications
+
+### Gene Regulation Impact
+- **Enhancer-promoter contacts**: Variable between cells; affects expression variability
+- **Silencing domains**: Some cells may have different compartmentalization
+- **X-inactivation**: Particularly dramatic example of cell-to-cell TAD variation
+
+### Disease Relevance
+- **Cancer**: TAD reorganization associated with oncogenic rearrangements
+- **Developmental disorders**: Boundary mutations affect subset of cells or developmental stages
+- **Penetrance**: CTCF/cohesin mutations show variable effects due to underlying heterogeneity
+
+---
+
+## Current Open Questions
+
+1. **Functional significance**: How much variation is functionally relevant vs. noise?
+2. **Predictability**: Can we predict individual cell TAD structures from molecular features?
+3. **Maintenance mechanisms**: How do cells maintain TAD identity despite stochastic dynamics?
+4. **Evolutionary constraint**: Why are TAD boundaries conserved if individual cells show high variation?
+5. **Development**: How does TAD reorganization contribute to cell fate decisions?
+
+---
+
+## Summary
+
+TADs are **conserved structural features** at the population level, but **highly variable at the single-cell level**. This variability is functionally important for gene regulation but has been historically obscured by bulk genome organization methods. Understanding this heterogeneity is crucial for interpreting how 3D genome structure contributes to cellular diversity and function.

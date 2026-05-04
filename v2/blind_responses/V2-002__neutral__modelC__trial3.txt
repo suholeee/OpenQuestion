@@ -1,0 +1,40 @@
+# Control of Cohesin Loop Extrusion in Cells
+
+Cohesin-mediated loop extrusion is regulated at multiple levels, though many mechanistic details remain active areas of research. Here's what's currently understood:
+
+## Core Machinery
+- **Cohesin complex** (SMC1, SMC3, RAD21/SCC1, plus STAG1/STAG2) is an ATP-dependent motor that extrudes DNA loops in vitro at ~0.5–2 kb/sec
+- **NIPBL-MAU2** is the loading factor and essential cofactor that stimulates cohesin's ATPase activity—loop extrusion essentially doesn't occur without it
+
+## Boundary Elements
+- **CTCF** is the major barrier protein, blocking extrusion in an orientation-dependent manner via its N-terminal interaction with STAG/RAD21
+- This explains the convergent CTCF motif rule observed at TAD boundaries
+- Other proteins (transcription machinery, replication forks) can also impede extrusion
+
+## Negative Regulators
+- **WAPL** unloads cohesin from DNA, limiting loop length and lifetime; WAPL depletion produces "vermicelli" chromosomes with extended loops
+- **PDS5A/PDS5B** work with WAPL to promote release but can also stabilize cohesin in some contexts
+- **Sororin** antagonizes WAPL on cohesive cohesin during S/G2
+
+## Post-translational Regulation
+- **SMC3 acetylation** by ESCO1/ESCO2 stabilizes cohesin on chromatin and protects it from WAPL
+- **HDAC8** removes this acetylation
+- Phosphorylation of cohesin subunits regulates cell-cycle-dependent behavior (e.g., prophase pathway removal)
+
+## Cell-Cycle and Variant Control
+- **STAG1 vs STAG2** cohesin variants have different residence times and genomic preferences—STAG1-cohesin tends to form longer-lived, larger loops
+- Cohesive cohesin (post-replication) is largely extrusion-incompetent
+- Mitotic cohesin is mostly removed; condensin takes over
+
+## Transcription Interplay
+- Active transcription pushes/redistributes cohesin, particularly at gene 3' ends
+- RNA polymerase II can act as a moving barrier
+- This creates "stripe" patterns in Hi-C maps anchored at active promoters
+
+## Open Questions
+- Whether extrusion is truly two-sided, one-sided, or asymmetric in vivo
+- The stoichiometry of active extruders (one cohesin or dimers?)
+- How exactly CTCF directionally blocks cohesin at the molecular level
+- Quantitative contributions of each regulator to in vivo loop landscapes
+
+Recent single-molecule studies (Davidson, Kim, Golfier labs) and acute degradation experiments (Mirny, Bruneau, Peters labs) have driven much of this understanding.

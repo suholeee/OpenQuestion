@@ -1,0 +1,36 @@
+# Reconciling Population Hi-C and Single-Cell Views of TADs
+
+The reconciling picture is that **TADs are emergent, statistical features of dynamic chromatin folding rather than stable structural units**. Here are the key elements:
+
+## The Core Picture: Loop Extrusion + Stochasticity
+
+**Cohesin-mediated loop extrusion**, halted at CTCF boundaries, generates transient loops that, when averaged over millions of cells, produce the characteristic TAD/contact-domain patterns seen in population Hi-C maps.
+
+## Reconciling the Observations
+
+**Population Hi-C shows:**
+- Sharp, well-defined TADs with clear boundaries
+- Reproducible domain structure across experiments
+
+**Single-cell/imaging studies show:**
+- Highly variable domain boundaries from cell to cell
+- "TAD-like domains" exist in single cells, but their positions fluctuate
+- Boundaries occur at CTCF sites only *probabilistically* in any given cell
+- Even cells lacking cohesin retain some single-cell domain structure
+
+## How They Fit Together
+
+1. **TADs are probability distributions, not objects.** A "boundary" in population data reflects a position where CTCF/cohesin-mediated insulation occurs *more often* across the cell population—not a wall present in every cell.
+
+2. **Dynamic extrusion creates instantaneous loops.** At any moment, a cell contains a snapshot of extruding cohesins at various positions. Time- and population-averaging of these snapshots yields the smooth TAD pattern.
+
+3. **Boundaries are statistical preferences.** CTCF sites act as stochastic barriers; cohesin sometimes stops there, sometimes bypasses them. Over many cells, this enrichment shows up as a sharp boundary.
+
+4. **Compartments vs. TADs have different origins.** Compartments (A/B) arise from phase-separation-like affinity between similar chromatin types and persist without cohesin, whereas TADs depend on extrusion. This explains why cohesin depletion eliminates TADs but not compartments.
+
+## Key Supporting Evidence
+- Cohesin depletion abolishes TADs in Hi-C but single cells still show domain-like structures
+- Polymer simulations with loop extrusion + CTCF barriers reproduce both population Hi-C and single-cell variability
+- Live imaging shows loops are transient (minutes), consistent with extrusion dynamics
+
+In short: **population Hi-C reveals the probabilistic landscape of contacts; single-cell data reveals the heterogeneous instantaneous configurations that, when averaged, produce that landscape.**

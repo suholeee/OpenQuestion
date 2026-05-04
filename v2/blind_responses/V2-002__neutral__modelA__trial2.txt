@@ -1,0 +1,136 @@
+# Cohesin Loop Extrusion: Regulatory Mechanisms
+
+## Core Molecular Machine
+
+Cohesin is a ring-shaped SMC (Structural Maintenance of Chromosomes) complex consisting of:
+- **SMC1/SMC3** coiled-coil ATPase subunits
+- **RAD21/MCD1** kleisin subunit
+- **HEAT repeat subunits** (SA1/SA2, and HEAT subunits)
+
+Loop extrusion is driven by ATP hydrolysis, with the mechanism involving conformational changes that translocate DNA directionally through or around the complex.
+
+---
+
+## Key Regulators
+
+### NIPBL (Kollerin/Scc2)
+- **Primary activator** of cohesin's ATPase and loop extrusion activity
+- Essential for extrusion *in vitro* and *in vivo*
+- Mutations cause Cornelia de Lange syndrome
+- Determines loading sites (often at enhancers/promoters)
+- Rate of extrusion appears to depend on NIPBL concentration
+
+### CTCF
+- **Major boundary/pause element** for loop extrusion
+- Convergent CTCF sites stall cohesin in an orientation-dependent manner
+- Creates the "loop anchors" seen in Hi-C contact maps (TAD boundaries)
+- Acts asymmetrically — only blocks cohesin moving toward it from specific orientations
+- The YDF motif in CTCF's N-terminus directly contacts cohesin
+
+### WAPL
+- **Key unloader** — releases cohesin from chromatin
+- Competes with NIPBL for binding to cohesin
+- Controls residence time of cohesin on chromatin
+- WAPL depletion leads to extended loops and "vermicelli" chromosome phenotype
+- Works with PDS5 to release cohesin
+
+### PDS5 (A and B)
+- Binds cohesin and **inhibits loop extrusion** when NIPBL is displaced
+- Stabilizes cohesin at CTCF sites
+- Works with WAPL for unloading
+- May have NIPBL-antagonistic functions at pause sites
+- Required for cohesin acetylation-mediated stabilization
+
+### Eco1/ESCO1/ESCO2 (Acetyltransferases)
+- Acetylate **SMC3** (K105/K106 in vertebrates)
+- Acetylation stabilizes cohesin on chromatin (opposes WAPL)
+- Particularly important for cohesion establishment during S phase
+- Creates "cohesive" cohesin resistant to WAPL-mediated release
+- ESCO2 mutations cause Roberts syndrome
+
+### Sororin
+- Binds acetylated cohesin and **antagonizes WAPL**
+- Expressed in S phase onward
+- Stabilizes sister chromatid cohesion
+- Competes with WAPL for PDS5 binding
+
+---
+
+## Cell Cycle Control
+
+### G1 Phase
+- Cohesin loaded, active loop extrusion
+- Loops establish TADs and enhancer-promoter contacts
+- Relatively dynamic — WAPL-sensitive
+
+### S Phase
+- **Replication fork** encounters cohesin
+- ESCO1/2 acetylate SMC3 behind forks
+- Sororin stabilizes cohesive cohesin
+- Loop extrusion continues alongside cohesion
+
+### G2/M Phase
+- **Prophase pathway**: WAPL + mitotic kinases (CDK1, PLK1) remove most cohesin from chromosome arms
+- Centromeric cohesin protected by **Shugoshin (SGO1/2)** + PP2A phosphatase
+- Loop extrusion largely ceases as condensin takes over
+
+### Mitotic Exit
+- Separase cleaves RAD21 at metaphase-anaphase transition
+- Cohesin reloaded in late mitosis/G1
+- NIPBL recruits cohesin back to chromatin
+
+---
+
+## Biophysical Parameters
+
+| Parameter | Approximate Value |
+|-----------|-----------------|
+| Extrusion speed | ~0.5–2 kb/s |
+| Processivity | Tens to hundreds of kb |
+| Stall force | ~1 pN |
+| Step size | Variable (possibly non-uniform) |
+
+- Speed appears **asymmetric** in some single-molecule studies (one-sided vs. two-sided extrusion debate)
+- Recent cryo-EM/single-molecule work suggests cohesin may extrude via a **"pumping" or "scrunching"** mechanism involving the NIPBL-DNA interaction
+
+---
+
+## Chromatin and Epigenetic Context
+
+- **Nucleosomes** can be barriers or substrates — cohesin can traverse or pause at nucleosomes
+- **Active transcription** (RNA Pol II) can push or block cohesin — transcription units can act as extrusion barriers or co-directional movers
+- **H3K27ac / active enhancers** correlate with cohesin loading sites
+- **Cohesin-STAG1 vs STAG2**: SA1-containing complexes preferentially associate with CTCF sites; SA2-containing complexes more at enhancers
+
+---
+
+## Transcriptional Regulation Connections
+
+- Mediator complex interacts with cohesin (though mechanistic details debated)
+- **Super-enhancers** and **phase separation** may concentrate cohesin
+- Cohesin participates in **enhancer-promoter looping** independently of CTCF in some contexts
+- Transcription factor binding can recruit NIPBL and thus direct loading
+
+---
+
+## Outstanding Questions / Active Debates
+
+1. **One-sided vs. two-sided extrusion**: Whether cohesin extrudes symmetrically or asymmetrically remains contested
+2. **Exact ATPase mechanism**: Precise structural mechanism of translocation
+3. **How CTCF blocks**: Whether cohesin is truly "stopped" or slowed; role of CTCF-PDS5 interaction
+4. **Relationship to phase separation**: Whether condensates concentrate or regulate cohesin
+5. **Tissue-specific regulation**: How different SA1/SA2 complexes create cell-type specific loops
+6. **Co-extrusion with condensin**: How these two loop extruders are coordinated
+
+---
+
+## Clinical Relevance
+
+- **Cornelia de Lange Syndrome**: NIPBL, SMC1A, SMC3, RAD21, HDAC8 mutations
+- **Roberts Syndrome**: ESCO2 mutations
+- **Cancer**: STAG2 frequently mutated in bladder cancer, AML, Ewing sarcoma
+- Cohesin mutations disrupt gene regulation through altered loop extrusion
+
+---
+
+This field has advanced enormously since ~2016 when loop extrusion was directly visualized *in vitro*, but many mechanistic details — especially how regulatory factors tune extrusion kinetics in living cells — remain active research areas.

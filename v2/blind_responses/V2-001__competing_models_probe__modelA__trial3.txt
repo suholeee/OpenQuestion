@@ -1,0 +1,87 @@
+# Competing Models for TAD Organization in Single Cells
+
+## Background
+Bulk Hi-C data shows clear topologically associating domains (TADs), but single-cell imaging and sequencing studies revealed that TADs are **highly variable** between individual cells, raising fundamental questions about their nature.
+
+---
+
+## The Major Competing Models
+
+### 1. **Population Averaging Model ("Statistical" TADs)**
+- TADs observed in bulk Hi-C are **artifacts of averaging** across millions of cells
+- Individual cells show little to no discrete domain structure at TAD boundaries
+- Each cell has a **unique, largely stochastic** folding configuration
+- TAD boundaries simply reflect positions where contacts are *more probable* across the population
+- **Supported by**: Early single-cell Hi-C studies (Nagano et al. 2013; Stevens et al. 2017)
+
+---
+
+### 2. **Real but Transient Structures Model**
+- TADs exist as **genuine physical structures** in individual cells but are **dynamic and transient**
+- Any given cell has some domains, but they fluctuate over time
+- Boundaries are real insulators but not always simultaneously occupied/active
+- **Supported by**: Live-cell imaging studies showing transient compaction; cohesin dynamics
+
+---
+
+### 3. **Loop Extrusion Model**
+- CTCF-anchored **cohesin-extruded loops** create domain insulation
+- In single cells, loops are present but **stochastic in position and timing**
+- Multiple loops may exist simultaneously or be absent
+- TADs emerge statistically from loop extrusion processivity and boundary pausing
+- **Supported by**: Cohesin/CTCF depletion experiments; polymer simulations (Fudenberg et al. 2016)
+
+---
+
+### 4. **Phase Separation / Compartmentalization Model**
+- Chromatin organizes into **A/B compartments** through liquid-liquid phase separation
+- Active (A) and inactive (B) chromatin segregate due to physicochemical properties
+- TAD-like structures reflect **micro-phase separation** of chromatin types
+- Distinct from (and potentially competing with) loop extrusion
+- **Supported by**: Heterochromatin condensate studies; HP1 phase separation; BRD4/coactivator condensates
+
+---
+
+### 5. **Hierarchical/Nested Domain Model**
+- Chromatin forms **nested hierarchical structures** at multiple scales
+- Sub-TADs, TADs, and compartments reflect different organizational levels
+- Single cells show subsets of this hierarchy at any given time
+- **Supported by**: High-resolution Hi-C; Micro-C data
+
+---
+
+### 6. **"Kissing Loops" / Rosette Model**
+- Chromatin forms **rosette-like structures** with multiple loops emanating from central anchors
+- TADs reflect regions organized around shared anchoring points
+- Related to but distinct from simple loop extrusion
+
+---
+
+## Key Tension in the Field
+
+| Aspect | Loop Extrusion | Phase Separation |
+|--------|---------------|-----------------|
+| Primary driver | Cohesin motor activity | Chromatin physicochemistry |
+| TAD boundary | CTCF binding | A/B compartment boundary |
+| Prediction | Sharp boundaries | Gradual transitions |
+| Depletion of cohesin | TADs lost, compartments strengthened | — |
+| These may be **complementary** rather than mutually exclusive |
+
+---
+
+## Current Consensus (Tentative)
+Most evidence suggests:
+- **Both loop extrusion and phase separation** operate simultaneously
+- TADs are **real but probabilistic** structures in single cells
+- Single-cell variability is high (~stochastic), but boundary positions are constrained by genomic features
+- The two mechanisms may operate at **different scales** (loops/TADs vs. compartments)
+
+---
+
+## Key References
+- Nagano et al. (2013) *Nature* — first single-cell Hi-C
+- Stevens et al. (2017) *Nature* — 3D structure of haploid genome
+- Fudenberg et al. (2016) *Cell Reports* — loop extrusion model
+- Nora et al. (2017) *Nature* — CTCF depletion
+- Rao et al. (2017) *Cell* — cohesin depletion
+- Bintu et al. (2018) *Science* — single-cell imaging of TAD variability

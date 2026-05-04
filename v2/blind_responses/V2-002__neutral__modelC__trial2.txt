@@ -1,0 +1,40 @@
+# What Controls Cohesin Loop Extrusion in Cells
+
+Cohesin-mediated loop extrusion is regulated at multiple levels. Here's what we currently understand:
+
+## Core Machinery
+- **Cohesin complex** (SMC1, SMC3, RAD21/SCC1, STAG1/2) is the motor that extrudes loops using ATP hydrolysis
+- **NIPBL-MAU2** is the essential loading factor and processivity activator — without NIPBL, cohesin cannot extrude loops in vitro
+- Single-molecule experiments (Davidson et al., Kim et al., 2019) confirmed cohesin extrudes loops asymmetrically and then symmetrically
+
+## Boundary Elements
+- **CTCF** halts extruding cohesin in an orientation-dependent manner, creating TAD boundaries. CTCF's N-terminal YDF motif interacts with STAG/SA to block cohesin
+- Convergent CTCF motifs produce stable loops; divergent sites do not
+- Other proteins (MCM complexes, RNA polymerase, replication forks) can also act as barriers
+
+## Residence Time Regulators
+- **WAPL** unloads cohesin from chromatin, limiting loop size. WAPL depletion creates "vermicelli" chromosomes with extended loops
+- **PDS5A/B** work with WAPL to promote release; they also stabilize cohesin in some contexts
+- **ESCO1/2** acetylate SMC3, and **Sororin** antagonizes WAPL on cohesive (post-replication) cohesin
+- The balance of NIPBL vs. PDS5 binding may switch cohesin between extruding and stable states
+
+## Cohesin Variants with Different Behaviors
+- **STAG1-cohesin** vs **STAG2-cohesin** have different residence times and genomic distributions
+- **STAG2-cohesin** is more associated with active extrusion at CTCF sites
+- **STAG1-cohesin** tends to form longer-lived loops
+
+## Cell Cycle and Post-translational Control
+- Loop extrusion is largely a G1/interphase activity for the "extrusive" cohesin pool
+- Mitotic phosphorylation and condensin take over in mitosis
+- SMC3 acetylation locks cohesin into cohesive mode
+
+## Transcription and Chromatin
+- Active transcription pushes cohesin along DNA, repositioning it
+- Cohesin tends to accumulate at promoters and is influenced by nucleosomes (though it can extrude through them)
+
+## Open Questions
+- Whether cohesin extrudes as a monomer or dimer in vivo
+- How DNA passes through the ring during extrusion (the "DNA-pumping" vs "scrunching" models)
+- How extrusion is coordinated with replication and the role of cohesin at enhancer-promoter contacts
+
+Key reviews: Davidson & Peters (2021, *Nat Rev Mol Cell Biol*); Yatskevich et al. (2019); recent work from the Dekker, Mirny, and Peters labs.

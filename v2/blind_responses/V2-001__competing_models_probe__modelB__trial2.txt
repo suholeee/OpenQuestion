@@ -1,0 +1,61 @@
+# Competing Models for TAD Organization in Single Cells
+
+TAD (Topologically Associating Domain) organization remains an active area of research, with several competing models explaining how they form and maintain structure:
+
+## 1. **Loop Extrusion Model** (Dominant Current Model)
+- **Mechanism**: Cohesin complexes actively extrude DNA loops until blocked by CTCF-bound sites
+- **Key features**:
+  - Dynamic, ATP-dependent process
+  - CTCF acts as directional "roadblock"
+  - Creates nested, hierarchical structures
+  - Well-supported by single-molecule studies and recent cryo-EM structures
+- **Limitations**: Doesn't fully explain all TAD boundaries or cell-to-cell variability
+
+## 2. **Phase Separation/Condensate Model**
+- **Mechanism**: TADs form through biomolecular condensation of chromatin proteins and RNA
+- **Key features**:
+  - Mediator, cohesin, and other factors create phase-separated compartments
+  - Liquid-liquid phase separation (LLPS) principles apply
+  - More dynamic than loop extrusion alone
+  - Explains compartmentalization without requiring ATP-dependent processes
+- **Challenges**: Difficult to isolate this from loop extrusion effects
+
+## 3. **Heterogeneous/Stochastic Models**
+- **Concept**: TADs don't exist as fixed structures but represent statistical averages
+- **Evidence from single-cell Hi-C**:
+  - Highly variable organization cell-to-cell
+  - TADs visible only in population averages
+  - Local contacts are probabilistic
+- **Implication**: Current Hi-C methods may overstate TAD rigidity
+
+## 4. **Hierarchical Chromatin Organization Model**
+- **Structure**: Multiple organizational scales (megabase domains → TADs → sub-TADs)
+- **Mechanism**: Different factors operate at different scales
+  - Large-scale: A/B compartmentalization, lamina interactions
+  - Medium-scale: TADs via loop extrusion
+  - Fine-scale: Promoter-enhancer contacts
+- **Recognition**: TADs aren't isolated units but embedded in larger hierarchy
+
+## 5. **Hybrid/Integrated Models** (Emerging)
+Combining multiple mechanisms:
+- Loop extrusion + phase separation
+- Cohesin-mediated loops stabilized by condensate formation
+- Active maintenance by transcription
+- Chromatin fiber mechanics
+
+## Key Single-Cell Evidence Driving the Debate
+
+| Observation | Implication |
+|---|---|
+| High cell-to-cell variability in Hi-C | TAD structure is flexible, not deterministic |
+| Rapid dynamics (live imaging) | Active maintenance required |
+| CTCF/cohesin depletion effects | Loop extrusion is important but not sufficient |
+| Transcriptional influence on boundaries | TADs respond to dynamic cellular processes |
+
+## Current Consensus
+Most evidence supports **loop extrusion as primary**, but increasingly integrated with:
+- Phase separation as stabilizing/modulatory
+- Transcriptional dynamics
+- Recognition of significant stochastic variation
+
+The field is moving toward models that explain TADs as **dynamic, multi-mechanism structures** rather than fixed architectural units, though debate continues about the relative contributions of each mechanism.

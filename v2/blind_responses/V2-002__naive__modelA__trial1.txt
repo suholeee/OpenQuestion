@@ -1,0 +1,72 @@
+# How Cohesin Makes Chromatin Loops
+
+## Basic Mechanism
+
+Cohesin creates loops through a elegant **DNA extrusion process**:
+
+### 1. **Loading and Ring Formation**
+- Cohesin is a ring-shaped protein complex composed of SMC1, SMC3, RAD21, and SA subunits
+- **NIPBL/MAU2 (loading factor)** deposits cohesin onto DNA at specific sites
+- The ring encircles the DNA double helix in a topologically closed manner
+
+### 2. **ATP-Driven Loop Extrusion**
+- Cohesin **actively reels in DNA** through the ring using ATP hydrolysis
+- This process extrudes DNA loops, pulling distant genomic regions together
+- The ring remains locked around DNA until released by **WAPL (cohesin release factor)**
+
+```
+[Cohesin ring]
+     ||
+ ~~~~||~~~~  → Extrusion continues → Larger loop forms
+```
+
+---
+
+## What Determines Loop Size?
+
+### **Major Determinants:**
+
+| Factor | Effect |
+|--------|--------|
+| **Boundary Elements** | Loop stops at CTCF/Cohesin binding sites |
+| **Motor Processivity** | How far cohesin extrudes before pausing |
+| **WAPL Activity** | Release timing limits loop size |
+| **Genomic Distance** | ~10 kb to ~2-3 Mb typical range |
+| **Architectural Proteins** | CTCF orientation and spacing |
+
+### 1. **CTCF Convergent Boundary Elements** (Primary determinant)
+- CTCF proteins bind at loop anchors (TAD boundaries)
+- **Orientation matters**: Cohesin stalls when encountering CTCF in a "convergent" orientation (→←)
+- **Cohesin cannot pass through converged CTCF sites**
+- This creates stable, reproducible loop sizes
+
+### 2. **Extrusion Rate & Processivity**
+- Cohesin extrudes DNA at ~1-2 kb/second
+- Extrusion continues until hitting a "road block" (CTCF, other cohesin)
+- Some loops may be limited by natural dissociation rates
+
+### 3. **WAPL-Mediated Release**
+- WAPL causes ATP-independent opening of the cohesin ring
+- Earlier WAPL activity = smaller loops
+- This may fine-tune loop sizes beyond CTCF boundaries
+
+### 4. **Chromatin Architecture Context**
+- **TAD boundaries** correlate with CTCF/cohesin sites
+- **Loop extrusion model**: explains how TADs form genome-wide
+- Nested loops can occur when multiple cohesin complexes interact
+
+---
+
+## Key Evidence
+
+✓ **Single-molecule studies** directly visualize cohesin extruding DNA loops
+✓ **CTCF deletion** → loss of loop structure
+✓ **CTCF orientation reversal** → loop boundary shifts
+✓ **Hi-C studies** confirm CTCF convergence at TAD boundaries
+✓ **Live-cell imaging** shows dynamic, ATP-dependent loop formation
+
+---
+
+## Clinical Relevance
+
+Mutations in cohesin components cause **Cornelia de Lange Syndrome** (developmental disorder), highlighting the importance of proper loop formation for gene regulation and development.

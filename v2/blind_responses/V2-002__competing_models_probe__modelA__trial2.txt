@@ -1,0 +1,44 @@
+# Competing Models for Cohesin Loop Length Limits
+
+There are several competing mechanistic models for what constrains the maximum size of DNA loops formed by cohesin in vivo:
+
+## 1. **DNA Catenation Model**
+- **Mechanism**: Loop extrusion is limited when the extruding loop becomes so large that it would introduce topological constraints (catenated DNA molecules)
+- **Key idea**: The DNA duplex makes ~1 turn per 10.5 bp, so very large loops would create unresolvable entanglement without topoisomerase activity
+- **Support**: Consistent with observations that topoisomerase II activity influences loop sizes
+- **Limitation**: Doesn't fully explain why much smaller loops are typically observed (~50-200 kb) than theoretical maximum
+
+## 2. **Nucleosome Stalling Model**
+- **Mechanism**: Cohesin encounters nucleosomes as physical barriers during loop extrusion and cannot easily translocate through them
+- **Support**: Nucleosome positioning correlates with TAD boundaries; cohesin accumulates at nucleosome-rich regions
+- **Limitation**: Doesn't account for some observations of large loops in nucleosome-depleted regions
+
+## 3. **Protein Collision/Motor Protein Model**
+- **Mechanism**: Loop extrusion stalls when the cohesin complex encounters other DNA-bound proteins or collides with another cohesin complex
+- **Support**: Explains symmetric TAD structures; multiple cohesin complexes can generate nested loops
+- **Evidence**: ChIP-seq shows cohesin enrichment at specific genomic sites (CTCF binding sites)
+
+## 4. **Autonomous DNA Loop (ADL) Extrusion Model**
+- **Mechanism**: Cohesin extrudes DNA until reaching specific "boundary" sequences or architectural proteins (especially CTCF)
+- **Key feature**: CTCF binding sites often appear at TAD boundaries with a directional orientation
+- **Support**: CTCF depletion increases loop sizes; orientation of CTCF sites matters
+- **Refinement**: Active extrusion may stop at appropriately-oriented CTCF sites in a loop formation mechanism
+
+## 5. **Dissociation/Ring Opening Model**
+- **Mechanism**: Loop size is limited by the intrinsic lifetime of cohesin complexes on DNA rather than active termination
+- **Implication**: Larger loops are simply less stable before the complex dissociates or releases its grip
+- **Support**: Cohesin is a dynamic protein complex with regulated loading and unloading
+- **Limitation**: Alone doesn't explain the sharp boundaries observed at TAD edges
+
+## 6. **DNA Compaction/Accessibility Model**
+- **Mechanism**: As loops grow larger, the DNA within the loop becomes increasingly difficult to access or is sequestered in higher-order chromatin structure, impeding further extrusion
+- **Limitation**: Less directly supported by current data
+
+## Current Consensus
+
+The most widely accepted model integrates elements of **models 3 and 4**:
+- **CTCF-mediated boundary formation** with directional specificity is a primary determinant
+- **Cohesin collision** with other protein complexes or nascent cohesin dimers contributes
+- Some loop termination may be stochastic (dissociation) rather than deterministic
+
+However, **no single model fully explains all observations**, and the answer likely involves **multiple reinforcing mechanisms** that vary across genomic contexts and cell types.

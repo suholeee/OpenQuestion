@@ -1,0 +1,47 @@
+# Chromatin Movement in the Nucleus
+
+Chromatin exhibits dynamic, constrained motion through several mechanisms:
+
+## Types of Movement
+
+### **1. Confined Diffusion**
+- Chromatin shows **random walk behavior** but within limits
+- Movement is restricted by:
+  - Polymer entanglement
+  - Nuclear architecture constraints
+  - Nuclear envelope boundaries
+- Typically moves 0.1-1 μm per second
+
+### **2. Active Transport**
+- **Motor proteins** (myosin, kinesins) can pull on chromatin
+- Driven by ATP hydrolysis
+- Enables large-scale repositioning
+
+### **3. Spontaneous Fluctuations**
+- Thermal energy drives small-scale undulations
+- "Breathing" of chromatin fiber
+- Occurs on millisecond timescales
+
+## Key Constraints
+
+| Factor | Effect |
+|--------|--------|
+| **Nuclear viscosity** | Dramatically slows movement |
+| **Chromatin density** | Creates physical crowding |
+| **Tethering points** | Anchors to nuclear structures |
+| **DNA entanglement** | Creates topological barriers |
+
+## Functional Outcomes
+
+- **Gene searching**: DNA-binding proteins find targets through facilitated diffusion
+- **Spatial organization**: Active segregation into nuclear domains (compartments A/B)
+- **Accessibility**: Exposes/hides genomic regions for transcription and replication
+
+## Evidence Sources
+
+Movement is observed through:
+- **FRAP** (Fluorescence Recovery After Photobleaching)
+- **Single particle tracking** of labeled chromatin
+- **Live-cell imaging**
+
+This dynamic behavior is essential for proper gene regulation and chromosome function.

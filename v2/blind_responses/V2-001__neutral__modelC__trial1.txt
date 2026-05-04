@@ -1,0 +1,113 @@
+# TAD Organization and Variability Across Cells
+
+## Basic TAD Properties
+
+**Topologically Associating Domains (TADs)** are genomic regions (~100 kb – 2 Mb in mammals) within which chromatin contacts occur more frequently than between domains. They were initially described as conserved, stable structural units of genome organization.
+
+---
+
+## Conservation and Stability
+
+### Evidence for Conservation
+- TAD boundaries are **conserved across cell types** (~70-80% overlap between different cell lines)
+- Boundaries are enriched for **CTCF binding sites**, cohesin, housekeeping genes, and tRNA genes
+- TAD positions are partially conserved **across species** (mouse/human ~50-70%)
+- Boundary insulation correlates with specific **epigenetic marks** (H3K4me3, DNase I hypersensitivity)
+
+---
+
+## Single-Cell Studies Reveal Substantial Variability
+
+### Key Finding: TADs are Highly Variable at Single-Cell Level
+Imaging and single-cell Hi-C studies (Finn et al. 2019; Bintu et al. 2018; Tan et al. 2018) showed:
+
+- **TADs are largely absent or highly variable** in individual cells
+- Population-average Hi-C maps represent an **ensemble average** of heterogeneous structures
+- In any given cell, specific TAD-like domains may or may not be present at expected locations
+- Single cells show **more discrete, compartment-like** folding rather than smooth TAD boundaries
+
+### Bintu et al. (2018) — Chromatin Tracing
+- Used multiplexed FISH to trace chromatin in single cells
+- Found that domains resembling TADs exist in individual cells but are **variable in position and structure**
+- Cells showed **heterogeneous folding states** that averaged into TAD patterns
+
+### Tan et al. (2018) — Single-Cell Hi-C
+- Confirmed that individual chromosomes show highly variable contact patterns
+- TAD-like structures present but **stochastic** — not reproducible cell to cell
+
+---
+
+## Cell-Type-Specific TADs
+
+Despite variability, some TADs are **cell-type specific**:
+
+| Feature | Constitutive TADs | Cell-Type-Specific TADs |
+|---------|------------------|------------------------|
+| Boundary strength | Strong | Moderate |
+| CTCF binding | Strong, conserved | Variable |
+| Association | Housekeeping genes | Developmental/tissue-specific genes |
+| Stability | High | Low |
+
+---
+
+## Mechanisms of TAD Formation
+
+### Loop Extrusion Model
+- **Cohesin** extrudes chromatin loops
+- **CTCF** acts as a directional barrier (convergent orientation preferred)
+- TADs form as a consequence of loop extrusion being stopped at CTCF-bound boundaries
+- Explains both TAD formation and their stochastic nature
+
+### Phase Separation / Compartmentalization
+- A/B compartments (active/inactive) may reinforce or compete with loop-extrusion-based TADs
+- Heterochromatin-mediated phase separation contributes to domain organization
+
+---
+
+## Variability Across Biological Contexts
+
+### Cell Cycle
+- TADs are **largely dissolved during mitosis** (prophase–metaphase)
+- Reform during **G1 phase** after mitotic exit
+- Cohesin loading/unloading drives this dynamic behavior
+
+### Differentiation
+- TAD reorganization accompanies **cell fate transitions**
+- Some boundaries are gained/lost during differentiation (e.g., pluripotency → lineage commitment)
+- Sub-TAD loops (enhancer–promoter) change more dynamically than TAD boundaries themselves
+
+### Disease States
+- CTCF site mutations can cause **TAD boundary disruption** → ectopic enhancer-gene contacts
+- Examples: cancers, developmental disorders (e.g., limb malformations from boundary deletions — Lupianez et al. 2015)
+
+---
+
+## Quantifying Variability
+
+### Population vs. Single-Cell
+```
+Population Hi-C → smooth TAD pattern (ensemble average)
+Single-cell Hi-C → stochastic, variable domain structures
+```
+
+### Sources of Variability
+1. **Stochastic cohesin positioning**
+2. **Transcriptional activity** (active transcription can disrupt local structure)
+3. **Replication timing differences**
+4. **Allelic differences** (maternal vs. paternal chromosomes differ)
+5. **Cell cycle stage**
+
+---
+
+## Key Open Questions
+
+- What fraction of TAD variability is **functional** vs. tolerated noise?
+- How do **enhancer-promoter contacts** within TADs vary and what are the gene expression consequences?
+- Are there **cell-to-cell differences in gene expression** that correlate with TAD state variability?
+- How do **phase separation and loop extrusion** interact to produce observed TAD structures?
+
+---
+
+## Summary
+
+> TADs represent **statistical tendencies** in chromatin organization visible in population-averaged data. At the single-cell level, they are **highly variable and stochastic**, yet boundary positions and general domain structures are partially conserved across cell types and species. The interplay of **CTCF/cohesin-mediated loop extrusion** and **compartmentalization** generates these patterns, with important consequences for gene regulation in development and disease.

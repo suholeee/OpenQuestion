@@ -1,0 +1,42 @@
+# TADs: Topologically Associating Domains
+
+**TADs (Topologically Associating Domains)** are self-interacting regions of the genome where DNA sequences physically contact each other more frequently than they contact sequences outside the domain. They're a fundamental unit of 3D genome organization.
+
+## Key Features
+
+- **Size**: Typically 100 kb to 1 Mb in mammals
+- **Conservation**: Largely preserved across cell types and even between species
+- **Boundaries**: Sharp transitions where contact frequency drops significantly
+
+## How They Work
+
+### 1. Loop Extrusion Mechanism
+The leading model for TAD formation:
+- **Cohesin** (a ring-shaped protein complex) loads onto DNA and actively extrudes a loop, pulling DNA through itself
+- Extrusion continues until cohesin encounters a barrier
+- This dynamically organizes chromatin into looped structures
+
+### 2. CTCF as the Boundary Element
+- **CTCF** (CCCTC-binding factor) is a DNA-binding protein that marks TAD boundaries
+- CTCF binding sites have directional orientation
+- Cohesin halts when it hits two **convergent** CTCF sites (pointing toward each other)
+- This creates stable loop anchors defining TAD borders
+
+### 3. Functional Consequences
+- **Gene regulation**: Enhancers typically only activate promoters within the same TAD
+- **Insulation**: Boundaries prevent inappropriate enhancer-promoter contacts between neighboring domains
+- **Co-regulation**: Genes within a TAD often share regulatory programs
+
+## How They're Detected
+
+- **Hi-C** and related chromosome conformation capture techniques map genome-wide DNA contacts
+- TADs appear as triangular blocks of high contact frequency along the diagonal of Hi-C heatmaps
+
+## Clinical Relevance
+
+Disruption of TAD boundaries can cause disease by allowing aberrant enhancer-promoter interactions:
+- **Limb malformations** (e.g., disrupted boundaries near *EPHA4*)
+- **Cancer**: Boundary loss can activate oncogenes (e.g., *TAL1*, *LMO2*)
+- **Developmental disorders** from structural variants spanning boundaries
+
+TADs essentially provide the "neighborhoods" of the genome, ensuring that regulatory elements interact with the right genes at the right time.

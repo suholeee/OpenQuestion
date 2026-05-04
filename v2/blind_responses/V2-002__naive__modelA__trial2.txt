@@ -1,0 +1,57 @@
+# How Cohesin Creates Chromatin Loops
+
+## Mechanism of Loop Formation
+
+### **Ring-Based Extrusion Model**
+
+Cohesin forms loops through a process called **loop extrusion**:
+
+1. **Ring Structure**: Cohesin is a ring-shaped protein complex that encircles DNA
+2. **DNA Threading**: DNA passes through the cohesin ring
+3. **Active Extrusion**: Using ATP hydrolysis, cohesin actively pushes DNA strands apart, creating an increasingly larger loop
+4. **Processivity**: The motor activity continues until cohesin encounters a **boundary element** (CTCF binding site) or dissociates
+
+```
+DNA ——→ [ Cohesin Ring ] ——→ growing loop
+              ↓ ATP
+         Active motor pushing DNA through
+```
+
+---
+
+## What Determines Loop Size?
+
+### **Primary Determinants**
+
+| Factor | Effect |
+|--------|--------|
+| **CTCF/Boundary Elements** | Most important - establishes "stop points" for extrusion |
+| **Cohesin Loading Sites** | Location where cohesin is initially loaded |
+| **Distance Between Boundaries** | Loop size typically = distance between CTCF sites |
+| **Cohesin Processivity** | How far motor can extend before dissociating |
+
+### **Key Mechanisms**
+
+**1. Boundary-Imposed Limits**
+- CTCF sites act as "brakes" for loop extrusion
+- Cohesin stalls at CTCF-bound boundaries
+- Loop size = span between convergent CTCF sites (especially those oriented →←)
+
+**2. Orientation Sensitivity**
+- Boundaries are **directional**: →← (convergent) creates stable loops
+- →→ or ←← (divergent) allows extrusion to continue past
+- This explains TAD (Topologically Associating Domain) boundaries
+
+**3. Dynamic Regulation**
+- Loop size can vary even between same boundaries (~2-3 fold flexibility)
+- Reflects variable cohesin residence time and processivity rates
+
+---
+
+## Typical Loop Sizes
+
+- **Small loops**: 10-50 kb
+- **TADs**: 200-900 kb (typical ~500 kb)
+- **Mega-domains**: Several Mb
+
+This elegant system allows cells to organize chromatin into functional domains while maintaining plasticity for gene regulation.
