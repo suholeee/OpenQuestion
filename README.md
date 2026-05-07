@@ -11,6 +11,12 @@ questions with verifiable data-derived answers; OpenQuestion targets
 the contested-question regime that BioMysteryBench explicitly does
 not address.
 
+![OpenQuestion graphical abstract](assets/summary_figure_OpenQuestion.png)
+
+*Figure 1. OpenQuestion tests whether LLMs preserve the structure of
+scientific disagreement rather than collapsing contested questions into
+false consensus or unsupported synthesis.*
+
 The repository contains two versions: V1 (frozen) and V2 (active).
 V2 is the main artifact; V1 is preserved for reproducibility and as
 the methodological starting point V2 builds on.
